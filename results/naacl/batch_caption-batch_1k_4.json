@@ -1,0 +1,945 @@
+{
+ "videos": [
+  {
+   "video_id": "v_pPrW3iW0DA8",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_pb0k7YrMwZY",
+   "events": 1,
+   "captioned": 1,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_pem8BpCspUM",
+   "events": 1,
+   "captioned": 1,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_plMBtIbzX6w",
+   "events": 1,
+   "captioned": 1,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_pn41XETdQB4",
+   "events": 36,
+   "captioned": 36,
+   "transcribed": 17
+  },
+  {
+   "video_id": "v_prqwtY9cn6s",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_puPMvwv2kmg",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_pwKZRo19Vf0",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 3
+  },
+  {
+   "video_id": "v_q5tYHwZLRYU",
+   "events": 1,
+   "captioned": 1,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_qMJi2nXWOkg",
+   "events": 1,
+   "captioned": 1,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_qNHfEf72V3g",
+   "events": 15,
+   "captioned": 15,
+   "transcribed": 7
+  },
+  {
+   "video_id": "v_qTAG23IVSeM",
+   "events": 7,
+   "captioned": 7,
+   "transcribed": 4
+  },
+  {
+   "video_id": "v_qVuRcevXgMk",
+   "events": 4,
+   "captioned": 4,
+   "transcribed": 3
+  },
+  {
+   "video_id": "v_qXi05KUFOSk",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_q_nBBJS-eJo",
+   "events": 9,
+   "captioned": 9,
+   "transcribed": 9
+  },
+  {
+   "video_id": "v_qeyFjCAA_dg",
+   "events": 7,
+   "captioned": 7,
+   "transcribed": 4
+  },
+  {
+   "video_id": "v_qjacthwabek",
+   "events": 1,
+   "captioned": 1,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_qmKSDwVvxVk",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_qokr0bO828E",
+   "events": 7,
+   "captioned": 7,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_qrvPTE0kb5U",
+   "events": 18,
+   "captioned": 18,
+   "transcribed": 18
+  },
+  {
+   "video_id": "v_qx1FNJxiUuE",
+   "events": 23,
+   "captioned": 23,
+   "transcribed": 21
+  },
+  {
+   "video_id": "v_r-_JFgDJRrQ",
+   "events": 7,
+   "captioned": 7,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_r-iXUXMP4DY",
+   "events": 28,
+   "captioned": 28,
+   "transcribed": 27
+  },
+  {
+   "video_id": "v_r8AXq1Q5bn0",
+   "events": 7,
+   "captioned": 7,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_r8DXz1FOb90",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 2
+  },
+  {
+   "video_id": "v_r8hXEpP7HH0",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 3
+  },
+  {
+   "video_id": "v_rIr091-LMGY",
+   "events": 19,
+   "captioned": 19,
+   "transcribed": 17
+  },
+  {
+   "video_id": "v_rQZIJBinOsw",
+   "events": 17,
+   "captioned": 17,
+   "transcribed": 15
+  },
+  {
+   "video_id": "v_rSxO9uspxT8",
+   "events": 10,
+   "captioned": 10,
+   "transcribed": 3
+  },
+  {
+   "video_id": "v_rWdXyKZnL2U",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_rXgxlwrRFTg",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 4
+  },
+  {
+   "video_id": "v_r_jey4tT7zo",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_rdkPwRWW91s",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_rmzMfd9ftU8",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_roavmdw1ORo",
+   "events": 10,
+   "captioned": 10,
+   "transcribed": 3
+  },
+  {
+   "video_id": "v_rqmi-DjYp0U",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 3
+  },
+  {
+   "video_id": "v_rrc9Ph5juXM",
+   "events": 34,
+   "captioned": 34,
+   "transcribed": 7
+  },
+  {
+   "video_id": "v_rwxSphRRIL8",
+   "events": 13,
+   "captioned": 13,
+   "transcribed": 13
+  },
+  {
+   "video_id": "v_rxfkWIGZtlQ",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_s0-xTG38cPw",
+   "events": 2,
+   "captioned": 2,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_s2ra7HNzIF0",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 2
+  },
+  {
+   "video_id": "v_s43eZJ0hy44",
+   "events": 4,
+   "captioned": 4,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_s4Ryxk3TxKA",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 8
+  },
+  {
+   "video_id": "v_sCj-ME5RkLY",
+   "events": 4,
+   "captioned": 4,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_sCxGclun1E0",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_sG3JpMuXFnU",
+   "events": 14,
+   "captioned": 14,
+   "transcribed": 13
+  },
+  {
+   "video_id": "v_sODu6d-3zAQ",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 3
+  },
+  {
+   "video_id": "v_s_VFaQTlskE",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_s_XdqaQj0uI",
+   "events": 17,
+   "captioned": 17,
+   "transcribed": 7
+  },
+  {
+   "video_id": "v_saB1t3Znhk0",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_sbr3HKm2Y9I",
+   "events": 9,
+   "captioned": 9,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_slQuWp_rMTE",
+   "events": 1,
+   "captioned": 1,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_spJaetMCD20",
+   "events": 14,
+   "captioned": 14,
+   "transcribed": 2
+  },
+  {
+   "video_id": "v_ssHXm1LqovI",
+   "events": 2,
+   "captioned": 2,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_sy-xNiKnfBU",
+   "events": 11,
+   "captioned": 11,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_t2DdSm_MGXo",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 8
+  },
+  {
+   "video_id": "v_t3dHI5TeY7I",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_t7J7SugZPlE",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_tCQiu-qY9XA",
+   "events": 4,
+   "captioned": 4,
+   "transcribed": 4
+  },
+  {
+   "video_id": "v_tMM166j4YEw",
+   "events": 2,
+   "captioned": 2,
+   "transcribed": 2
+  },
+  {
+   "video_id": "v_tTkavaWq0QM",
+   "events": 31,
+   "captioned": 31,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_tY6UFSLtIoE",
+   "events": 39,
+   "captioned": 39,
+   "transcribed": 8
+  },
+  {
+   "video_id": "v_tZzse87ICr8",
+   "events": 1,
+   "captioned": 1,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_tcGO-GHcQIQ",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_te5xo60oVZM",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_tfepV4CXF7c",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 4
+  },
+  {
+   "video_id": "v_tik7rHU_DM8",
+   "events": 2,
+   "captioned": 2,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_tnB7LNIcXC0",
+   "events": 4,
+   "captioned": 4,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_twJ2uE1GS2I",
+   "events": 33,
+   "captioned": 33,
+   "transcribed": 29
+  },
+  {
+   "video_id": "v_txyXUXWybt4",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_u-yFENQQxAo",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_u9aFICSj7zw",
+   "events": 2,
+   "captioned": 2,
+   "transcribed": 2
+  },
+  {
+   "video_id": "v_uDlyfvy0NOs",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 8
+  },
+  {
+   "video_id": "v_uG_hgODoDes",
+   "events": 12,
+   "captioned": 12,
+   "transcribed": 10
+  },
+  {
+   "video_id": "v_uOUjBTlwoxg",
+   "events": 9,
+   "captioned": 9,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_u_HDCcby_B0",
+   "events": 22,
+   "captioned": 22,
+   "transcribed": 9
+  },
+  {
+   "video_id": "v_ucHq8B0-1BA",
+   "events": 9,
+   "captioned": 9,
+   "transcribed": 9
+  },
+  {
+   "video_id": "v_ukPz_13Agis",
+   "events": 2,
+   "captioned": 2,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_ulV37d5wFaw",
+   "events": 14,
+   "captioned": 14,
+   "transcribed": 13
+  },
+  {
+   "video_id": "v_uwLM5n-rYmA",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_uzUVSpklbRs",
+   "events": 4,
+   "captioned": 4,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_v2zVnmbPmeQ",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 8
+  },
+  {
+   "video_id": "v_v6Ui5kgi2OI",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_v7OluHKECRA",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_vCeaFAiokrU",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_vFVg-ImCW9w",
+   "events": 7,
+   "captioned": 7,
+   "transcribed": 7
+  },
+  {
+   "video_id": "v_vKC23-I4pBc",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 2
+  },
+  {
+   "video_id": "v_vL8s-b4eJiU",
+   "events": 12,
+   "captioned": 12,
+   "transcribed": 7
+  },
+  {
+   "video_id": "v_vLL-voBPWM4",
+   "events": 14,
+   "captioned": 14,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_vbnuIUgUVXA",
+   "events": 16,
+   "captioned": 16,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_vdq_xoRyxCU",
+   "events": 9,
+   "captioned": 9,
+   "transcribed": 9
+  },
+  {
+   "video_id": "v_vg-FrXO1coA",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_vgXU0u-rN9c",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_vopKTwCiHrA",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_vrY1ZMqjMog",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_vutxJfF0Rlg",
+   "events": 7,
+   "captioned": 7,
+   "transcribed": 7
+  },
+  {
+   "video_id": "v_vw065HaGq3I",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_vy91mJTl7rQ",
+   "events": 11,
+   "captioned": 11,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_wBcP3SQ3Qg4",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 8
+  },
+  {
+   "video_id": "v_wKThOOUV6lY",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 3
+  },
+  {
+   "video_id": "v_wMwJObSq21Y",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_wUvC0TXK1PM",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_wVHD_Y5J3qE",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 4
+  },
+  {
+   "video_id": "v_wcmO0R3Kqzo",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_wu0G4yQIwKo",
+   "events": 22,
+   "captioned": 22,
+   "transcribed": 19
+  },
+  {
+   "video_id": "v_wwh94C7NB1I",
+   "events": 26,
+   "captioned": 26,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_x-rGfBaFQek",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_x44fn0snUvw",
+   "events": 4,
+   "captioned": 4,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_x6Z0xTgWoVI",
+   "events": 7,
+   "captioned": 7,
+   "transcribed": 3
+  },
+  {
+   "video_id": "v_xAMZGWqRmqE",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 2
+  },
+  {
+   "video_id": "v_xDD9rWISPpk",
+   "events": 1,
+   "captioned": 1,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_xKePBw5XZHs",
+   "events": 25,
+   "captioned": 25,
+   "transcribed": 17
+  },
+  {
+   "video_id": "v_xMuC8lmVX3A",
+   "events": 15,
+   "captioned": 15,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_xOmfJGR5fBw",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 7
+  },
+  {
+   "video_id": "v_xSIh6JjAR_Y",
+   "events": 15,
+   "captioned": 15,
+   "transcribed": 8
+  },
+  {
+   "video_id": "v_xV7uPiqNuwQ",
+   "events": 24,
+   "captioned": 24,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_xXTfM9xXFQM",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_xXj-oQm-NbE",
+   "events": 26,
+   "captioned": 26,
+   "transcribed": 24
+  },
+  {
+   "video_id": "v_xaCOYdzox0g",
+   "events": 23,
+   "captioned": 23,
+   "transcribed": 20
+  },
+  {
+   "video_id": "v_xbcP38aF5Ok",
+   "events": 18,
+   "captioned": 18,
+   "transcribed": 18
+  },
+  {
+   "video_id": "v_xcBJP14YBvg",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_xekPSA9h_jg",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_xftFhOCEqFs",
+   "events": 24,
+   "captioned": 24,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_xhBvsWa0PCs",
+   "events": 4,
+   "captioned": 4,
+   "transcribed": 2
+  },
+  {
+   "video_id": "v_xiICsWY0xOk",
+   "events": 16,
+   "captioned": 16,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_xqI9M6QiHws",
+   "events": 11,
+   "captioned": 11,
+   "transcribed": 11
+  },
+  {
+   "video_id": "v_xsBFnpdLWkU",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_xuq9oRm8QZo",
+   "events": 7,
+   "captioned": 7,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_xwSHzGCP6iA",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_xynscQyItDQ",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_yA3AD9jU7QU",
+   "events": 14,
+   "captioned": 14,
+   "transcribed": 11
+  },
+  {
+   "video_id": "v_yINX46xPRf0",
+   "events": 13,
+   "captioned": 13,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_yKLX0iXyLsQ",
+   "events": 17,
+   "captioned": 17,
+   "transcribed": 8
+  },
+  {
+   "video_id": "v_yToUeIIlkOg",
+   "events": 7,
+   "captioned": 7,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_yfjnahzAPSc",
+   "events": 24,
+   "captioned": 24,
+   "transcribed": 21
+  },
+  {
+   "video_id": "v_yl37hI-Bgkk",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 3
+  },
+  {
+   "video_id": "v_ynvCxrj1UNg",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 6
+  },
+  {
+   "video_id": "v_yt0K2HWC0WI",
+   "events": 29,
+   "captioned": 29,
+   "transcribed": 26
+  },
+  {
+   "video_id": "v_ywWHBghVyJ4",
+   "events": 2,
+   "captioned": 2,
+   "transcribed": 2
+  },
+  {
+   "video_id": "v_yxcikJ3Hp8w",
+   "events": 18,
+   "captioned": 18,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_z7zj8stU-kw",
+   "events": 1,
+   "captioned": 1,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_zKHMKAOb1iw",
+   "events": 2,
+   "captioned": 2,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_zL7Rz4I8UyA",
+   "events": 1,
+   "captioned": 1,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_zPV8s8ZuLBY",
+   "events": 7,
+   "captioned": 7,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_zPu3JBSPa94",
+   "events": 15,
+   "captioned": 15,
+   "transcribed": 13
+  },
+  {
+   "video_id": "v_zQVUXbyCV1o",
+   "events": 19,
+   "captioned": 19,
+   "transcribed": 1
+  },
+  {
+   "video_id": "v_zWiu-wdKeWs",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 8
+  },
+  {
+   "video_id": "v_zg6BRB4a3Fo",
+   "events": 5,
+   "captioned": 5,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_zh0haUMeZV0",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 8
+  },
+  {
+   "video_id": "v_zhPqZtWuhow",
+   "events": 2,
+   "captioned": 2,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_zmmiX3_TJ84",
+   "events": 8,
+   "captioned": 8,
+   "transcribed": 5
+  },
+  {
+   "video_id": "v_zqcJ0N_a6y8",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 3
+  },
+  {
+   "video_id": "v_zto8JvkVLVw",
+   "events": 3,
+   "captioned": 3,
+   "transcribed": 0
+  },
+  {
+   "video_id": "v_zwFxq1MnaO0",
+   "events": 6,
+   "captioned": 6,
+   "transcribed": 0
+  }
+ ],
+ "requests": 1419,
+ "batch_failed": 1,
+ "charged_usd": 0.7053,
+ "estimated_usd": 0.9289,
+ "stage": "caption-batch",
+ "n_videos": 904,
+ "wall_sec": 1627.8,
+ "stage_health": {
+  "caption_asr": {
+   "calls": 1
+  },
+  "caption_batch": {
+   "calls": 1418,
+   "failed": 1
+  }
+ },
+ "captioner_model": "gemini-3.5-flash-lite"
+}

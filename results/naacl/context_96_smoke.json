@@ -1,0 +1,1487 @@
+{
+ "report": {
+  "n_queries": 4,
+  "n_videos": 96,
+  "conditions": {
+   "query": {
+    "total_queries": 4,
+    "null_results": 0,
+    "VR@1": {
+     "value": 75.0,
+     "n": 4,
+     "count": 3,
+     "wilson95": [
+      30.06,
+      95.44
+     ],
+     "video_bootstrap95": [
+      25.0,
+      100.0
+     ]
+    },
+    "VR@5": {
+     "value": 75.0,
+     "n": 4,
+     "count": 3,
+     "wilson95": [
+      30.06,
+      95.44
+     ],
+     "video_bootstrap95": [
+      25.0,
+      100.0
+     ]
+    },
+    "VR@10": {
+     "value": 75.0,
+     "n": 4,
+     "count": 3,
+     "wilson95": [
+      30.06,
+      95.44
+     ],
+     "video_bootstrap95": [
+      25.0,
+      100.0
+     ]
+    },
+    "R@1_IoU=0.3": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@5_IoU=0.3": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@10_IoU=0.3": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@1_IoU=0.5": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@5_IoU=0.5": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@10_IoU=0.5": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@1_IoU=0.7": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@5_IoU=0.7": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@10_IoU=0.7": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "mIoU": {
+     "value": 2.01,
+     "n": 4,
+     "video_bootstrap95": [
+      0.0,
+      6.04
+     ]
+    },
+    "rank1_outcome_IoU=0.5": {
+     "wrong_boundary": {
+      "count": 3,
+      "pct": 75.0
+     },
+     "wrong_video": {
+      "count": 1,
+      "pct": 25.0
+     }
+    }
+   },
+   "append": {
+    "total_queries": 4,
+    "null_results": 0,
+    "VR@1": {
+     "value": 100.0,
+     "n": 4,
+     "count": 4,
+     "wilson95": [
+      51.01,
+      100.0
+     ],
+     "video_bootstrap95": [
+      100.0,
+      100.0
+     ]
+    },
+    "VR@5": {
+     "value": 100.0,
+     "n": 4,
+     "count": 4,
+     "wilson95": [
+      51.01,
+      100.0
+     ],
+     "video_bootstrap95": [
+      100.0,
+      100.0
+     ]
+    },
+    "VR@10": {
+     "value": 100.0,
+     "n": 4,
+     "count": 4,
+     "wilson95": [
+      51.01,
+      100.0
+     ],
+     "video_bootstrap95": [
+      100.0,
+      100.0
+     ]
+    },
+    "R@1_IoU=0.3": {
+     "value": 25.0,
+     "n": 4,
+     "count": 1,
+     "wilson95": [
+      4.56,
+      69.94
+     ],
+     "video_bootstrap95": [
+      0.0,
+      75.0
+     ]
+    },
+    "R@5_IoU=0.3": {
+     "value": 75.0,
+     "n": 4,
+     "count": 3,
+     "wilson95": [
+      30.06,
+      95.44
+     ],
+     "video_bootstrap95": [
+      25.0,
+      100.0
+     ]
+    },
+    "R@10_IoU=0.3": {
+     "value": 75.0,
+     "n": 4,
+     "count": 3,
+     "wilson95": [
+      30.06,
+      95.44
+     ],
+     "video_bootstrap95": [
+      25.0,
+      100.0
+     ]
+    },
+    "R@1_IoU=0.5": {
+     "value": 25.0,
+     "n": 4,
+     "count": 1,
+     "wilson95": [
+      4.56,
+      69.94
+     ],
+     "video_bootstrap95": [
+      0.0,
+      75.0
+     ]
+    },
+    "R@5_IoU=0.5": {
+     "value": 50.0,
+     "n": 4,
+     "count": 2,
+     "wilson95": [
+      15.0,
+      85.0
+     ],
+     "video_bootstrap95": [
+      0.0,
+      100.0
+     ]
+    },
+    "R@10_IoU=0.5": {
+     "value": 50.0,
+     "n": 4,
+     "count": 2,
+     "wilson95": [
+      15.0,
+      85.0
+     ],
+     "video_bootstrap95": [
+      0.0,
+      100.0
+     ]
+    },
+    "R@1_IoU=0.7": {
+     "value": 25.0,
+     "n": 4,
+     "count": 1,
+     "wilson95": [
+      4.56,
+      69.94
+     ],
+     "video_bootstrap95": [
+      0.0,
+      75.0
+     ]
+    },
+    "R@5_IoU=0.7": {
+     "value": 50.0,
+     "n": 4,
+     "count": 2,
+     "wilson95": [
+      15.0,
+      85.0
+     ],
+     "video_bootstrap95": [
+      0.0,
+      100.0
+     ]
+    },
+    "R@10_IoU=0.7": {
+     "value": 50.0,
+     "n": 4,
+     "count": 2,
+     "wilson95": [
+      15.0,
+      85.0
+     ],
+     "video_bootstrap95": [
+      0.0,
+      100.0
+     ]
+    },
+    "mIoU": {
+     "value": 21.19,
+     "n": 4,
+     "video_bootstrap95": [
+      0.0,
+      63.58
+     ]
+    },
+    "rank1_outcome_IoU=0.5": {
+     "correct": {
+      "count": 1,
+      "pct": 25.0
+     },
+     "wrong_boundary": {
+      "count": 3,
+      "pct": 75.0
+     }
+    }
+   },
+   "timeline": {
+    "total_queries": 4,
+    "null_results": 0,
+    "VR@1": {
+     "value": 75.0,
+     "n": 4,
+     "count": 3,
+     "wilson95": [
+      30.06,
+      95.44
+     ],
+     "video_bootstrap95": [
+      25.0,
+      100.0
+     ]
+    },
+    "VR@5": {
+     "value": 75.0,
+     "n": 4,
+     "count": 3,
+     "wilson95": [
+      30.06,
+      95.44
+     ],
+     "video_bootstrap95": [
+      25.0,
+      100.0
+     ]
+    },
+    "VR@10": {
+     "value": 75.0,
+     "n": 4,
+     "count": 3,
+     "wilson95": [
+      30.06,
+      95.44
+     ],
+     "video_bootstrap95": [
+      25.0,
+      100.0
+     ]
+    },
+    "R@1_IoU=0.3": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@5_IoU=0.3": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@10_IoU=0.3": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@1_IoU=0.5": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@5_IoU=0.5": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@10_IoU=0.5": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@1_IoU=0.7": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@5_IoU=0.7": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "R@10_IoU=0.7": {
+     "value": 0.0,
+     "n": 4,
+     "count": 0,
+     "wilson95": [
+      0.0,
+      48.99
+     ],
+     "video_bootstrap95": [
+      0.0,
+      0.0
+     ]
+    },
+    "mIoU": {
+     "value": 2.03,
+     "n": 4,
+     "video_bootstrap95": [
+      0.0,
+      6.08
+     ]
+    },
+    "rank1_outcome_IoU=0.5": {
+     "wrong_boundary": {
+      "count": 3,
+      "pct": 75.0
+     },
+     "wrong_video": {
+      "count": 1,
+      "pct": 25.0
+     }
+    }
+   }
+  },
+  "ask_curve": [
+   {
+    "threshold": 0.0,
+    "ask_rate": 0.0,
+    "R@1_IoU=0.5": 0.0,
+    "VR@1": 75.0
+   },
+   {
+    "threshold": 0.02,
+    "ask_rate": 0.0,
+    "R@1_IoU=0.5": 0.0,
+    "VR@1": 75.0
+   },
+   {
+    "threshold": 0.05,
+    "ask_rate": 0.0,
+    "R@1_IoU=0.5": 0.0,
+    "VR@1": 75.0
+   },
+   {
+    "threshold": 0.1,
+    "ask_rate": 0.0,
+    "R@1_IoU=0.5": 0.0,
+    "VR@1": 75.0
+   },
+   {
+    "threshold": 0.2,
+    "ask_rate": 0.0,
+    "R@1_IoU=0.5": 0.0,
+    "VR@1": 75.0
+   },
+   {
+    "threshold": 0.3,
+    "ask_rate": 25.0,
+    "R@1_IoU=0.5": 0.0,
+    "VR@1": 100.0
+   },
+   {
+    "threshold": 0.5,
+    "ask_rate": 50.0,
+    "R@1_IoU=0.5": 0.0,
+    "VR@1": 75.0
+   },
+   {
+    "threshold": "always",
+    "ask_rate": 100.0,
+    "R@1_IoU=0.5": 0.0,
+    "VR@1": 75.0
+   }
+  ],
+  "paired_differences_pp": {
+   "timeline-append": {
+    "VR@1": [
+     -25.0,
+     [
+      -75.0,
+      0.0
+     ]
+    ],
+    "R@1_IoU=0.5": [
+     -25.0,
+     [
+      -75.0,
+      0.0
+     ]
+    ],
+    "R@5_IoU=0.5": [
+     -50.0,
+     [
+      -100.0,
+      0.0
+     ]
+    ],
+    "mIoU": [
+     -19.17,
+     [
+      -63.58,
+      6.08
+     ]
+    ]
+   },
+   "timeline-query": {
+    "VR@1": [
+     0.0,
+     [
+      -75.0,
+      75.0
+     ]
+    ],
+    "R@1_IoU=0.5": [
+     0.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "R@5_IoU=0.5": [
+     0.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "mIoU": [
+     0.01,
+     [
+      0.0,
+      0.04
+     ]
+    ]
+   },
+   "append-query": {
+    "VR@1": [
+     25.0,
+     [
+      0.0,
+      75.0
+     ]
+    ],
+    "R@1_IoU=0.5": [
+     25.0,
+     [
+      0.0,
+      75.0
+     ]
+    ],
+    "R@5_IoU=0.5": [
+     50.0,
+     [
+      0.0,
+      100.0
+     ]
+    ],
+    "mIoU": [
+     19.18,
+     [
+      -6.04,
+      63.58
+     ]
+    ]
+   }
+  },
+  "latency_ms_by_stage": {
+   "query": {
+    "ground": {
+     "p50": 881.1,
+     "p95": 3105.9,
+     "n": 4
+    },
+    "hyde_rewrite": {
+     "p50": 747.1,
+     "p95": 747.1,
+     "n": 1
+    },
+    "intent": {
+     "p50": 556.0,
+     "p95": 2704.7,
+     "n": 4
+    },
+    "rerank_text": {
+     "p50": 7314.3,
+     "p95": 11052.0,
+     "n": 4
+    },
+    "retrieve": {
+     "p50": 551.2,
+     "p95": 882.4,
+     "n": 4
+    },
+    "total": {
+     "p50": 13678.2,
+     "p95": 13888.7,
+     "n": 4
+    }
+   },
+   "append": {
+    "ground": {
+     "p50": 651.8,
+     "p95": 721.3,
+     "n": 4
+    },
+    "hyde_rewrite": {
+     "p50": 1639.5,
+     "p95": 1639.5,
+     "n": 1
+    },
+    "intent": {
+     "p50": 539.7,
+     "p95": 541.8,
+     "n": 4
+    },
+    "rerank_text": {
+     "p50": 7583.0,
+     "p95": 12763.5,
+     "n": 4
+    },
+    "retrieve": {
+     "p50": 410.9,
+     "p95": 655.0,
+     "n": 4
+    },
+    "total": {
+     "p50": 8948.4,
+     "p95": 16172.8,
+     "n": 4
+    }
+   },
+   "timeline": {
+    "context": {
+     "p50": 6134.2,
+     "p95": 8037.2,
+     "n": 4
+    },
+    "ground": {
+     "p50": 694.2,
+     "p95": 843.1,
+     "n": 4
+    },
+    "intent": {
+     "p50": 0.2,
+     "p95": 0.3,
+     "n": 4
+    },
+    "rerank_text": {
+     "p50": 6057.8,
+     "p95": 7881.6,
+     "n": 4
+    },
+    "retrieve": {
+     "p50": 582.1,
+     "p95": 645.0,
+     "n": 4
+    },
+    "total": {
+     "p50": 13296.3,
+     "p95": 16837.2,
+     "n": 4
+    }
+   }
+  },
+  "stage_health": {
+   "ground_text": {
+    "calls": 48
+   },
+   "intent": {
+    "calls": 8
+   },
+   "rewrite": {
+    "calls": 2
+   }
+  },
+  "config": {
+   "video_dir": "data\\benchmarks\\anetcaps\\videos",
+   "segments_dir": "data\\segments_naacl",
+   "frames_dir": "data\\frames",
+   "qdrant_path": "data/qdrant_naacl",
+   "text_collection": "vcmr_events",
+   "visual_collection": "vcmr_subclips",
+   "s3_bucket": "",
+   "s3_video_prefix": "videos/",
+   "s3_region": "us-east-1",
+   "aws_profile": "",
+   "dynamodb_table": "vcmr-ingestion-jobs",
+   "use_dynamodb": true,
+   "sqs_region": "us-east-1",
+   "sqs_visibility_timeout": 3600,
+   "captioner_model": "gemini-3.5-flash-lite",
+   "reranker_llm_model": "gemini-3.5-flash-lite",
+   "intent_model": "gemini-3.5-flash-lite",
+   "rewriter_model": "gemini-3.5-flash-lite",
+   "text_embed_model": "BAAI/bge-large-en-v1.5",
+   "text_embed_dim": 1024,
+   "visual_embed_model": "openai/clip-vit-large-patch14",
+   "visual_embed_dim": 768,
+   "reranker_model": "BAAI/bge-reranker-base",
+   "whisper_model": "large-v3",
+   "clip_enabled": false,
+   "subclip_duration_sec": 5.0,
+   "scene_threshold": 27.0,
+   "max_event_sec": 30.0,
+   "min_event_sec": 4.0,
+   "top_k_text": 40,
+   "top_k_visual": 40,
+   "top_k_video_candidates": 20,
+   "top_k_within_video": 10,
+   "rerank_stage1_input_cap": 20,
+   "video_selector_enabled": false,
+   "video_selector_top_k": 10,
+   "video_selector_output_k": 3,
+   "video_rrf_max_segs_per_video": 2,
+   "rrf_k": 60,
+   "rerank_stage1_keep": 12,
+   "vlm_rerank_enabled": false,
+   "stage2_skip_threshold": 1.01,
+   "null_threshold": 0.0,
+   "merge_gap_sec": 0.0,
+   "clarify_enabled": true,
+   "ask_margin_threshold": Infinity,
+   "context_lambda": 1.0,
+   "context_mu": 0.25,
+   "context_max_videos": 20,
+   "intent_classification_enabled": true,
+   "intent_visual_weight": 2.0,
+   "intent_text_weight": 2.0,
+   "query_decomposition_enabled": false,
+   "gate_enabled": true,
+   "gate_text_threshold": 0.04,
+   "gate_visual_threshold": 0.03,
+   "llm_thinking_budget": 0,
+   "llm_thinking_level": "minimal",
+   "llm_output_headroom": 256,
+   "llm_max_retries": 4,
+   "llm_price_input_per_m": 0.3,
+   "llm_price_output_per_m": 2.5,
+   "llm_batch_discount": 0.5,
+   "llm_ledger_path": "results/naacl/llm_spend.jsonl",
+   "llm_budget_usd": 15.0,
+   "llm_budget_reserve_usd": 0.02,
+   "captioner_use_video": true,
+   "captioner_thinking_budget": 0,
+   "captioner_thinking_level": "minimal",
+   "gemini_asr": true,
+   "captioner_max_workers": 4,
+   "reranker_llm_max_workers": 6,
+   "checkpoint_retain": true,
+   "structured_logging": true,
+   "cloudwatch_enabled": true,
+   "cloudwatch_namespace": "VCMR",
+   "api_host": "0.0.0.0",
+   "api_port": 8000
+  }
+ },
+ "records": {
+  "query": [
+   {
+    "qid": "v_-mX18jJkPDk#0",
+    "video_id": "v_-mX18jJkPDk",
+    "query": "A lady is talking to the camera.",
+    "gt_start": 0.0,
+    "gt_end": 5.69,
+    "context": "She shows us her brush.",
+    "relation": "after",
+    "predictions": [
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 28.45,
+      "end_sec": 53.78,
+      "confidence": 0.9055081009864807
+     },
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 79.12,
+      "end_sec": 104.45,
+      "confidence": 0.826011598110199
+     },
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 129.95,
+      "end_sec": 155.4,
+      "confidence": 0.7501508593559265
+     },
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 160.0,
+      "end_sec": 175.0,
+      "confidence": 0.6495351791381836
+     },
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 180.95,
+      "end_sec": 189.5,
+      "confidence": 0.3084799647331238
+     }
+    ],
+    "stage_ms": {
+     "intent": 2704.7,
+     "retrieve": 551.2,
+     "rerank_text": 7314.3,
+     "ground": 3105.9,
+     "total": 13678.2
+    },
+    "latency_ms": 15072.5,
+    "margin": 0.841
+   },
+   {
+    "qid": "v_-01K1HxqPB8#5",
+    "video_id": "v_-01K1HxqPB8",
+    "query": "The two men then lunge at each other.",
+    "gt_start": 135.9,
+    "gt_end": 170.41,
+    "context": "The right man pats the other on the head and he stands.",
+    "relation": "before",
+    "predictions": [
+     {
+      "video_id": "v_-01K1HxqPB8",
+      "start_sec": 198.5,
+      "end_sec": 208.5,
+      "confidence": 0.11578959971666336
+     },
+     {
+      "video_id": "v_-01K1HxqPB8",
+      "start_sec": 169.2,
+      "end_sec": 174.7,
+      "confidence": 0.07492823898792267
+     },
+     {
+      "video_id": "v_-DpnaHTk8PA",
+      "start_sec": 150.0,
+      "end_sec": 166.1,
+      "confidence": 0.07416476309299469
+     },
+     {
+      "video_id": "v_-DpnaHTk8PA",
+      "start_sec": 18.0,
+      "end_sec": 23.9,
+      "confidence": 0.07012416422367096
+     },
+     {
+      "video_id": "v_-DpnaHTk8PA",
+      "start_sec": 92.63,
+      "end_sec": 111.7,
+      "confidence": 0.028930680826306343
+     }
+    ],
+    "stage_ms": {
+     "intent": 457.0,
+     "retrieve": 317.9,
+     "rerank_text": 7311.3,
+     "ground": 881.1,
+     "total": 8968.1
+    },
+    "latency_ms": 9433.0,
+    "margin": 0.359
+   },
+   {
+    "qid": "v_-nlAKyoyIuU#3",
+    "video_id": "v_-nlAKyoyIuU",
+    "query": "The fight is now over and the man walks off the stage,through the crowd and back to his locker room.",
+    "gt_start": 158.12,
+    "gt_end": 213.67,
+    "context": "A person in a blue kimono comes back between them and signals them to begin fighting.",
+    "relation": "before",
+    "predictions": [
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 181.381,
+      "end_sec": 185.852,
+      "confidence": 0.014239550568163395
+     },
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 193.16,
+      "end_sec": 197.664,
+      "confidence": 0.004922288469970226
+     },
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 175.24,
+      "end_sec": 181.38,
+      "confidence": 0.004045961424708366
+     },
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 207.9,
+      "end_sec": 213.6,
+      "confidence": 0.002964830957353115
+     },
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 171.138,
+      "end_sec": 175.242,
+      "confidence": 0.002741621108725667
+     }
+    ],
+    "stage_ms": {
+     "intent": 556.0,
+     "retrieve": 882.4,
+     "rerank_text": 11052.0,
+     "hyde_rewrite": 747.1,
+     "ground": 649.4,
+     "total": 13888.7
+    },
+    "latency_ms": 14366.4,
+    "margin": 0.839
+   },
+   {
+    "qid": "v_-jNouTszLJ0#1",
+    "video_id": "v_-jNouTszLJ0",
+    "query": "The left team makes a goal and get excited.",
+    "gt_start": 3.1,
+    "gt_end": 7.23,
+    "context": "We see people in a room watching two sets of men play beer pong.",
+    "relation": "before",
+    "predictions": [
+     {
+      "video_id": "v_-TuxT19bogQ",
+      "start_sec": 18.0,
+      "end_sec": 25.0,
+      "confidence": 0.04452360048890114
+     },
+     {
+      "video_id": "v_079MEwdDNjg",
+      "start_sec": 104.5,
+      "end_sec": 128.47,
+      "confidence": 0.0325152762234211
+     },
+     {
+      "video_id": "v_079MEwdDNjg",
+      "start_sec": 98.0,
+      "end_sec": 104.47,
+      "confidence": 0.024656672030687332
+     },
+     {
+      "video_id": "v_-TuxT19bogQ",
+      "start_sec": 27.0,
+      "end_sec": 32.5,
+      "confidence": 0.020483436062932014
+     },
+     {
+      "video_id": "v_079MEwdDNjg",
+      "start_sec": 58.0,
+      "end_sec": 71.78,
+      "confidence": 0.011707598343491554
+     }
+    ],
+    "stage_ms": {
+     "intent": 498.3,
+     "retrieve": 344.5,
+     "rerank_text": 4165.2,
+     "ground": 816.6,
+     "total": 5826.0
+    },
+    "latency_ms": 5874.8,
+    "margin": 0.27
+   }
+  ],
+  "append": [
+   {
+    "qid": "v_-mX18jJkPDk#0",
+    "video_id": "v_-mX18jJkPDk",
+    "query": "A lady is talking to the camera.",
+    "gt_start": 0.0,
+    "gt_end": 5.69,
+    "context": "She shows us her brush.",
+    "relation": "after",
+    "predictions": [
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 79.12,
+      "end_sec": 104.45,
+      "confidence": 0.6034534573554993
+     },
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 37.0,
+      "end_sec": 43.5,
+      "confidence": 0.4662650525569916
+     },
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 155.45,
+      "end_sec": 180.9,
+      "confidence": 0.41128918528556824
+     },
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 0.0,
+      "end_sec": 15.7,
+      "confidence": 0.2573121190071106
+     },
+     {
+      "video_id": "v_-MldnTjJ-zE",
+      "start_sec": 57.0,
+      "end_sec": 63.5,
+      "confidence": 0.18329426646232605
+     }
+    ],
+    "stage_ms": {
+     "intent": 494.0,
+     "retrieve": 410.9,
+     "rerank_text": 5393.5,
+     "ground": 630.7,
+     "total": 6929.9
+    },
+    "latency_ms": 7373.0,
+    "margin": 0.696
+   },
+   {
+    "qid": "v_-01K1HxqPB8#5",
+    "video_id": "v_-01K1HxqPB8",
+    "query": "The two men then lunge at each other.",
+    "gt_start": 135.9,
+    "gt_end": 170.41,
+    "context": "The right man pats the other on the head and he stands.",
+    "relation": "before",
+    "predictions": [
+     {
+      "video_id": "v_-01K1HxqPB8",
+      "start_sec": 199.5,
+      "end_sec": 207.2,
+      "confidence": 0.258924275636673
+     },
+     {
+      "video_id": "v_-01K1HxqPB8",
+      "start_sec": 161.7,
+      "end_sec": 175.2,
+      "confidence": 0.10518396645784378
+     },
+     {
+      "video_id": "v_-01K1HxqPB8",
+      "start_sec": 134.8,
+      "end_sec": 161.7,
+      "confidence": 0.07046299427747726
+     },
+     {
+      "video_id": "v_-DpnaHTk8PA",
+      "start_sec": 92.63,
+      "end_sec": 111.7,
+      "confidence": 0.06583967059850693
+     },
+     {
+      "video_id": "v_-lEsnrNNZFU",
+      "start_sec": 0.0,
+      "end_sec": 5.0,
+      "confidence": 0.03790084272623062
+     }
+    ],
+    "stage_ms": {
+     "intent": 461.1,
+     "retrieve": 655.0,
+     "rerank_text": 12763.5,
+     "hyde_rewrite": 1639.5,
+     "ground": 651.8,
+     "total": 16172.8
+    },
+    "latency_ms": 16887.4,
+    "margin": 0.746
+   },
+   {
+    "qid": "v_-nlAKyoyIuU#3",
+    "video_id": "v_-nlAKyoyIuU",
+    "query": "The fight is now over and the man walks off the stage,through the crowd and back to his locker room.",
+    "gt_start": 158.12,
+    "gt_end": 213.67,
+    "context": "A person in a blue kimono comes back between them and signals them to begin fighting.",
+    "relation": "before",
+    "predictions": [
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 28.328,
+      "end_sec": 33.066,
+      "confidence": 0.07542026787996292
+     },
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 133.4,
+      "end_sec": 150.9,
+      "confidence": 0.014784790575504303
+     },
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 19.987,
+      "end_sec": 24.324,
+      "confidence": 0.0019963858649134636
+     },
+     {
+      "video_id": "v_-wXbBZDSIa8",
+      "start_sec": 0.0,
+      "end_sec": 5.1,
+      "confidence": 0.0017831525765359402
+     },
+     {
+      "video_id": "v_-wXbBZDSIa8",
+      "start_sec": 9.367,
+      "end_sec": 15.267,
+      "confidence": 0.0010124573018401861
+     }
+    ],
+    "stage_ms": {
+     "intent": 541.8,
+     "retrieve": 319.2,
+     "rerank_text": 7583.0,
+     "ground": 503.7,
+     "total": 8948.4
+    },
+    "latency_ms": 9378.4,
+    "margin": 0.976
+   },
+   {
+    "qid": "v_-jNouTszLJ0#1",
+    "video_id": "v_-jNouTszLJ0",
+    "query": "The left team makes a goal and get excited.",
+    "gt_start": 3.1,
+    "gt_end": 7.23,
+    "context": "We see people in a room watching two sets of men play beer pong.",
+    "relation": "before",
+    "predictions": [
+     {
+      "video_id": "v_-jNouTszLJ0",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "confidence": 0.929991602897644
+     },
+     {
+      "video_id": "v_-jNouTszLJ0",
+      "start_sec": 65.03,
+      "end_sec": 79.1,
+      "confidence": 0.5017309784889221
+     },
+     {
+      "video_id": "v_-DpnaHTk8PA",
+      "start_sec": 105.0,
+      "end_sec": 111.7,
+      "confidence": 0.4200027883052826
+     },
+     {
+      "video_id": "v_-jNouTszLJ0",
+      "start_sec": 52.0,
+      "end_sec": 65.0,
+      "confidence": 0.19842563569545746
+     },
+     {
+      "video_id": "v_-jNouTszLJ0",
+      "start_sec": 33.5,
+      "end_sec": 47.1,
+      "confidence": 0.1017453521490097
+     }
+    ],
+    "stage_ms": {
+     "intent": 539.7,
+     "retrieve": 349.0,
+     "rerank_text": 6139.1,
+     "ground": 721.3,
+     "total": 7750.3
+    },
+    "latency_ms": 8183.5,
+    "margin": 0.548
+   }
+  ],
+  "timeline": [
+   {
+    "qid": "v_-mX18jJkPDk#0",
+    "video_id": "v_-mX18jJkPDk",
+    "query": "A lady is talking to the camera.",
+    "gt_start": 0.0,
+    "gt_end": 5.69,
+    "context": "She shows us her brush.",
+    "relation": "after",
+    "predictions": [
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 28.45,
+      "end_sec": 53.78,
+      "confidence": 1.0
+     },
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 79.12,
+      "end_sec": 104.45,
+      "confidence": 0.9890258331657551
+     },
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 129.95,
+      "end_sec": 155.4,
+      "confidence": 0.9785538581237837
+     },
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 155.45,
+      "end_sec": 180.9,
+      "confidence": 0.9489639658000232
+     },
+     {
+      "video_id": "v_-mX18jJkPDk",
+      "start_sec": 104.5,
+      "end_sec": 129.9,
+      "confidence": 0.887634444544644
+     }
+    ],
+    "stage_ms": {
+     "intent": 0.2,
+     "retrieve": 582.1,
+     "rerank_text": 6049.5,
+     "context": 5816.4,
+     "ground": 843.1,
+     "total": 13296.3
+    },
+    "latency_ms": 13710.4,
+    "margin": null
+   },
+   {
+    "qid": "v_-01K1HxqPB8#5",
+    "video_id": "v_-01K1HxqPB8",
+    "query": "The two men then lunge at each other.",
+    "gt_start": 135.9,
+    "gt_end": 170.41,
+    "context": "The right man pats the other on the head and he stands.",
+    "relation": "before",
+    "predictions": [
+     {
+      "video_id": "v_-DpnaHTk8PA",
+      "start_sec": 148.0,
+      "end_sec": 158.0,
+      "confidence": 0.9867266951349751
+     },
+     {
+      "video_id": "v_-DpnaHTk8PA",
+      "start_sec": 92.63,
+      "end_sec": 111.7,
+      "confidence": 0.9104872890502272
+     },
+     {
+      "video_id": "v_-DpnaHTk8PA",
+      "start_sec": 170.0,
+      "end_sec": 175.5,
+      "confidence": 0.9065413902732264
+     },
+     {
+      "video_id": "v_-DpnaHTk8PA",
+      "start_sec": 79.0,
+      "end_sec": 85.0,
+      "confidence": 0.887867565770009
+     },
+     {
+      "video_id": "v_-DpnaHTk8PA",
+      "start_sec": 204.0,
+      "end_sec": 209.5,
+      "confidence": 0.8754046830324654
+     }
+    ],
+    "stage_ms": {
+     "intent": 0.1,
+     "retrieve": 645.0,
+     "rerank_text": 5608.8,
+     "context": 5737.6,
+     "ground": 609.1,
+     "total": 12601.9
+    },
+    "latency_ms": 13075.8,
+    "margin": null
+   },
+   {
+    "qid": "v_-nlAKyoyIuU#3",
+    "video_id": "v_-nlAKyoyIuU",
+    "query": "The fight is now over and the man walks off the stage,through the crowd and back to his locker room.",
+    "gt_start": 158.12,
+    "gt_end": 213.67,
+    "context": "A person in a blue kimono comes back between them and signals them to begin fighting.",
+    "relation": "before",
+    "predictions": [
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 193.16,
+      "end_sec": 197.664,
+      "confidence": 1.0
+     },
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 197.664,
+      "end_sec": 202.202,
+      "confidence": 0.9629228926098065
+     },
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 19.987,
+      "end_sec": 24.324,
+      "confidence": 0.9443350746885026
+     },
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 144.1,
+      "end_sec": 150.9,
+      "confidence": 0.9399939632143186
+     },
+     {
+      "video_id": "v_-nlAKyoyIuU",
+      "start_sec": 171.138,
+      "end_sec": 175.242,
+      "confidence": 0.9329489966657004
+     }
+    ],
+    "stage_ms": {
+     "intent": 0.3,
+     "retrieve": 358.2,
+     "rerank_text": 7881.6,
+     "context": 8037.2,
+     "ground": 558.3,
+     "total": 16837.2
+    },
+    "latency_ms": 17288.6,
+    "margin": null
+   },
+   {
+    "qid": "v_-jNouTszLJ0#1",
+    "video_id": "v_-jNouTszLJ0",
+    "query": "The left team makes a goal and get excited.",
+    "gt_start": 3.1,
+    "gt_end": 7.23,
+    "context": "We see people in a room watching two sets of men play beer pong.",
+    "relation": "before",
+    "predictions": [
+     {
+      "video_id": "v_-jNouTszLJ0",
+      "start_sec": 65.03,
+      "end_sec": 79.1,
+      "confidence": 0.7598048334770395
+     },
+     {
+      "video_id": "v_-jNouTszLJ0",
+      "start_sec": 32.5,
+      "end_sec": 42.0,
+      "confidence": 0.7559537881800824
+     },
+     {
+      "video_id": "v_-jNouTszLJ0",
+      "start_sec": 53.0,
+      "end_sec": 60.0,
+      "confidence": 0.7554202748022428
+     },
+     {
+      "video_id": "v_-jNouTszLJ0",
+      "start_sec": 85.1,
+      "end_sec": 91.1,
+      "confidence": 0.7554168682717167
+     },
+     {
+      "video_id": "v_-jNouTszLJ0",
+      "start_sec": 91.1,
+      "end_sec": 103.2,
+      "confidence": 0.7552213408303481
+     }
+    ],
+    "stage_ms": {
+     "intent": 0.1,
+     "retrieve": 315.9,
+     "rerank_text": 6057.8,
+     "context": 6134.2,
+     "ground": 694.2,
+     "total": 13203.2
+    },
+    "latency_ms": 13616.8,
+    "margin": null
+   }
+  ]
+ }
+}

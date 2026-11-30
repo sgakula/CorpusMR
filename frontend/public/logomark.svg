@@ -1,0 +1,12 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VCMR mark">
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="#161A22"></rect>
+  <rect x="2.75" y="2.75" width="42.5" height="42.5" rx="11.25" stroke="#2E3540" stroke-width="1.5"></rect>
+
+  <rect x="11" y="31" width="26" height="3" rx="1.5" fill="#2E3540"></rect>
+
+  <rect x="20" y="31" width="9" height="3" rx="1.5" fill="#FF5141"></rect>
+
+  <path d="M19 13.4c0-1.36 1.49-2.2 2.66-1.5l9.32 5.6c1.13.68 1.13 2.32 0 3l-9.32 5.6c-1.17.7-2.66-.14-2.66-1.5V13.4z" fill="#FF5141"></path>
+
+  <circle cx="24.5" cy="32.5" r="3.4" fill="#0B0D11" stroke="#FF5141" stroke-width="2"></circle>
+</svg>

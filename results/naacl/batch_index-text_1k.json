@@ -1,0 +1,4529 @@
+{
+ "videos": [
+  {
+   "video_id": "v_-ZDCHvzbnoU",
+   "items": 11,
+   "sec": 2.0
+  },
+  {
+   "video_id": "v_0LJ1mSpqGJg",
+   "items": 33,
+   "sec": 1.6
+  },
+  {
+   "video_id": "v_0gw1Qq3WRbU",
+   "items": 15,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_0hdwFR5qWz4",
+   "items": 38,
+   "sec": 1.5
+  },
+  {
+   "video_id": "v_0pcrpO0Gd8M",
+   "items": 12,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_0vQs3ztG7vg",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_0y4mO86t4Z0",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_0y_5NIIvUzI",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_0yi-nkwLEnI",
+   "items": 13,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_1517CiM5c0A",
+   "items": 27,
+   "sec": 1.3
+  },
+  {
+   "video_id": "v_1MBVaveQDd8",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_1PQiq8zajCE",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_1UgjxeAPq_A",
+   "items": 28,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_1cLxW-FhgpA",
+   "items": 13,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_1jWMd8QaN5s",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_1jl5qtS4mNQ",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_1zEcIngghq4",
+   "items": 7,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_224E-VtB4k4",
+   "items": 41,
+   "sec": 1.8
+  },
+  {
+   "video_id": "v_231pbDe3uQc",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_25Wxe9TQzY8",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_2AQg1DDVYHI",
+   "items": 20,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_2PFU_Ee0x14",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_2ahuZDlObAQ",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_2aw1pVJsnKs",
+   "items": 14,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_2iW1Eq9SDW4",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_2mXGnG6ZBDA",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_2oNsMva04MM",
+   "items": 10,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_2oc0OBWkYfg",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_2oizmWFx4PA",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_2tO1ApNwXpQ",
+   "items": 4,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_2tf414bkudE",
+   "items": 7,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_39HCogCoD7Y",
+   "items": 21,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_3G1T_V102GA",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_3G9zc_SEOHM",
+   "items": 23,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_3ImTO0bzXPA",
+   "items": 21,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_3JcvtncHhLw",
+   "items": 13,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_3JrxcNxNMU4",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_3K_8CdJS9lE",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_3L0MnbQkLWM",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_3O2acf8oRVA",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_3bi2XM3scQA",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_3cQg4XOkC5Y",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_3dAJEnMn6QA",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_44FeihJUKvM",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_45WdXofnTkI",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_4NSWcmO_u4I",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_4ZoBfU4b5Ko",
+   "items": 12,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_4eHP5IvDl6o",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_4fQUWOuFjwQ",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_4qZckue0QU4",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_4sm-tTbfamM",
+   "items": 15,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_4vOxhqUbHL8",
+   "items": 13,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_50b9lVikSeo",
+   "items": 3,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_59R_1aBnFn4",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_5C0G3BQ-Nds",
+   "items": 22,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_5I0K3y27EUM",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_5KYUiMysyb0",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_5OWJ7WqKWMU",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_5T_P4x0q0VM",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_5c8HvpeRWrc",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_5dXi-tAGqbs",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_5fW_2c_kKfc",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_5oy5Yi6fzJU",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_5rVXCKLihyg",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_5ssP_EapV9Q",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_5zYETEiYiCQ",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_64UBH371Jj8",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_66nA52ux2Sk",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_685wnEW1Uq4",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_69X7tP6p7E0",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_6DXH6kwMe-Q",
+   "items": 26,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_6VUsbs84lCc",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_6Y8wppTQFPo",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_6Yn2U58qxPs",
+   "items": 10,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_6hjRnngC73o",
+   "items": 11,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_6kgJx6ahgq0",
+   "items": 13,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_6pnabYJdqxc",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_6r3qgd1y5KE",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_6rfFmqz6s8M",
+   "items": 11,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_70rKlFJdkKw",
+   "items": 14,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_7FPvAakfM9Y",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_7LimgSQsHm0",
+   "items": 15,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_7QxUtHqQdbY",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_7SxEQiFHGm8",
+   "items": 20,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_7X3wPRKuAsU",
+   "items": 10,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_7ZbH4vHTmVs",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_7_HWPDDW7Cw",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_7ghaFHKMUZ0",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_7mDiIJ9r4EU",
+   "items": 25,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_7o-2My6U3GU",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_7tlXgKBTD_0",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_7vgokK5_Pvc",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_87JvCGMC514",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_8Da6w-Eg3Ko",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_8Kv7piYg9yc",
+   "items": 12,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_8P1vKpL3Zcs",
+   "items": 28,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_8Q-P5KEvXN0",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_8QEG_1GhoEc",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_8VPjByN_v9w",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_8_jbsmj5Z9w",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_8cbHNUbu3Tk",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_8jyqeivzs2M",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_8s3b1f6OMw0",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_8uV6u0QcTSs",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_8v2ewQE-QK0",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_9-yueOtwiL8",
+   "items": 36,
+   "sec": 1.5
+  },
+  {
+   "video_id": "v_90vop6PS2Y0",
+   "items": 11,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_96c3BWVDoq4",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_97LW-ivu01A",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_9FK7tjzBKio",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_9PY28-zQhm4",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_9_zC7CdvYu4",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_9dSOQrpovQI",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_9jivQgF6J1g",
+   "items": 16,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_A0XGYLim9IU",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_A3160tXXLGg",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_AFtFitXAFks",
+   "items": 28,
+   "sec": 1.3
+  },
+  {
+   "video_id": "v_AJ_a4fE-rR0",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_AK-9sj8btp8",
+   "items": 28,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_AKShRE_4eTA",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_AMMECm7Huhk",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_AUFI2wx5Z48",
+   "items": 12,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_AUPs7Ukfc1I",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_AVIMCVsLrVw",
+   "items": 31,
+   "sec": 1.5
+  },
+  {
+   "video_id": "v_AauepSs1kUU",
+   "items": 27,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_B1DNoole3Wo",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_B5Ea3Bs8hC4",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_B8KJJecq2F0",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_BCRFFkvfB_Q",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_BDQHEemWnSk",
+   "items": 23,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_BEtftLo6NKQ",
+   "items": 21,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_Bh35Q9vNsSA",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Bh8RcPBQjxo",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_BioBrxuKOsw",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_BngR6rNiO_g",
+   "items": 18,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_Boa880LnJ3w",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_ByF8Pg3xXNA",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_C1IuvUSmcvA",
+   "items": 26,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_C8Toxe4fE30",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_CAG75_XxmEE",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_CG-itBlFOzc",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_CGIrDfEP5lE",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_CL6TbOgnLzA",
+   "items": 33,
+   "sec": 1.3
+  },
+  {
+   "video_id": "v_CNdCnkKhitI",
+   "items": 23,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_CQ4dPckD_Xc",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_CSsilC4QbB4",
+   "items": 26,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_CUG8vpMIFEQ",
+   "items": 33,
+   "sec": 1.4
+  },
+  {
+   "video_id": "v_CXbVcrVgNzQ",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_Cm8hWFFA16I",
+   "items": 19,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_CocYQOgnegg",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_CvmhLCrOjhM",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_Czw85LWCGes",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_CzyMYAvKE2E",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_D-0MV6LRvbs",
+   "items": 28,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_D-wP7_1A_Kw",
+   "items": 15,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_D0pVkTEYQg8",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_D1E_KJRxGvQ",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_D5jLypnn6Ps",
+   "items": 20,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_DAv8CEings8",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_DCjklOgbzGs",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_DRSH-_Ye9eE",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_DVXOr56dlKg",
+   "items": 17,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_DW7Zm9DzEDk",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_DWsO49YhWUI",
+   "items": 11,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_DYwF_1xX4dU",
+   "items": 12,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_DZx2G-OZAPk",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_DepG0r3JiV4",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_DfOiHMcrCbs",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_DinaQYSgbtg",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Dl0JNkGbZT4",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_DxhdDYQkQU8",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_DzxPreFrmFE",
+   "items": 11,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_E2NKQZNMAO0",
+   "items": 31,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_E3IP4Y8e_ho",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_EGrXaq213Oc",
+   "items": 20,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_ELlRh3gjpeE",
+   "items": 20,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_ETHVjrG7S4k",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_EWWCQH6WbtQ",
+   "items": 11,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_EXxckPa76vc",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_EbQJuDQdW8U",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_EiXW33yuAcw",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_El4QfhJ6RvE",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_EwEV5_sHGJk",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_Ey2SmPzJTKM",
+   "items": 20,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_F559bkkKSp8",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_F9Wv_Lxe_QM",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_FExyWFc1nU0",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_FFyJjF4MjHM",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_FGFPyp9nJug",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_FLJzzot6F-s",
+   "items": 14,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_FNAt8Pew0HA",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_FP0tI2Tjigs",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_FUvUDCZxAO8",
+   "items": 10,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_FZk40J_drws",
+   "items": 17,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_FbmK-7sZ3O4",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_FeWZkO6kZl0",
+   "items": 23,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_Fi2Al65EH0g",
+   "items": 14,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_FmDGejzydo8",
+   "items": 28,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_FnbVnRX6WxQ",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_Fr9F2xRLd0A",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Fyi7pbkKk7w",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_G3H3Gflf1SM",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_G71xFbDSSno",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_G8OyFOhVGCI",
+   "items": 15,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_GD9SfOn3irM",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_GG_Bi89pNlg",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_GIy6ZbAooOQ",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_GOZ305xZvz8",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_GbykXyc8LA8",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_Ggtcmy29TxE",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_GnLUmMkyvCo",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_Gq8-XVrlAt4",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_GvJxJf4m6_M",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_H4wC2d_Vbog",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_HEw5wIWVpWE",
+   "items": 27,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_HImOluKZgp0",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_HLZLkI1NYAs",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_HM_rHjh-wqQ",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_HNvolNt5RU0",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_HQP20PGfwYM",
+   "items": 21,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_HQk5hngL4Us",
+   "items": 24,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_HWV_ccmZVPA",
+   "items": 11,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_HYAlS44yzdo",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_HZ0tf9Cp340",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_HcZ3irBAcE0",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_HeOj7jZ0igI",
+   "items": 10,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_HfN967uah8o",
+   "items": 11,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_HgOHqD0lWTE",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_HguqDEvSN68",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_Hj3kEemIPic",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_HlhQ3-WOdgI",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_HrKO4BfXVbk",
+   "items": 9,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_HtkuvF7VbSQ",
+   "items": 12,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_HytB88Fhqw8",
+   "items": 19,
+   "sec": 1.3
+  },
+  {
+   "video_id": "v_I5g6I-FOguQ",
+   "items": 9,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_ICl9CT-9fKY",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_IEtCboPbTXI",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_IJ76Wtgg2g4",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_IN4nGNF9gi8",
+   "items": 20,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_IRvFx8K0gAI",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_ISHKwbnOzXY",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_IaT8-cA_AVU",
+   "items": 19,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_IajP-SB2D5c",
+   "items": 16,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_IiCN1md2MV4",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_IjULOynkK5I",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_IkbEC202hYg",
+   "items": 17,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_Iq9cAZxki9Y",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_IsHMvAfUOGs",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_J1fcLhB-Slg",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_J2gGPC98yec",
+   "items": 1,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_J4hnBPgwDlw",
+   "items": 7,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_J4rzLO4u_pI",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_J8pZtBhpqMI",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_JDg--pjY5gg",
+   "items": 18,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_JGuVc7z_YOQ",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_JHHHuKeA-WQ",
+   "items": 13,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_JHYMG87h3XI",
+   "items": 10,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_JKZ-3N1fYL8",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_JLA4Ck8_BRI",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_JMlNfZlOyX8",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_JRs2MpyP0SQ",
+   "items": 14,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_JTQsElq5UN4",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_JTrwGfPJNzU",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_JZN0L8pp5hY",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_J_CJSmMFWlg",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_Jd5tpIdMGh8",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_Jd6dM5p91M4",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_JfifgnVgJEU",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_Jl2lDgcsvmA",
+   "items": 21,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_JmL6BiuXr_g",
+   "items": 23,
+   "sec": 1.3
+  },
+  {
+   "video_id": "v_K0MzjnMzbj4",
+   "items": 21,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_K2Pws9z20Do",
+   "items": 45,
+   "sec": 2.3
+  },
+  {
+   "video_id": "v_K7f0co9akMI",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_KFS_lGlO-Ew",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_KI6FNa3BwMM",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_KLr1ZVJDFDs",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_KRGiJIHSd9E",
+   "items": 42,
+   "sec": 1.6
+  },
+  {
+   "video_id": "v_KZyg_UYyL0s",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_KbEoaYhMZ6c",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_KfzVxgHEyzI",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_KgEHEyz3oKw",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_KgM8_YBJbM4",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_KgccYb6ufPY",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_KjUxjcpIG_Y",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_KoHzXi7Usl8",
+   "items": 26,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_Ktun1-2Y540",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_KxJpfKZbNiI",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_Kyo1nkGKRqw",
+   "items": 12,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_KzZlSbM16aY",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_KzogfJrOqJE",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_L21zcZlFfIY",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_L36MIRUpcrI",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_L54gbbqtxOg",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_L963epA4MFU",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_LAicExwwM54",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_LCLDhKiMAPA",
+   "items": 18,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_LGt_KpgXymU",
+   "items": 32,
+   "sec": 1.7
+  },
+  {
+   "video_id": "v_LLFhSU-XuTI",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_LTPrtyWIcA4",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_LYqfB7HsQwQ",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_LYqq0dPB-U8",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_LmioUbGNv04",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Lp3c3nwHrqM",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_LqCg09IRp-o",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_LygR7ds26JY",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_M0sa3xWhFGo",
+   "items": 21,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_M2wdIwZMNm8",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_M4npKXFKxPA",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_M6FdaEstXbI",
+   "items": 16,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_M7Lc8nh9auA",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_MAyYq3HilFc",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_MHo5kioyrFM",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_MIQiVsnwcWE",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_MMVfzKCnpnI",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_MOvLBw1EzmI",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_MSSb3wPd5hM",
+   "items": 12,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_MT852hP9wVk",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_MXDeLfF5rok",
+   "items": 16,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_MaJlWFemO68",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_MjRsR_7ECi8",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Mm-bwu8Q2IU",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_MsalIjwP3no",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_MwQTeFD0OKQ",
+   "items": 29,
+   "sec": 1.5
+  },
+  {
+   "video_id": "v_Mx6Gt14tnmY",
+   "items": 19,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_Mz-yz0fQ_Hk",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_N9xp9VbpklQ",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_NBXH7A2EO7Q",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_ND9mMyNjm5M",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_NDyc4PZE954",
+   "items": 19,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_NFErgnaSRRY",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_NIJTz15ikgA",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_NJjoTu1vS7A",
+   "items": 28,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_NjzUWVoc8rw",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_No5ZwqHdEQU",
+   "items": 19,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_NvOo-wtEPPk",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_NzxZdC-63LE",
+   "items": 22,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_O-YKLVm0ciI",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_O1WvjCFqLz0",
+   "items": 3,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_O2Y6rn4gFd4",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_OFKGyZxazQk",
+   "items": 10,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_OOqGdga8t4s",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_OUpTPRtEITY",
+   "items": 10,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_O_tZAD_opA4",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_OiL6Aj0gC14",
+   "items": 17,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_OlH5t7EKOKM",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_OsrRpGbIpKA",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_Otm5TV4XI7w",
+   "items": 14,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_PAGuZzrzSO4",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_PDjtB578yRk",
+   "items": 13,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_PJgy8J1f3jg",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_PL1JmxPH7y4",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_PLqTX6ij52U",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_POYg9zju63U",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_PRT0Z9HPF4U",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_PY6WgOIZlhw",
+   "items": 18,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_PaAJ-6HT6bw",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Q3tPDohXUYc",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_Q7cgJD7-sEM",
+   "items": 15,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_Q8iXOTXdy2Y",
+   "items": 16,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_QBXswoKU4S4",
+   "items": 16,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_QBqfrJzcrns",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_QCeGGnd4QB0",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_QDTo_ss6INM",
+   "items": 16,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_QHn9KyE-zZo",
+   "items": 29,
+   "sec": 1.4
+  },
+  {
+   "video_id": "v_QTPz2j16KFk",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_QUJXOFPJ_YI",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_QV4E2B0AdGw",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_QVe7NojAHjY",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_QZWyv6SShks",
+   "items": 8,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_Q_W0GL3ljUY",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_Qci4EFEIZuo",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_QeL3ScQVelo",
+   "items": 8,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_QjaEDlh805g",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_Qnr73D2zIjU",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_QoTM5tmcJeI",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_Qre7RVxEn78",
+   "items": 13,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_QuEHZ2Y3H40",
+   "items": 16,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_R0YS8JS_0rk",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_R1Q-KP8GHFE",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_R2EZlSlDCuE",
+   "items": 14,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_R7DhZaY3A08",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_R8WbSI3m1lI",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_R9qRR8CcSJA",
+   "items": 3,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_RHb_nF11Scc",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_RLMvrl_vaqc",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_RPkH81M6-NE",
+   "items": 12,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_RTM6iJxc-G0",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_RVHx_Otzcl0",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_Rai5nKbB6wU",
+   "items": 31,
+   "sec": 1.5
+  },
+  {
+   "video_id": "v_Re-SsHmajds",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_RfchfRzuV8I",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_RhOV_K2XzZA",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_RseCMmSvcPY",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Rvx2EoMScKg",
+   "items": 12,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_RzMKERQ9vOU",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_S3EA0yDdaWY",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_SBj7yuFEwQI",
+   "items": 9,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_SL7iKDqir6g",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_SeVftOMjNMM",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_SfQku6CicrU",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_SnZnAVuMn4M",
+   "items": 13,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_SrA6k_iQNGA",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_SrKGO2Xu670",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_SrcZRhXkr2k",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_StTr5O_wGXI",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_SyOdA4ZKEtQ",
+   "items": 10,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_T3bTwmccIEQ",
+   "items": 19,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_T7Mg-Owb14Y",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_TDZsE3yValQ",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_THOLslLjRqs",
+   "items": 6,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_TIAAUayALPI",
+   "items": 35,
+   "sec": 1.3
+  },
+  {
+   "video_id": "v_TIEzvhv6xaI",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_TUMk0wpBiP0",
+   "items": 31,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_TVPiI9551As",
+   "items": 23,
+   "sec": 1.5
+  },
+  {
+   "video_id": "v_T_5ANYuDWOA",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Ta_Kf0dCd3U",
+   "items": 12,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_TpgtCuYz0RQ",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_Tsht1n005fI",
+   "items": 15,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_TxYZLJQOHvY",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_TxgvL4ZJZbo",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_Ty0BvWyYPVA",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_Tzm6TEManmQ",
+   "items": 38,
+   "sec": 1.7
+  },
+  {
+   "video_id": "v_U40FhqwfBvs",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_U9Dcet1qdRE",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_UGKGBBAckJw",
+   "items": 3,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_UGujWA07GkM",
+   "items": 9,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_UIPTzsWiGSU",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_ULwdDmQ8Z_8",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_UUjTMDSUvs0",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_UWTpfygMUQw",
+   "items": 14,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_UadYaZOC6B8",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_UajYunTsr70",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_Uc1_7BXtXZs",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_Ue90f5r-2Qw",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_UfjR8ewF8xo",
+   "items": 15,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_UgXPt2LydrY",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_UmH4VPH0KG4",
+   "items": 11,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_UqSjGwxBuqA",
+   "items": 15,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_Usowsx0PDbA",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_V--Xz2FtJXA",
+   "items": 22,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_V1SEaTS9hos",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_V9MTU7xLukc",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_V9_mEvC24nk",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_VNUVKrN4ndc",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_VRwI8Iydb_o",
+   "items": 21,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_VUlsdTzaKV4",
+   "items": 21,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_VaT3qsoHPQ8",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_VcQHv5PHb-M",
+   "items": 20,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_VdY1Shdks6o",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Vg043D46E7Q",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Vn4wrgBpgP8",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_Vnj0j648Emw",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_VrNHEv6aR38",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_VthI1KPjEq8",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_VxoBV76IkLM",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_W1krUTxgsMc",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_W50sQxSWDwM",
+   "items": 19,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_WCCkmuFrSQ0",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_WFqr6QPsszQ",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_WGEKoGRIJGk",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_WROGzgOpPXc",
+   "items": 39,
+   "sec": 1.6
+  },
+  {
+   "video_id": "v_WRc1Jv1j3nk",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_WZeMQ-5dFlM",
+   "items": 21,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_WhBnR7yIvJc",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_WrFNI5GQFPM",
+   "items": 13,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_Wrbf7c58IuU",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_WtNvqSFTgxI",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_Wyr2o0lsSTU",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_X5UoLcloHIM",
+   "items": 16,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_X82bc2v5kcM",
+   "items": 15,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_XCJ2StGMgW4",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_XDBugI_CcYs",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_XH-YlSbgxkY",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_XKu57UKSqPc",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_XLdqEn8pqis",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_XYW6F_4qKJU",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_XZZRyOhxQBE",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Xj1R81SK_zs",
+   "items": 11,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_XnvaW1HQyg4",
+   "items": 3,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Xt86M-mRxi8",
+   "items": 12,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_XuG2V9gDD9M",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_XvM1rCVQWWY",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_Y1UwPTU61uk",
+   "items": 11,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_Y2UkP0rySHA",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_Y5zJT3BjIxM",
+   "items": 20,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_YAhHfaXnpKg",
+   "items": 15,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_YBK6SfHd-0Y",
+   "items": 12,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_YNnyUVFE4uM",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_YNo7-L8VQWw",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_YRMbCxetWtg",
+   "items": 12,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_YTuQrhSKkNE",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_YWfLZFXwjTE",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Yc9pZ8Vy-3s",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_Yd3G3732WbI",
+   "items": 19,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_YjE1by2PX08",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_Yk3pQ18So90",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_Yl85vnsndx0",
+   "items": 17,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_YlK_P4Ys6hE",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_Yu18MvEn-To",
+   "items": 3,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Z0mxEFOm_Wc",
+   "items": 12,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_Z2KHO87wHzg",
+   "items": 16,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_Z47QGlaQ1NE",
+   "items": 13,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_Z4yZr5dIMec",
+   "items": 23,
+   "sec": 1.4
+  },
+  {
+   "video_id": "v_Z6l2Yu9Q0mU",
+   "items": 10,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_Z7ZODw0C_hY",
+   "items": 10,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_ZBoa0UN86Qw",
+   "items": 14,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_ZFJkIiqOErk",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_ZGK-w7-bkNw",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_ZGL-PmMopeM",
+   "items": 25,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_ZUM89wyBcYY",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_ZWlwKbuK2fM",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_ZWudhOEyE_0",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_ZWzPz-LX9Qg",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_ZXlJIrRiXrA",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Z_hwYD3_lBY",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_ZefWc2tgltY",
+   "items": 7,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_Zguc8yykcgk",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_ZlwkO1oFBHw",
+   "items": 9,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_Zn84iOuIkDs",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_ZojEQYIV_o8",
+   "items": 17,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_Zomv5zlkkEc",
+   "items": 11,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_Zw4illqWzFI",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_Zxi0V2pBPlA",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v__1vYKA7mNLI",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v__8HTgaTPFRo",
+   "items": 3,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v__8aVDfNQtq0",
+   "items": 23,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v__CMIO5R_OGA",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v__D9oML1HvVw",
+   "items": 13,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v__DlDtsPxdyY",
+   "items": 11,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v__GQaltSDMAk",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v__HMwzNA9DNY",
+   "items": 13,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v__MR8G1jwM4o",
+   "items": 9,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v__MWyhJS4KbM",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v__Wag6CT_0j8",
+   "items": 13,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v__Zq8ugolzlA",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v__aEHpGmhHe8",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v__yFOkxb22RI",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_a0Zlu4AvdnI",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_a2HjLtnVDaY",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_a68fUj833qg",
+   "items": 16,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_aAY_M6M26TI",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_aGlfi9PqRdY",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_aIXUWoP-L-E",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_aNE5ZWD5E34",
+   "items": 18,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_aS0wGPhD48o",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_aUCdj7acYos",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_aVH9QsSATKM",
+   "items": 23,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_aYrhuTGO440",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_ah3tGziTbds",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_aoY0XhAXm7M",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_arnKDX_ToxE",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_ayDMt_8KajY",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_bCEdkW675dQ",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_bEcSrzeCGyA",
+   "items": 14,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_bHAzuAnnvcU",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_bON69f83fSY",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_bQGegLwVc8I",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_bQhCEXZwnMM",
+   "items": 9,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_bSZnvk2Cx28",
+   "items": 15,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_bc-DycGxV9E",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_bfBTnUiGVUo",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_biyf6Q-xF0M",
+   "items": 27,
+   "sec": 1.3
+  },
+  {
+   "video_id": "v_bmoS216hsoc",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_bvnXdr-Hre4",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_cIRMaWUTHuk",
+   "items": 20,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_cKMGacBQX0E",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_cLTDcBhgRw8",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_cY541XSdz50",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_c_DQ7Y8ZRBQ",
+   "items": 20,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_chMp_uvII5g",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_cw0HRDIQ10I",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_cyhWzLsM29E",
+   "items": 13,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_cz2ESqP3PDk",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_dAcdSkaoK64",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_dAiqJJKezPE",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_dBCiKzkJogg",
+   "items": 24,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_dFlmzpAb6AQ",
+   "items": 21,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_dGHryLMDBIU",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_dGxJGvw_sUg",
+   "items": 20,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_dJ0kxnyVzFI",
+   "items": 22,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_dJknA-jTNGc",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_dKiy-7TZqeI",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_dL-ybVv7Sgs",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_dQR6VEemP24",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_dcEdjqyHj8M",
+   "items": 9,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_ddLFSNa3ci0",
+   "items": 12,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_dnQcp43wbRY",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_dySzHZniFCo",
+   "items": 20,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_e51ld7ANyQg",
+   "items": 22,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_e8MK2naV6E8",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_eA5ANAdLvFE",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_eBlYGGmeBY0",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_eKiRykHu734",
+   "items": 20,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_eZbdiuUu0S8",
+   "items": 14,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_e_0bMJEFiN8",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_egT7FYHlWho",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_eic6dpU0ytM",
+   "items": 15,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_ekJtPwfLM-M",
+   "items": 6,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_ekbZecn088U",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_ep2Kyk8CHT8",
+   "items": 22,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_et029cxyEOs",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_ev-RTtbVjFI",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_exCENNu1qBU",
+   "items": 18,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_ez9pf35BMtc",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_f11zga3X2L4",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_f6j6lb0AaxM",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_fG0nn2IVdDM",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_fJ4xMCc5SKk",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_fJCkM6secVM",
+   "items": 10,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_fKy5rh-SoTM",
+   "items": 16,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_fO8b3U8fuGo",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_fQB76oAKOQc",
+   "items": 17,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_fWVUEOVUzS4",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_fZQS02Ypca4",
+   "items": 15,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_f_BzYUCp4J0",
+   "items": 10,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_fk_hkHmnmJo",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_fklBsM-H7-Y",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_fnPX_0Rs4eE",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_fpIcr1RaEDc",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_fs-goyuhTi8",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_g0upuaWM74M",
+   "items": 15,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_gJxR-KzawO4",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_gLfvk2SSj1c",
+   "items": 11,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_gMLA3a0FMS0",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_gWz4P3Jnis8",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_gXffXyAkcHM",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_gpJ7veSnhUs",
+   "items": 15,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_gtAl_FkXdR8",
+   "items": 25,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_h1t5QZjERms",
+   "items": 20,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_h4Cf5u1j0TU",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_hBjVRKwCUNA",
+   "items": 12,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_hDPLy21Yyuk",
+   "items": 3,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_hRuHqoXEvsI",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_hbHkS0GAOLE",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_hchuVbHYK_k",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_hhQ1Xbytds4",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_hj7rkE0fPsE",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_hjuvoK5En4s",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_hmb86jpgWfE",
+   "items": 17,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_hrwcr7BxS5I",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_hryx3zm06U8",
+   "items": 12,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_hsPepNAzu_Q",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_hzeK-DdGOsc",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_hzpFVURhKwo",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_i1CVl-0-gJE",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_i5-OVkjT0nM",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_iAQY-FHckIM",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_iL5abexk3vQ",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_iMB_mb11KWM",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_iSJ87SnNLPc",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_iS_ms9ajumY",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_iZk3PH8ghlI",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_i_tMiGS11fs",
+   "items": 18,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_id4XtnLsw7c",
+   "items": 16,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_ieWgalZPc2g",
+   "items": 22,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_igrjxhf0XyY",
+   "items": 10,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_iiqaJGokpEw",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_ijgLl3PHHE0",
+   "items": 26,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_isUCIXYjOXE",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_iwMXYbYyJy4",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_ix40OdQd7iE",
+   "items": 15,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_izZqZFVpW4c",
+   "items": 10,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_j2ESEJmy7aA",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_j4-w606GnYw",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_j4Ru2L4u0Qk",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_j4iaeT5xIdw",
+   "items": 33,
+   "sec": 1.4
+  },
+  {
+   "video_id": "v_j7Tk8I_DCtw",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_jExOw6W1I3E",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_jPaeFy4Phz4",
+   "items": 10,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_jQR4Hhaf8o8",
+   "items": 24,
+   "sec": 1.3
+  },
+  {
+   "video_id": "v_jUmfhYsA5r0",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_jVC3DZdphYM",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_j_YzK7aHTIA",
+   "items": 15,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_je5KvCND9xo",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_jimvzigX1ak",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_jnOqi_9KJiE",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_jprf0pE-4uI",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_jzNdWjZm92s",
+   "items": 27,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_kAQML4pRtck",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_kFP91VjB1AI",
+   "items": 15,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_kGvs0Nv5zJo",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_kQ7ensWEW08",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_kRom61pt8zk",
+   "items": 15,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_kUQ4bTeoG-Y",
+   "items": 13,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_kW4ajodPtWU",
+   "items": 28,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_k_7hLIwul48",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_knnQ99kDt8w",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_ko89yQozE-4",
+   "items": 13,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_kpAwQpA1nPs",
+   "items": 16,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_ku65ME0vW8s",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_kuJO1VapxuQ",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_kwaCAq-9LnM",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_l0btLzdAeuM",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_l7gWFOa7FnI",
+   "items": 16,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_lCX7y_KAihU",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_lEGetBydfl4",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_lETAKUG4pQw",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_lL2XqxgNIeQ",
+   "items": 18,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_lRB6XvAm_FU",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_lSgkR94_h8Q",
+   "items": 10,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_lc-piYwzqsA",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_lfH_S2LTEXA",
+   "items": 25,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_lgu-DBDWlEs",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_lq20hEghHtU",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_m1aF1CVo-s8",
+   "items": 4,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_m3yLm_dJU94",
+   "items": 19,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_mKm75VWThAI",
+   "items": 25,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_mNM-JUC7ZEA",
+   "items": 13,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_mOISOUKHpNM",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_mUsjm4oBBvw",
+   "items": 27,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_mZ1Di2gg-I4",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_mglEC2-MH14",
+   "items": 22,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_mk3srKjFB3A",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_mpLYUgMhacA",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_mqwC7rqeXsk",
+   "items": 14,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_mr2wnh2GwL8",
+   "items": 21,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_mwUP1yZQsh0",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_n-BJ753InB0",
+   "items": 37,
+   "sec": 1.5
+  },
+  {
+   "video_id": "v_n1NqFiDdlEU",
+   "items": 11,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_n4apOkL24BE",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_nB50V0OBto0",
+   "items": 24,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_nHwqBo0xvog",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_nKn2uQTVo-U",
+   "items": 22,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_nLAm7USuYbA",
+   "items": 11,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_nLdRqOTb0Ik",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_nS9PgniAQAE",
+   "items": 12,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_nXNczyQpljQ",
+   "items": 16,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_ncXZIWMNKZQ",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_ncgzVLi_hlI",
+   "items": 20,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_ne7uJQ0MUtE",
+   "items": 8,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_nfjIQXyL7_Y",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_ng14GLT_hHQ",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_ngxs6ngJR4k",
+   "items": 24,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_nibek2g971I",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_nrvB8pcrY7o",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_ntS2PA5YWuA",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_o86qcfpzO0g",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_oCicjtc1t9Y",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_oDZlW0OgEgg",
+   "items": 13,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_oEDBkmmVKM0",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_oKauZV0DHHk",
+   "items": 20,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_odbjmsyfJe4",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_okSvWjK0okw",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_optJ47P_5Ys",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_ow9bWn5gOvg",
+   "items": 16,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_p-vfyM7ew04",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_p3vw2UJvLZE",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_p42wxuN8MZE",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_pHiulmPx7ek",
+   "items": 25,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_pMDFkrK0KRc",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_pPrW3iW0DA8",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_pb0k7YrMwZY",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_pem8BpCspUM",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_plMBtIbzX6w",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_pn41XETdQB4",
+   "items": 36,
+   "sec": 1.4
+  },
+  {
+   "video_id": "v_prqwtY9cn6s",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_puPMvwv2kmg",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_pwKZRo19Vf0",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_q5tYHwZLRYU",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_qMJi2nXWOkg",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_qNHfEf72V3g",
+   "items": 15,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_qTAG23IVSeM",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_qVuRcevXgMk",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_qXi05KUFOSk",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_q_nBBJS-eJo",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_qeyFjCAA_dg",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_qjacthwabek",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_qmKSDwVvxVk",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_qokr0bO828E",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_qrvPTE0kb5U",
+   "items": 18,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_qx1FNJxiUuE",
+   "items": 23,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_r-_JFgDJRrQ",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_r-iXUXMP4DY",
+   "items": 28,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_r8AXq1Q5bn0",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_r8DXz1FOb90",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_r8hXEpP7HH0",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_rIr091-LMGY",
+   "items": 19,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_rQZIJBinOsw",
+   "items": 17,
+   "sec": 0.9
+  },
+  {
+   "video_id": "v_rSxO9uspxT8",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_rWdXyKZnL2U",
+   "items": 6,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_rXgxlwrRFTg",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_r_jey4tT7zo",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_rdkPwRWW91s",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_rmzMfd9ftU8",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_roavmdw1ORo",
+   "items": 10,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_rqmi-DjYp0U",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_rrc9Ph5juXM",
+   "items": 34,
+   "sec": 1.4
+  },
+  {
+   "video_id": "v_rwxSphRRIL8",
+   "items": 13,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_rxfkWIGZtlQ",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_s0-xTG38cPw",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_s2ra7HNzIF0",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_s43eZJ0hy44",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_s4Ryxk3TxKA",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_sCj-ME5RkLY",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_sCxGclun1E0",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_sG3JpMuXFnU",
+   "items": 14,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_sODu6d-3zAQ",
+   "items": 3,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_s_VFaQTlskE",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_s_XdqaQj0uI",
+   "items": 17,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_saB1t3Znhk0",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_sbr3HKm2Y9I",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_slQuWp_rMTE",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_spJaetMCD20",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_ssHXm1LqovI",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_sy-xNiKnfBU",
+   "items": 11,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_t2DdSm_MGXo",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_t3dHI5TeY7I",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_t7J7SugZPlE",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_tCQiu-qY9XA",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_tMM166j4YEw",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_tTkavaWq0QM",
+   "items": 31,
+   "sec": 1.3
+  },
+  {
+   "video_id": "v_tY6UFSLtIoE",
+   "items": 39,
+   "sec": 1.4
+  },
+  {
+   "video_id": "v_tZzse87ICr8",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_tcGO-GHcQIQ",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_te5xo60oVZM",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_tfepV4CXF7c",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_tik7rHU_DM8",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_tnB7LNIcXC0",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_twJ2uE1GS2I",
+   "items": 33,
+   "sec": 1.6
+  },
+  {
+   "video_id": "v_txyXUXWybt4",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_u-yFENQQxAo",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_u9aFICSj7zw",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_uDlyfvy0NOs",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_uG_hgODoDes",
+   "items": 12,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_uOUjBTlwoxg",
+   "items": 9,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_u_HDCcby_B0",
+   "items": 22,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_ucHq8B0-1BA",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_ukPz_13Agis",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_ulV37d5wFaw",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_uwLM5n-rYmA",
+   "items": 6,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_uzUVSpklbRs",
+   "items": 4,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_v2zVnmbPmeQ",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_v6Ui5kgi2OI",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_v7OluHKECRA",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_vCeaFAiokrU",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_vFVg-ImCW9w",
+   "items": 7,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_vKC23-I4pBc",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_vL8s-b4eJiU",
+   "items": 12,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_vLL-voBPWM4",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_vbnuIUgUVXA",
+   "items": 16,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_vdq_xoRyxCU",
+   "items": 9,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_vg-FrXO1coA",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_vgXU0u-rN9c",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_vopKTwCiHrA",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_vrY1ZMqjMog",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_vutxJfF0Rlg",
+   "items": 7,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_vw065HaGq3I",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_vy91mJTl7rQ",
+   "items": 11,
+   "sec": 0.5
+  },
+  {
+   "video_id": "v_wBcP3SQ3Qg4",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_wKThOOUV6lY",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_wMwJObSq21Y",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_wUvC0TXK1PM",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_wVHD_Y5J3qE",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_wcmO0R3Kqzo",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_wu0G4yQIwKo",
+   "items": 22,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_wwh94C7NB1I",
+   "items": 26,
+   "sec": 1.3
+  },
+  {
+   "video_id": "v_x-rGfBaFQek",
+   "items": 6,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_x44fn0snUvw",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_x6Z0xTgWoVI",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_xAMZGWqRmqE",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_xDD9rWISPpk",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_xKePBw5XZHs",
+   "items": 25,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_xMuC8lmVX3A",
+   "items": 15,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_xOmfJGR5fBw",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_xSIh6JjAR_Y",
+   "items": 15,
+   "sec": 0.7
+  },
+  {
+   "video_id": "v_xV7uPiqNuwQ",
+   "items": 24,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_xXTfM9xXFQM",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_xXj-oQm-NbE",
+   "items": 26,
+   "sec": 1.3
+  },
+  {
+   "video_id": "v_xaCOYdzox0g",
+   "items": 23,
+   "sec": 1.2
+  },
+  {
+   "video_id": "v_xbcP38aF5Ok",
+   "items": 18,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_xcBJP14YBvg",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_xekPSA9h_jg",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_xftFhOCEqFs",
+   "items": 24,
+   "sec": 1.1
+  },
+  {
+   "video_id": "v_xhBvsWa0PCs",
+   "items": 4,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_xiICsWY0xOk",
+   "items": 16,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_xqI9M6QiHws",
+   "items": 11,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_xsBFnpdLWkU",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_xuq9oRm8QZo",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_xwSHzGCP6iA",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_xynscQyItDQ",
+   "items": 5,
+   "sec": 0.2
+  },
+  {
+   "video_id": "v_yA3AD9jU7QU",
+   "items": 14,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_yINX46xPRf0",
+   "items": 13,
+   "sec": 0.6
+  },
+  {
+   "video_id": "v_yKLX0iXyLsQ",
+   "items": 17,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_yToUeIIlkOg",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_yfjnahzAPSc",
+   "items": 24,
+   "sec": 1.0
+  },
+  {
+   "video_id": "v_yl37hI-Bgkk",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_ynvCxrj1UNg",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_yt0K2HWC0WI",
+   "items": 29,
+   "sec": 1.4
+  },
+  {
+   "video_id": "v_ywWHBghVyJ4",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_yxcikJ3Hp8w",
+   "items": 18,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_z7zj8stU-kw",
+   "items": 1,
+   "sec": 0.0
+  },
+  {
+   "video_id": "v_zKHMKAOb1iw",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_zL7Rz4I8UyA",
+   "items": 1,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_zPV8s8ZuLBY",
+   "items": 7,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_zPu3JBSPa94",
+   "items": 15,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_zQVUXbyCV1o",
+   "items": 19,
+   "sec": 0.8
+  },
+  {
+   "video_id": "v_zWiu-wdKeWs",
+   "items": 8,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_zg6BRB4a3Fo",
+   "items": 5,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_zh0haUMeZV0",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_zhPqZtWuhow",
+   "items": 2,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_zmmiX3_TJ84",
+   "items": 8,
+   "sec": 0.4
+  },
+  {
+   "video_id": "v_zqcJ0N_a6y8",
+   "items": 6,
+   "sec": 0.3
+  },
+  {
+   "video_id": "v_zto8JvkVLVw",
+   "items": 3,
+   "sec": 0.1
+  },
+  {
+   "video_id": "v_zwFxq1MnaO0",
+   "items": 6,
+   "sec": 0.2
+  }
+ ],
+ "stage": "index-text",
+ "n_videos": 904,
+ "wall_sec": 385.3,
+ "stage_health": {},
+ "captioner_model": "gemini-3.5-flash-lite"
+}

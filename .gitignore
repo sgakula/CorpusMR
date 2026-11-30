@@ -1,0 +1,78 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.*
+!.env.example
+!.env.docker.example
+!.env.demo.example
+
+# Data & models
+data/
+*.pt
+*.bin
+*.onnx
+*.safetensors
+*.checkpoint.json
+
+# Python venvs
+.venv/
+venv/
+emnlp/
+env/
+vcmr-env/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build
+*.egg-info/
+dist/
+build/
+node_modules/
+
+# Frontend build output
+frontend/dist/
+
+# Keys & secrets
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Claude
+.claude/
+other_architecture.md
+vcmr_architecture.md
+ARCHITECTURE.md
+DEPLOYMENT.md
+SESSION_NOTES1.md
+report.md
+reference_papers/*
+steps_to_follow.md
+VCMR.pdf
+# LaTeX build output
+paper/**/*.aux
+paper/**/*.blg
+paper/**/*.fdb_latexmk
+paper/**/*.fls
+paper/**/*.log
+paper/**/*.out
+paper/**/*.synctex.gz
+
+# Review/submission PDFs, personal documents, and generated paper bundles
+/*.pdf
+/*.docx
+paper/*.zip
+paper/

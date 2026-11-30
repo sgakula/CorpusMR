@@ -1,0 +1,275 @@
+2026-11-16 21:10:08.652 | INFO     | __main__:stage_caption_batch:107 - batch captioning 96 of 96 videos
+2026-11-16 21:10:08.654 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_--1DO2V4K74
+2026-11-16 21:10:08.658 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_--6bJUbfpnQ
+2026-11-16 21:10:08.659 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-01K1HxqPB8
+2026-11-16 21:10:08.659 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-02DygXbn6w
+2026-11-16 21:10:08.660 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-0r0HEwAYiQ
+2026-11-16 21:10:08.661 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-5c9WHk408g
+2026-11-16 21:10:12.708 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_--6bJUbfpnQ: 4 events, 8 sub-clips
+2026-11-16 21:10:12.716 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-5Q7iNtaWCU
+2026-11-16 21:10:16.105 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-0r0HEwAYiQ: 11 scene cuts -> 8 events after merge/split
+2026-11-16 21:10:16.105 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-0r0HEwAYiQ: 8 events, 12 sub-clips
+2026-11-16 21:10:16.113 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-76d-7Ju7L0
+2026-11-16 21:10:23.968 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-5Q7iNtaWCU: 2 scene cuts -> 4 events after merge/split
+2026-11-16 21:10:23.969 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-5Q7iNtaWCU: 4 events, 18 sub-clips
+2026-11-16 21:10:23.975 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-7eQ2bHNPUw
+2026-11-16 21:10:25.259 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-02DygXbn6w: 18 scene cuts -> 8 events after merge/split
+2026-11-16 21:10:25.259 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-02DygXbn6w: 8 events, 26 sub-clips
+2026-11-16 21:10:25.265 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-7wfTI8Qv1Q
+2026-11-16 21:10:26.483 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-7wfTI8Qv1Q: 1 events, 2 sub-clips
+2026-11-16 21:10:26.489 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-8awLlFLcQc
+2026-11-16 21:10:26.570 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-5c9WHk408g: 7 scene cuts -> 8 events after merge/split
+2026-11-16 21:10:26.571 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-5c9WHk408g: 8 events, 34 sub-clips
+2026-11-16 21:10:26.576 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-9l1Rh10bO8
+2026-11-16 21:10:37.004 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-9l1Rh10bO8: 32 scene cuts -> 15 events after merge/split
+2026-11-16 21:10:37.005 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-9l1Rh10bO8: 15 events, 23 sub-clips
+2026-11-16 21:10:37.011 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-_gDSRlC1kg
+2026-11-16 21:10:40.298 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-01K1HxqPB8: 1 scene cuts -> 8 events after merge/split
+2026-11-16 21:10:40.299 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-01K1HxqPB8: 8 events, 48 sub-clips
+2026-11-16 21:10:40.305 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-A6e83tl4Y8
+2026-11-16 21:10:41.421 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_--1DO2V4K74: 4 scene cuts -> 8 events after merge/split
+2026-11-16 21:10:41.423 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_--1DO2V4K74: 8 events, 44 sub-clips
+2026-11-16 21:10:41.429 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-bqaXU4s8Qs
+2026-11-16 21:10:42.781 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-76d-7Ju7L0: 48 scene cuts -> 20 events after merge/split
+2026-11-16 21:10:42.783 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-76d-7Ju7L0: 20 events, 48 sub-clips
+2026-11-16 21:10:42.788 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-CEi03j4-Bw
+2026-11-16 21:10:44.286 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-CEi03j4-Bw: 1 events, 3 sub-clips
+2026-11-16 21:10:44.292 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-cJova7MiO8
+2026-11-16 21:10:45.229 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-_gDSRlC1kg: 19 scene cuts -> 6 events after merge/split
+2026-11-16 21:10:45.231 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-_gDSRlC1kg: 6 events, 15 sub-clips
+2026-11-16 21:10:45.239 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-doxoUNGLJE
+2026-11-16 21:10:49.249 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-cJova7MiO8: 1 events, 6 sub-clips
+2026-11-16 21:10:49.260 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-DpnaHTk8PA
+2026-11-16 21:10:49.939 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-8awLlFLcQc: 5 scene cuts -> 9 events after merge/split
+2026-11-16 21:10:49.942 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-8awLlFLcQc: 9 events, 38 sub-clips
+2026-11-16 21:10:49.962 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-DzTAnE1t3w
+2026-11-16 21:10:51.412 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-bqaXU4s8Qs: 4 scene cuts -> 3 events after merge/split
+2026-11-16 21:10:51.413 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-bqaXU4s8Qs: 3 events, 13 sub-clips
+2026-11-16 21:10:51.429 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-E2dqOULQgY
+2026-11-16 21:10:59.082 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-7eQ2bHNPUw: 2 scene cuts -> 7 events after merge/split
+2026-11-16 21:10:59.084 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-7eQ2bHNPUw: 7 events, 42 sub-clips
+2026-11-16 21:10:59.090 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-e9e4ke_wJk
+2026-11-16 21:11:03.285 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-e9e4ke_wJk: 1 events, 6 sub-clips
+2026-11-16 21:11:03.289 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-E9YQ_Uhu50
+2026-11-16 21:11:03.560 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-E2dqOULQgY: 4 scene cuts -> 3 events after merge/split
+2026-11-16 21:11:03.561 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-E2dqOULQgY: 3 events, 15 sub-clips
+2026-11-16 21:11:03.566 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-erT3ckPkAg
+2026-11-16 21:11:09.130 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-DzTAnE1t3w: 42 scene cuts -> 22 events after merge/split
+2026-11-16 21:11:09.132 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-DzTAnE1t3w: 22 events, 41 sub-clips
+2026-11-16 21:11:09.139 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-faeAVsbBG0
+2026-11-16 21:11:11.192 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-erT3ckPkAg: 7 scene cuts -> 5 events after merge/split
+2026-11-16 21:11:11.194 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-erT3ckPkAg: 5 events, 12 sub-clips
+2026-11-16 21:11:11.200 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-FWGLSfI13Q
+2026-11-16 21:11:13.231 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-E9YQ_Uhu50: 2 scene cuts -> 3 events after merge/split
+2026-11-16 21:11:13.231 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-E9YQ_Uhu50: 3 events, 14 sub-clips
+2026-11-16 21:11:13.237 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-g-qMUjVA-s
+2026-11-16 21:11:17.378 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-A6e83tl4Y8: 15 events, 52 sub-clips
+2026-11-16 21:11:17.387 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-GRvxWH4axc
+2026-11-16 21:11:19.246 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-doxoUNGLJE: 2 scene cuts -> 8 events after merge/split
+2026-11-16 21:11:19.247 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-doxoUNGLJE: 8 events, 44 sub-clips
+2026-11-16 21:11:19.250 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-hEr3ydGyoM
+2026-11-16 21:11:20.371 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-faeAVsbBG0: 1 scene cuts -> 3 events after merge/split
+2026-11-16 21:11:20.372 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-faeAVsbBG0: 3 events, 18 sub-clips
+2026-11-16 21:11:20.376 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-HZtgP41I_o
+2026-11-16 21:11:20.676 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-GRvxWH4axc: 1 events, 5 sub-clips
+2026-11-16 21:11:20.680 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-jNouTszLJ0
+2026-11-16 21:11:20.785 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-g-qMUjVA-s: 1 scene cuts -> 3 events after merge/split
+2026-11-16 21:11:20.785 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-g-qMUjVA-s: 3 events, 15 sub-clips
+2026-11-16 21:11:20.789 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-Jp86pFKlsw
+2026-11-16 21:11:22.686 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-DpnaHTk8PA: 37 scene cuts -> 21 events after merge/split
+2026-11-16 21:11:22.687 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-DpnaHTk8PA: 21 events, 50 sub-clips
+2026-11-16 21:11:22.692 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-l16smV_uYg
+2026-11-16 21:11:24.284 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-Jp86pFKlsw: 1 events, 6 sub-clips
+2026-11-16 21:11:24.288 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-l18hJp8ShE
+2026-11-16 21:11:34.079 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-l18hJp8ShE: 42 scene cuts -> 17 events after merge/split
+2026-11-16 21:11:34.079 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-l18hJp8ShE: 17 events, 27 sub-clips
+2026-11-16 21:11:34.083 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-lEsnrNNZFU
+2026-11-16 21:11:34.372 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-jNouTszLJ0: 10 scene cuts -> 6 events after merge/split
+2026-11-16 21:11:34.373 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-jNouTszLJ0: 6 events, 23 sub-clips
+2026-11-16 21:11:34.377 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-Lxv663IEaI
+2026-11-16 21:11:40.586 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-FWGLSfI13Q: 21 scene cuts -> 17 events after merge/split
+2026-11-16 21:11:40.587 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-FWGLSfI13Q: 17 events, 52 sub-clips
+2026-11-16 21:11:40.591 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-M-Dr6HqDhU
+2026-11-16 21:11:42.082 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-hEr3ydGyoM: 92 scene cuts -> 31 events after merge/split
+2026-11-16 21:11:42.083 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-hEr3ydGyoM: 31 events, 47 sub-clips
+2026-11-16 21:11:42.088 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-MB6Wxglgzw
+2026-11-16 21:11:42.515 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-l16smV_uYg: 12 scene cuts -> 9 events after merge/split
+2026-11-16 21:11:42.515 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-l16smV_uYg: 9 events, 36 sub-clips
+2026-11-16 21:11:42.518 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-MFzpFMdWZs
+2026-11-16 21:11:43.408 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-Lxv663IEaI: 6 scene cuts -> 4 events after merge/split
+2026-11-16 21:11:43.409 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-Lxv663IEaI: 4 events, 17 sub-clips
+2026-11-16 21:11:43.414 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-MldnTjJ-zE
+2026-11-16 21:11:45.092 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-MFzpFMdWZs: 9 scene cuts -> 6 events after merge/split
+2026-11-16 21:11:45.093 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-MFzpFMdWZs: 6 events, 12 sub-clips
+2026-11-16 21:11:45.097 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-mX18jJkPDk
+2026-11-16 21:11:45.719 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-M-Dr6HqDhU: 1 scene cuts -> 2 events after merge/split
+2026-11-16 21:11:45.720 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-M-Dr6HqDhU: 2 events, 12 sub-clips
+2026-11-16 21:11:45.724 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-n0F3QTuxug
+2026-11-16 21:11:46.943 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-lEsnrNNZFU: 41 scene cuts -> 17 events after merge/split
+2026-11-16 21:11:46.944 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-lEsnrNNZFU: 17 events, 27 sub-clips
+2026-11-16 21:11:46.949 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-nlAKyoyIuU
+2026-11-16 21:11:47.249 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-HZtgP41I_o: 1 scene cuts -> 7 events after merge/split
+2026-11-16 21:11:47.250 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-HZtgP41I_o: 7 events, 42 sub-clips
+2026-11-16 21:11:47.254 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-NM-0NZXRNw
+2026-11-16 21:11:47.630 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-n0F3QTuxug: 1 events, 4 sub-clips
+2026-11-16 21:11:47.633 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-OH1BDqao9w
+2026-11-16 21:11:59.616 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-mX18jJkPDk: 5 scene cuts -> 9 events after merge/split
+2026-11-16 21:11:59.617 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-mX18jJkPDk: 9 events, 45 sub-clips
+2026-11-16 21:11:59.622 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-oJb3Acw-_s
+2026-11-16 21:12:05.200 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-MldnTjJ-zE: 10 scene cuts -> 9 events after merge/split
+2026-11-16 21:12:05.201 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-MldnTjJ-zE: 9 events, 39 sub-clips
+2026-11-16 21:12:05.207 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-OLPVREPy6Y
+2026-11-16 21:12:05.799 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-MB6Wxglgzw: 5 scene cuts -> 9 events after merge/split
+2026-11-16 21:12:05.800 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-MB6Wxglgzw: 9 events, 43 sub-clips
+2026-11-16 21:12:05.803 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-r_bvqjYjYg
+2026-11-16 21:12:07.093 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-NM-0NZXRNw: 87 scene cuts -> 35 events after merge/split
+2026-11-16 21:12:07.093 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-NM-0NZXRNw: 35 events, 55 sub-clips
+2026-11-16 21:12:07.097 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-rCYwovSK4s
+2026-11-16 21:12:13.413 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-OH1BDqao9w: 5 scene cuts -> 9 events after merge/split
+2026-11-16 21:12:13.414 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-OH1BDqao9w: 9 events, 45 sub-clips
+2026-11-16 21:12:13.417 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-SCRtjT7dto
+2026-11-16 21:12:13.792 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-nlAKyoyIuU: 53 scene cuts -> 31 events after merge/split
+2026-11-16 21:12:13.792 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-nlAKyoyIuU: 31 events, 57 sub-clips
+2026-11-16 21:12:13.799 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-TddN8oBvhQ
+2026-11-16 21:12:14.047 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-r_bvqjYjYg: 3 events, 14 sub-clips
+2026-11-16 21:12:14.051 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-TubttTNt90
+2026-11-16 21:12:21.392 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-rCYwovSK4s: 4 scene cuts -> 6 events after merge/split
+2026-11-16 21:12:21.393 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-rCYwovSK4s: 6 events, 27 sub-clips
+2026-11-16 21:12:21.397 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-TuxT19bogQ
+2026-11-16 21:12:22.498 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-OLPVREPy6Y: 1 scene cuts -> 6 events after merge/split
+2026-11-16 21:12:22.500 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-OLPVREPy6Y: 6 events, 36 sub-clips
+2026-11-16 21:12:22.504 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-TWiYyvt2Ec
+2026-11-16 21:12:24.514 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-oJb3Acw-_s: 10 events, 43 sub-clips
+2026-11-16 21:12:24.518 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-uR5-jYe0Ag
+2026-11-16 21:12:24.828 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-TddN8oBvhQ: 25 scene cuts -> 16 events after merge/split
+2026-11-16 21:12:24.829 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-TddN8oBvhQ: 16 events, 30 sub-clips
+2026-11-16 21:12:24.833 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-UWE4jXuLoo
+2026-11-16 21:12:25.904 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-TuxT19bogQ: 3 events, 9 sub-clips
+2026-11-16 21:12:25.909 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-UwqKYkkKlU
+2026-11-16 21:12:28.490 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-uR5-jYe0Ag: 2 events, 7 sub-clips
+2026-11-16 21:12:28.495 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-VKGwqL83w8
+2026-11-16 21:12:29.344 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-SCRtjT7dto: 6 events, 29 sub-clips
+2026-11-16 21:12:29.348 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-voGnJbk3CI
+2026-11-16 21:12:32.793 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-UwqKYkkKlU: 5 events, 16 sub-clips
+2026-11-16 21:12:32.797 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-WrOnvkUTXg
+2026-11-16 21:12:36.615 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-TWiYyvt2Ec: 16 scene cuts -> 12 events after merge/split
+2026-11-16 21:12:36.616 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-TWiYyvt2Ec: 12 events, 32 sub-clips
+2026-11-16 21:12:36.620 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-wXbBZDSIa8
+2026-11-16 21:12:37.266 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-WrOnvkUTXg: 1 scene cuts -> 2 events after merge/split
+2026-11-16 21:12:37.266 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-WrOnvkUTXg: 2 events, 8 sub-clips
+2026-11-16 21:12:37.271 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-ZBsdK10Trs
+2026-11-16 21:12:38.720 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-voGnJbk3CI: 10 scene cuts -> 8 events after merge/split
+2026-11-16 21:12:38.721 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-voGnJbk3CI: 8 events, 19 sub-clips
+2026-11-16 21:12:38.724 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_-zZJmRT9udU
+2026-11-16 21:12:39.627 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-wXbBZDSIa8: 12 scene cuts -> 5 events after merge/split
+2026-11-16 21:12:39.627 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-wXbBZDSIa8: 5 events, 8 sub-clips
+2026-11-16 21:12:39.631 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_00KMCm2oGhk
+2026-11-16 21:12:40.148 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-TubttTNt90: 1 scene cuts -> 8 events after merge/split
+2026-11-16 21:12:40.149 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-TubttTNt90: 8 events, 48 sub-clips
+2026-11-16 21:12:40.153 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_00SfeRtiM2o
+2026-11-16 21:12:41.811 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-VKGwqL83w8: 25 scene cuts -> 18 events after merge/split
+2026-11-16 21:12:41.812 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-VKGwqL83w8: 18 events, 32 sub-clips
+2026-11-16 21:12:41.817 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_00ZRoqhhb8g
+2026-11-16 21:12:42.925 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-ZBsdK10Trs: 7 scene cuts -> 5 events after merge/split
+2026-11-16 21:12:42.925 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-ZBsdK10Trs: 5 events, 12 sub-clips
+2026-11-16 21:12:42.929 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_01_BrVxYsE0
+2026-11-16 21:12:43.257 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_00KMCm2oGhk: 3 scene cuts -> 2 events after merge/split
+2026-11-16 21:12:43.258 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_00KMCm2oGhk: 2 events, 7 sub-clips
+2026-11-16 21:12:43.263 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_01vNlQLepsE
+2026-11-16 21:12:44.480 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_01vNlQLepsE: 1 events, 3 sub-clips
+2026-11-16 21:12:44.483 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_03JdaRepHkA
+2026-11-16 21:12:45.495 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-UWE4jXuLoo: 25 scene cuts -> 17 events after merge/split
+2026-11-16 21:12:45.496 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-UWE4jXuLoo: 17 events, 46 sub-clips
+2026-11-16 21:12:45.500 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_045Tkq12H_c
+2026-11-16 21:12:49.959 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_00ZRoqhhb8g: 9 scene cuts -> 7 events after merge/split
+2026-11-16 21:12:49.959 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_00ZRoqhhb8g: 7 events, 18 sub-clips
+2026-11-16 21:12:49.963 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_06Eq9tgprBw
+2026-11-16 21:12:58.094 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_-zZJmRT9udU: 1 scene cuts -> 6 events after merge/split
+2026-11-16 21:12:58.095 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_-zZJmRT9udU: 6 events, 36 sub-clips
+2026-11-16 21:12:58.098 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_06r6DtoTtSQ
+2026-11-16 21:12:58.478 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_03JdaRepHkA: 39 scene cuts -> 19 events after merge/split
+2026-11-16 21:12:58.479 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_03JdaRepHkA: 19 events, 34 sub-clips
+2026-11-16 21:12:58.482 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_079MEwdDNjg
+2026-11-16 21:13:00.912 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_00SfeRtiM2o: 26 scene cuts -> 19 events after merge/split
+2026-11-16 21:13:00.913 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_00SfeRtiM2o: 19 events, 47 sub-clips
+2026-11-16 21:13:00.916 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0_-Q1zOC3Kw
+2026-11-16 21:13:01.697 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_01_BrVxYsE0: 25 scene cuts -> 21 events after merge/split
+2026-11-16 21:13:01.698 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_01_BrVxYsE0: 21 events, 52 sub-clips
+2026-11-16 21:13:01.701 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0AbJgWxIYVI
+2026-11-16 21:13:05.278 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0_-Q1zOC3Kw: 2 events, 9 sub-clips
+2026-11-16 21:13:05.282 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0BHufmWSI6Y
+2026-11-16 21:13:09.175 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_06Eq9tgprBw: 1 scene cuts -> 6 events after merge/split
+2026-11-16 21:13:09.176 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_06Eq9tgprBw: 6 events, 36 sub-clips
+2026-11-16 21:13:09.179 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0bzSBV3jHIY
+2026-11-16 21:13:11.440 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_045Tkq12H_c: 23 scene cuts -> 19 events after merge/split
+2026-11-16 21:13:11.441 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_045Tkq12H_c: 19 events, 58 sub-clips
+2026-11-16 21:13:11.445 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0EdDWY0Zuqw
+2026-11-16 21:13:11.988 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_06r6DtoTtSQ: 8 events, 29 sub-clips
+2026-11-16 21:13:11.993 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0EepbsAtiDk
+2026-11-16 21:13:16.682 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_079MEwdDNjg: 7 scene cuts -> 8 events after merge/split
+2026-11-16 21:13:16.683 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_079MEwdDNjg: 8 events, 35 sub-clips
+2026-11-16 21:13:16.687 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0EewuppFjEw
+2026-11-16 21:13:22.969 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0BHufmWSI6Y: 3 scene cuts -> 7 events after merge/split
+2026-11-16 21:13:22.970 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0BHufmWSI6Y: 7 events, 31 sub-clips
+2026-11-16 21:13:22.973 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0F8F-ON083s
+2026-11-16 21:13:23.100 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0EewuppFjEw: 10 scene cuts -> 6 events after merge/split
+2026-11-16 21:13:23.101 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0EewuppFjEw: 6 events, 14 sub-clips
+2026-11-16 21:13:23.104 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0GWJ-VHFlTk
+2026-11-16 21:13:24.773 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0AbJgWxIYVI: 74 scene cuts -> 32 events after merge/split
+2026-11-16 21:13:24.774 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0AbJgWxIYVI: 32 events, 56 sub-clips
+2026-11-16 21:13:24.778 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0HhNhRExwSQ
+2026-11-16 21:13:26.904 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0bzSBV3jHIY: 47 scene cuts -> 38 events after merge/split
+2026-11-16 21:13:26.905 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0bzSBV3jHIY: 38 events, 38 sub-clips
+2026-11-16 21:13:26.910 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0JgcRWHCi4c
+2026-11-16 21:13:29.518 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0JgcRWHCi4c: 1 events, 5 sub-clips
+2026-11-16 21:13:29.520 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0KqeKi2CBqg
+2026-11-16 21:13:29.565 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0F8F-ON083s: 6 scene cuts -> 4 events after merge/split
+2026-11-16 21:13:29.566 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0F8F-ON083s: 4 events, 16 sub-clips
+2026-11-16 21:13:29.570 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0KTued0g034
+2026-11-16 21:13:30.728 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0GWJ-VHFlTk: 10 scene cuts -> 7 events after merge/split
+2026-11-16 21:13:30.729 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0GWJ-VHFlTk: 7 events, 18 sub-clips
+2026-11-16 21:13:30.732 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0NgQr2-AieQ
+2026-11-16 21:13:32.132 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0EdDWY0Zuqw: 37 scene cuts -> 30 events after merge/split
+2026-11-16 21:13:32.133 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0EdDWY0Zuqw: 30 events, 60 sub-clips
+2026-11-16 21:13:32.137 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0PS48XWOsKA
+2026-11-16 21:13:32.745 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0KTued0g034: 6 scene cuts -> 4 events after merge/split
+2026-11-16 21:13:32.745 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0KTued0g034: 4 events, 13 sub-clips
+2026-11-16 21:13:32.751 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0QNcOwi5bu8
+2026-11-16 21:13:33.361 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0EepbsAtiDk: 6 scene cuts -> 8 events after merge/split
+2026-11-16 21:13:33.362 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0EepbsAtiDk: 8 events, 43 sub-clips
+2026-11-16 21:13:33.367 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0RIc6mwDRaQ
+2026-11-16 21:13:36.826 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0QNcOwi5bu8: 1 scene cuts -> 2 events after merge/split
+2026-11-16 21:13:36.826 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0QNcOwi5bu8: 2 events, 8 sub-clips
+2026-11-16 21:13:36.830 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0V8mzi_89Fw
+2026-11-16 21:13:37.757 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0NgQr2-AieQ: 1 scene cuts -> 2 events after merge/split
+2026-11-16 21:13:37.757 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0NgQr2-AieQ: 2 events, 12 sub-clips
+2026-11-16 21:13:37.761 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0VVNybUx7DE
+2026-11-16 21:13:38.148 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0KqeKi2CBqg: 14 scene cuts -> 9 events after merge/split
+2026-11-16 21:13:38.149 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0KqeKi2CBqg: 9 events, 23 sub-clips
+2026-11-16 21:13:38.153 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0YHCiC7IIg8
+2026-11-16 21:13:39.400 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0PS48XWOsKA: 7 scene cuts -> 5 events after merge/split
+2026-11-16 21:13:39.400 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0PS48XWOsKA: 5 events, 15 sub-clips
+2026-11-16 21:13:39.404 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0Zg-7EgFiC8
+2026-11-16 21:13:39.933 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0HhNhRExwSQ: 18 scene cuts -> 12 events after merge/split
+2026-11-16 21:13:39.933 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0HhNhRExwSQ: 12 events, 32 sub-clips
+2026-11-16 21:13:39.938 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0ZHZ1ZqmT7s
+2026-11-16 21:13:40.743 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0ZHZ1ZqmT7s: 1 events, 3 sub-clips
+2026-11-16 21:13:40.747 | INFO     | vcmr.ingestion.segmenter:segment_video:85 - Segmenting v_0ZXc2fEDgg8
+2026-11-16 21:13:47.253 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0RIc6mwDRaQ: 20 scene cuts -> 15 events after merge/split
+2026-11-16 21:13:47.254 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0RIc6mwDRaQ: 15 events, 42 sub-clips
+2026-11-16 21:13:48.344 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0ZXc2fEDgg8: 11 scene cuts -> 10 events after merge/split
+2026-11-16 21:13:48.345 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0ZXc2fEDgg8: 10 events, 21 sub-clips
+2026-11-16 21:13:49.537 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0V8mzi_89Fw: 2 scene cuts -> 4 events after merge/split
+2026-11-16 21:13:49.537 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0V8mzi_89Fw: 4 events, 24 sub-clips
+2026-11-16 21:13:50.625 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0YHCiC7IIg8: 22 scene cuts -> 13 events after merge/split
+2026-11-16 21:13:50.625 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0YHCiC7IIg8: 13 events, 32 sub-clips
+2026-11-16 21:13:52.158 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0VVNybUx7DE: 34 scene cuts -> 27 events after merge/split
+2026-11-16 21:13:52.159 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0VVNybUx7DE: 27 events, 58 sub-clips
+2026-11-16 21:13:53.002 | INFO     | vcmr.ingestion.segmenter:segment_video:89 - v_0Zg-7EgFiC8: 4 scene cuts -> 8 events after merge/split
+2026-11-16 21:13:53.002 | INFO     | vcmr.ingestion.segmenter:segment_video:105 - v_0Zg-7EgFiC8: 8 events, 45 sub-clips
+2026-11-16 21:13:53.861 | INFO     | __main__:stage_caption_batch:126 - 911 requests, 3.05 h of video, estimated $0.59 at batch price
+2026-11-16 21:15:20.585 | INFO     | __main__:stage_caption_batch:140 - uploaded 96 videos
+2026-11-16 21:15:25.180 | INFO     | __main__:stage_caption_batch:167 - submitted batches/khlxjiqgvesqympz47k86v0gkys6r48rqpt4 with 911 requests
+2026-11-16 21:19:28.123 | INFO     | __main__:stage_caption_batch:173 - batches/khlxjiqgvesqympz47k86v0gkys6r48rqpt4: JobState.JOB_STATE_SUCCEEDED
+2026-11-16 21:19:28.474 | INFO     | __main__:stage_caption_batch:192 - batch done: 911 ok, 0 failed, $0.445 charged
+2026-11-16 21:20:19.574 | INFO     | __main__:main:296 - DONE caption-batch: 96 videos in 613.3s; health {'caption_batch': {'calls': 911}}

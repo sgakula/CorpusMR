@@ -1,0 +1,140 @@
+{
+ "result": "results/naacl/context_96_keywords.json",
+ "n": 253,
+ "conditions": [
+  "append",
+  "append_qloc_rel",
+  "timeline",
+  "hybrid"
+ ],
+ "whole_video_R@1_IoU=0.5": {
+  "append": 15.81,
+  "append_qloc_rel": 15.81,
+  "timeline": 15.42,
+  "hybrid": 15.81
+ },
+ "system_R@1_IoU=0.5": {
+  "append": 9.88,
+  "append_qloc_rel": 12.25,
+  "timeline": 14.62,
+  "hybrid": 15.02
+ },
+ "oracle_best_event_IoU>=0.5": 39.53,
+ "gt_len_sec_median": 22.9,
+ "gt_frac_of_video_median": 0.26,
+ "pred_len_sec_median": {
+  "append": 9.5,
+  "append_qloc_rel": 9.4,
+  "timeline": 9.8,
+  "hybrid": 9.7
+ },
+ "start_within_5s_R@1": {
+  "append": 19.37,
+  "append_qloc_rel": 23.32,
+  "timeline": 26.88,
+  "hybrid": 27.67
+ },
+ "start_within_5s_R@1_whole_video": {
+  "append": 23.32,
+  "append_qloc_rel": 23.32,
+  "timeline": 23.72,
+  "hybrid": 23.32
+ },
+ "start_within_5s_ci_timeline_minus": {
+  "append": [
+   2.83,
+   12.96
+  ],
+  "append_qloc_rel": [
+   0.39,
+   7.14
+  ],
+  "hybrid": [
+   -2.91,
+   1.37
+  ]
+ },
+ "shared_pool": {
+  "n": 235,
+  "append": {
+   "Loc@0.3": 22.13,
+   "Loc@0.5": 12.34
+  },
+  "append_qloc_rel": {
+   "Loc@0.3": 27.23,
+   "Loc@0.5": 14.89
+  },
+  "timeline": {
+   "Loc@0.3": 31.91,
+   "Loc@0.5": 18.3
+  },
+  "hybrid": {
+   "Loc@0.3": 31.49,
+   "Loc@0.5": 18.72
+  },
+  "ci_timeline_minus": {
+   "append": {
+    "Loc@0.3": [
+     4.87,
+     14.73
+    ],
+    "Loc@0.5": [
+     2.65,
+     9.52
+    ]
+   },
+   "append_qloc_rel": {
+    "Loc@0.3": [
+     1.33,
+     8.14
+    ],
+    "Loc@0.5": [
+     0.77,
+     6.55
+    ]
+   },
+   "hybrid": {
+    "Loc@0.3": [
+     -1.26,
+     2.58
+    ],
+    "Loc@0.5": [
+     -2.01,
+     0.91
+    ]
+   }
+  }
+ },
+ "concentration_R@1_IoU=0.5": {
+  "append": {
+   "net_queries": 12,
+   "videos_nonzero": 13,
+   "videos": 76,
+   "leave_top_k_out_pp": {
+    "1": 3.95,
+    "2": 3.56,
+    "5": 2.37
+   }
+  },
+  "append_qloc_rel": {
+   "net_queries": 6,
+   "videos_nonzero": 11,
+   "videos": 76,
+   "leave_top_k_out_pp": {
+    "1": 1.58,
+    "2": 1.19,
+    "5": 0.0
+   }
+  },
+  "hybrid": {
+   "net_queries": -1,
+   "videos_nonzero": 5,
+   "videos": 76,
+   "leave_top_k_out_pp": {
+    "1": -0.79,
+    "2": -1.19,
+    "5": -1.19
+   }
+  }
+ }
+}

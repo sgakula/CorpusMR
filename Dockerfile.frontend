@@ -1,0 +1,15 @@
+FROM node:20-alpine AS build
+
+WORKDIR /app
+COPY frontend/package*.json ./
+RUN npm ci
+COPY frontend/ .
+# VITE_DEMO_EXAMPLES=activitynet shows the paper's example searches on the landing page (hosted demo)
+ARG VITE_DEMO_EXAMPLES=""
+ENV VITE_DEMO_EXAMPLES=$VITE_DEMO_EXAMPLES
+RUN npm run build
+
+FROM nginx:alpine
+COPY --from=build /app/dist /usr/share/nginx/html
+COPY deploy/nginx.conf /etc/nginx/conf.d/default.conf
+EXPOSE 80

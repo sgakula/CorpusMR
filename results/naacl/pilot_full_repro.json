@@ -1,0 +1,266 @@
+{
+ "n_videos": 4885,
+ "n_events": 17031,
+ "n_dev": 1000,
+ "n_test": 16398,
+ "selected": {
+  "append_rule": "q",
+  "lambda": 1.0,
+  "mu": 0.25
+ },
+ "test": {
+  "query": {
+   "VR@1": 9.96,
+   "R@1_IoU=0.5": 3.45,
+   "R@1_IoU=0.7": 1.89,
+   "Loc@.5": 22.9
+  },
+  "append": {
+   "VR@1": 16.5,
+   "R@1_IoU=0.5": 5.4,
+   "R@1_IoU=0.7": 3.07,
+   "Loc@.5": 22.9
+  },
+  "timeline-loc": {
+   "VR@1": 16.5,
+   "R@1_IoU=0.5": 5.95,
+   "R@1_IoU=0.7": 3.42,
+   "Loc@.5": 26.53
+  },
+  "timeline": {
+   "VR@1": 17.08,
+   "R@1_IoU=0.5": 6.3,
+   "R@1_IoU=0.7": 3.65,
+   "Loc@.5": 26.53
+  }
+ },
+ "pronoun_led_share": 18.5,
+ "pronoun_led": {
+  "query": {
+   "VR@1": 8.58,
+   "R@1_IoU=0.5": 3.04,
+   "R@1_IoU=0.7": 1.49,
+   "Loc@.5": 21.49
+  },
+  "append": {
+   "VR@1": 16.57,
+   "R@1_IoU=0.5": 5.28,
+   "R@1_IoU=0.7": 2.77,
+   "Loc@.5": 21.49
+  },
+  "timeline-loc": {
+   "VR@1": 16.57,
+   "R@1_IoU=0.5": 5.91,
+   "R@1_IoU=0.7": 3.14,
+   "Loc@.5": 26.71
+  },
+  "timeline": {
+   "VR@1": 16.67,
+   "R@1_IoU=0.5": 6.14,
+   "R@1_IoU=0.7": 3.3,
+   "Loc@.5": 26.71
+  }
+ },
+ "non_pronoun_led": {
+  "query": {
+   "VR@1": 10.27,
+   "R@1_IoU=0.5": 3.55,
+   "R@1_IoU=0.7": 1.98,
+   "Loc@.5": 23.22
+  },
+  "append": {
+   "VR@1": 16.49,
+   "R@1_IoU=0.5": 5.42,
+   "R@1_IoU=0.7": 3.14,
+   "Loc@.5": 23.22
+  },
+  "timeline-loc": {
+   "VR@1": 16.49,
+   "R@1_IoU=0.5": 5.96,
+   "R@1_IoU=0.7": 3.49,
+   "Loc@.5": 26.49
+  },
+  "timeline": {
+   "VR@1": 17.17,
+   "R@1_IoU=0.5": 6.34,
+   "R@1_IoU=0.7": 3.73,
+   "Loc@.5": 26.49
+  }
+ },
+ "strict_standalone_share": 48.8,
+ "strict_standalone": {
+  "query": {
+   "VR@1": 10.71,
+   "R@1_IoU=0.5": 3.86,
+   "R@1_IoU=0.7": 2.21,
+   "Loc@.5": 25.18
+  },
+  "append": {
+   "VR@1": 16.75,
+   "R@1_IoU=0.5": 5.79,
+   "R@1_IoU=0.7": 3.5,
+   "Loc@.5": 25.18
+  },
+  "timeline-loc": {
+   "VR@1": 16.75,
+   "R@1_IoU=0.5": 6.24,
+   "R@1_IoU=0.7": 3.84,
+   "Loc@.5": 27.9
+  },
+  "timeline": {
+   "VR@1": 17.4,
+   "R@1_IoU=0.5": 6.79,
+   "R@1_IoU=0.7": 4.27,
+   "Loc@.5": 27.9
+  }
+ },
+ "strict_standalone_ci_pp": {
+  "timeline-append": {
+   "VR@1": [
+    0.2,
+    1.13
+   ],
+   "R@1_IoU=0.5": [
+    0.67,
+    1.33
+   ],
+   "Loc@.5": [
+    2.16,
+    3.28
+   ]
+  },
+  "timeline-query": {
+   "VR@1": [
+    5.87,
+    7.48
+   ],
+   "R@1_IoU=0.5": [
+    2.42,
+    3.43
+   ],
+   "Loc@.5": [
+    2.16,
+    3.28
+   ]
+  }
+ },
+ "ci_pp": {
+  "timeline-append": {
+   "VR@1": [
+    0.23,
+    0.92
+   ],
+   "R@1_IoU=0.5": [
+    0.66,
+    1.13
+   ],
+   "Loc@.5": [
+    3.2,
+    4.09
+   ]
+  },
+  "timeline-query": {
+   "VR@1": [
+    6.51,
+    7.7
+   ],
+   "R@1_IoU=0.5": [
+    2.47,
+    3.21
+   ],
+   "Loc@.5": [
+    3.2,
+    4.09
+   ]
+  },
+  "append-query": {
+   "VR@1": [
+    5.96,
+    7.11
+   ],
+   "R@1_IoU=0.5": [
+    1.64,
+    2.25
+   ],
+   "Loc@.5": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "ask_curve": [
+  {
+   "ask_rate": 0.0,
+   "R@1_IoU=0.5_least_confident": 3.45,
+   "R@1_IoU=0.5_random": 3.45
+  },
+  {
+   "ask_rate": 0.1,
+   "R@1_IoU=0.5_least_confident": 3.81,
+   "R@1_IoU=0.5_random": 3.74
+  },
+  {
+   "ask_rate": 0.2,
+   "R@1_IoU=0.5_least_confident": 4.15,
+   "R@1_IoU=0.5_random": 4.02
+  },
+  {
+   "ask_rate": 0.3,
+   "R@1_IoU=0.5_least_confident": 4.51,
+   "R@1_IoU=0.5_random": 4.31
+  },
+  {
+   "ask_rate": 0.5,
+   "R@1_IoU=0.5_least_confident": 5.09,
+   "R@1_IoU=0.5_random": 4.88
+  },
+  {
+   "ask_rate": 0.7,
+   "R@1_IoU=0.5_least_confident": 5.65,
+   "R@1_IoU=0.5_random": 5.45
+  },
+  {
+   "ask_rate": 1.0,
+   "R@1_IoU=0.5_least_confident": 6.3,
+   "R@1_IoU=0.5_random": 6.3
+  }
+ ],
+ "by_margin": [
+  {
+   "margin": [
+    0,
+    0.1
+   ],
+   "n": 9886,
+   "query": 1.74,
+   "timeline": 4.92
+  },
+  {
+   "margin": [
+    0.1,
+    0.3
+   ],
+   "n": 5696,
+   "query": 5.02,
+   "timeline": 7.57
+  },
+  {
+   "margin": [
+    0.3,
+    0.6
+   ],
+   "n": 805,
+   "query": 12.67,
+   "timeline": 13.66
+  },
+  {
+   "margin": [
+    0.6,
+    1.01
+   ],
+   "n": 11,
+   "query": 54.55,
+   "timeline": 54.55
+  }
+ ]
+}

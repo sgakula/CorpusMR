@@ -1,0 +1,247 @@
+/* ============================================================
+   VCMR · DESIGN SYSTEM — LIGHT THEME
+   Warm "daylight paper" surfaces + coral (#FF5141) brand signal.
+   Ink ramp kept only for video frames & dark overlays.
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* ── Warm neutral ramp ────────────────────────────── */
+:root {
+  --gray-0:   #FFFFFF;
+  --gray-25:  #FAF9F6;   /* app paper backdrop */
+  --gray-50:  #F4F2EC;   /* inset / hover */
+  --gray-100: #ECE9E1;   /* subtle fills, tracks, chips */
+  --gray-150: #E1DDD3;   /* default borders */
+  --gray-200: #D3CEC2;   /* strong borders */
+  --gray-300: #B2AB9C;
+  --gray-400: #8A8474;   /* muted text */
+  --gray-500: #6A6456;   /* secondary text */
+  --gray-600: #4A453B;
+  --gray-700: #312D26;   /* body text */
+  --gray-900: #1B1813;   /* high-emphasis text */
+
+  /* ── Ink — dark, for video frames & scrims only ── */
+  --ink-900: #0B0D11;
+  --ink-850: #101319;
+  --ink-800: #161A22;
+  --ink-750: #1C212B;
+  --ink-700: #232934;
+  --ink-050: #EDF0F4;
+
+  /* ── Coral · brand signal / playhead ────────────── */
+  --coral-700: #B82B1F;
+  --coral-600: #C5341F;
+  --coral-500: #FF5141;   /* bright marker / playhead */
+  --coral-400: #FF6E5F;
+  --coral-300: #FF9183;
+  --coral-fill: #E5412C;  /* deeper coral for button fills on white */
+  --coral-tint: rgba(255, 81, 65, 0.12);
+  --coral-tint-strong: rgba(255, 81, 65, 0.22);
+  --coral-on-light: #D8341F;
+
+  /* ── Confidence / semantic ───────────────────────── */
+  --match-high: #18935A;
+  --match-high-tint: rgba(24, 147, 90, 0.12);
+  --match-mid: #B97400;
+  --match-mid-tint: rgba(185, 116, 0, 0.13);
+  --match-low: #D8442E;
+  --match-low-tint: rgba(216, 68, 46, 0.12);
+
+  --danger: #D2353B;
+  --danger-tint: rgba(210, 53, 59, 0.10);
+  --success: #18935A;
+  --warning: #B97400;
+  --info: #1E78C8;
+
+  /* ── Semantic surfaces ───────────────────────────── */
+  --bg-app:            var(--gray-25);
+  --bg-raised:         var(--gray-0);
+  --surface-card:      var(--gray-0);
+  --surface-card-hover:var(--gray-50);
+  --surface-inset:     var(--gray-50);
+  --surface-control:   var(--gray-0);
+  --surface-control-hover: var(--gray-100);
+  --fill-subtle:       var(--gray-100);
+  --surface-overlay:   rgba(27, 24, 19, 0.42);
+
+  /* ── Semantic text ───────────────────────────────── */
+  --text-strong:    var(--gray-900);
+  --text-body:      var(--gray-700);
+  --text-secondary: var(--gray-500);
+  --text-muted:     var(--gray-400);
+  --text-on-accent: #FFFFFF;
+  --text-link:      var(--coral-on-light);
+
+  /* ── Semantic borders ────────────────────────────── */
+  --border-subtle:  var(--gray-100);
+  --border-default: var(--gray-150);
+  --border-strong:  var(--gray-200);
+  --border-accent:  var(--coral-500);
+
+  /* ── Interactive ─────────────────────────────────── */
+  --accent:       var(--coral-fill);
+  --accent-hover: var(--coral-500);
+  --accent-press: var(--coral-600);
+  --accent-dim:   var(--coral-tint);
+  --focus-ring:   var(--coral-500);
+
+  /* ── Fonts ───────────────────────────────────────── */
+  --font-display: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-ui:      'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* ── Type scale ──────────────────────────────────── */
+  --text-2xs: 11px;
+  --text-xs:  12px;
+  --text-sm:  13px;
+  --text-base:15px;
+  --text-md:  17px;
+  --text-lg:  20px;
+  --text-xl:  25px;
+  --text-2xl: 32px;
+  --text-3xl: 42px;
+  --text-4xl: 56px;
+  --text-5xl: 72px;
+
+  /* ── Weights ─────────────────────────────────────── */
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  /* ── Line heights ────────────────────────────────── */
+  --leading-tight:   1.05;
+  --leading-snug:    1.2;
+  --leading-normal:  1.5;
+  --leading-relaxed: 1.65;
+
+  /* ── Tracking ────────────────────────────────────── */
+  --tracking-tight: -0.02em;
+  --tracking-snug:  -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.04em;
+  --tracking-mono:   0.01em;
+
+  /* ── Radii ───────────────────────────────────────── */
+  --radius-xs:   4px;
+  --radius-sm:   6px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-2xl:  22px;
+  --radius-pill: 999px;
+  --radius-card: var(--radius-lg);
+  --radius-control: var(--radius-md);
+
+  /* ── Shadows (light, diffuse) ────────────────────── */
+  --shadow-xs: 0 1px 2px rgba(27, 24, 19, 0.06);
+  --shadow-sm: 0 1px 3px rgba(27, 24, 19, 0.08), 0 1px 2px rgba(27, 24, 19, 0.05);
+  --shadow-md: 0 6px 20px rgba(27, 24, 19, 0.10);
+  --shadow-lg: 0 14px 36px rgba(27, 24, 19, 0.12);
+  --shadow-pop: 0 22px 56px rgba(27, 24, 19, 0.18);
+
+  /* ── Glows ───────────────────────────────────────── */
+  --glow-focus:  0 0 0 3px var(--coral-tint-strong);
+  --glow-accent: 0 0 18px rgba(255, 81, 65, 0.30);
+
+  /* ── Motion ──────────────────────────────────────── */
+  --ease-out:      cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out:   cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast:   120ms;
+  --dur-base:   180ms;
+  --dur-slow:   280ms;
+  --dur-slower: 420ms;
+
+  /* ── Layout ──────────────────────────────────────── */
+  --container-max:  1200px;
+  --container-wide: 1400px;
+  --header-height:  60px;
+  --sidebar-width:  260px;
+}
+
+/* ── Base ─────────────────────────────────────────── */
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-normal);
+  color: var(--text-body);
+  background: var(--bg-app);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+#root { min-height: 100vh; }
+
+::selection {
+  background: var(--coral-tint-strong);
+  color: var(--text-strong);
+}
+
+/* ── Focus ring (brand coral) ─────────────────────── */
+:focus-visible {
+  outline: none;
+  box-shadow: var(--glow-focus);
+  border-radius: var(--radius-sm);
+}
+
+/* ── Scrollbars ───────────────────────────────────── */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--gray-200);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  border-radius: var(--radius-pill);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gray-300);
+  background-clip: padding-box;
+}
+
+/* ── Resets ───────────────────────────────────────── */
+button { font-family: inherit; cursor: pointer; }
+input, textarea, select { font-family: inherit; }
+
+a {
+  color: var(--text-link);
+  text-decoration: none;
+}
+a:hover { color: var(--coral-400); }
+
+/* ── Utilities ────────────────────────────────────── */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: var(--tracking-mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

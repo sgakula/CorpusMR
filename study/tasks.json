@@ -1,0 +1,78 @@
+{
+ "practice": {
+  "video_id": "v_-5Q7iNtaWCU",
+  "gt_start": 46.44,
+  "gt_end": 76.77,
+  "clip_start": 31.44,
+  "clip_end": 91.77,
+  "task_id": "P0"
+ },
+ "tasks": [
+  {
+   "video_id": "v_0Zg-7EgFiC8",
+   "gt_start": 184.4,
+   "gt_end": 218.22,
+   "clip_start": 169.4,
+   "clip_end": 233.22,
+   "task_id": "T1"
+  },
+  {
+   "video_id": "v_0KTued0g034",
+   "gt_start": 17.33,
+   "gt_end": 55.12,
+   "clip_start": 2.33,
+   "clip_end": 70.12,
+   "task_id": "T2"
+  },
+  {
+   "video_id": "v_-faeAVsbBG0",
+   "gt_start": 55.75,
+   "gt_end": 85.78,
+   "clip_start": 40.75,
+   "clip_end": 100.78,
+   "task_id": "T3"
+  },
+  {
+   "video_id": "v_0QNcOwi5bu8",
+   "gt_start": 19.7,
+   "gt_end": 32.66,
+   "clip_start": 4.7,
+   "clip_end": 47.66,
+   "task_id": "T4"
+  },
+  {
+   "video_id": "v_079MEwdDNjg",
+   "gt_start": 112.35,
+   "gt_end": 159.58,
+   "clip_start": 97.35,
+   "clip_end": 174.58,
+   "task_id": "T5"
+  },
+  {
+   "video_id": "v_-l16smV_uYg",
+   "gt_start": 114.44,
+   "gt_end": 140.49,
+   "clip_start": 99.44,
+   "clip_end": 155.49,
+   "task_id": "T6"
+  },
+  {
+   "video_id": "v_-_gDSRlC1kg",
+   "gt_start": 53.48,
+   "gt_end": 65.22,
+   "clip_start": 38.48,
+   "clip_end": 80.22,
+   "task_id": "T7"
+  },
+  {
+   "video_id": "v_0_-Q1zOC3Kw",
+   "gt_start": 20.03,
+   "gt_end": 39.27,
+   "clip_start": 5.03,
+   "clip_end": 54.27,
+   "task_id": "T8"
+  }
+ ],
+ "pad_sec": 15.0,
+ "note": "make_study_tasks.py, seed 0; targets from test videos"
+}

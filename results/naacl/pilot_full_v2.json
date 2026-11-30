@@ -1,0 +1,934 @@
+{
+ "n_videos": 4885,
+ "n_events": 17031,
+ "n_dev": 1000,
+ "n_test": 16398,
+ "selected": {
+  "append_rule": "q",
+  "lambda": 1.0,
+  "mu": 0.25
+ },
+ "test": {
+  "query": {
+   "VR@1": 9.96,
+   "R@1_IoU=0.5": 3.45,
+   "R@1_IoU=0.7": 1.89,
+   "Loc@.5": 22.9
+  },
+  "append": {
+   "VR@1": 16.5,
+   "R@1_IoU=0.5": 5.4,
+   "R@1_IoU=0.7": 3.07,
+   "Loc@.5": 22.9
+  },
+  "append-rel": {
+   "VR@1": 16.5,
+   "R@1_IoU=0.5": 5.78,
+   "R@1_IoU=0.7": 3.23,
+   "Loc@.5": 26.06
+  },
+  "answer-pointer": {
+   "VR@1": 16.5,
+   "R@1_IoU=0.5": 5.17,
+   "R@1_IoU=0.7": 2.88,
+   "Loc@.5": 23.78
+  },
+  "timeline-loc": {
+   "VR@1": 16.5,
+   "R@1_IoU=0.5": 5.95,
+   "R@1_IoU=0.7": 3.42,
+   "Loc@.5": 26.53
+  },
+  "timeline": {
+   "VR@1": 17.08,
+   "R@1_IoU=0.5": 6.3,
+   "R@1_IoU=0.7": 3.65,
+   "Loc@.5": 26.53
+  }
+ },
+ "pronoun_led_share": 18.5,
+ "pronoun_led": {
+  "query": {
+   "VR@1": 8.58,
+   "R@1_IoU=0.5": 3.04,
+   "R@1_IoU=0.7": 1.49,
+   "Loc@.5": 21.49
+  },
+  "append": {
+   "VR@1": 16.57,
+   "R@1_IoU=0.5": 5.28,
+   "R@1_IoU=0.7": 2.77,
+   "Loc@.5": 21.49
+  },
+  "append-rel": {
+   "VR@1": 16.57,
+   "R@1_IoU=0.5": 5.58,
+   "R@1_IoU=0.7": 2.81,
+   "Loc@.5": 25.75
+  },
+  "answer-pointer": {
+   "VR@1": 16.57,
+   "R@1_IoU=0.5": 5.32,
+   "R@1_IoU=0.7": 2.64,
+   "Loc@.5": 24.79
+  },
+  "timeline-loc": {
+   "VR@1": 16.57,
+   "R@1_IoU=0.5": 5.91,
+   "R@1_IoU=0.7": 3.14,
+   "Loc@.5": 26.71
+  },
+  "timeline": {
+   "VR@1": 16.67,
+   "R@1_IoU=0.5": 6.14,
+   "R@1_IoU=0.7": 3.3,
+   "Loc@.5": 26.71
+  }
+ },
+ "non_pronoun_led": {
+  "query": {
+   "VR@1": 10.27,
+   "R@1_IoU=0.5": 3.55,
+   "R@1_IoU=0.7": 1.98,
+   "Loc@.5": 23.22
+  },
+  "append": {
+   "VR@1": 16.49,
+   "R@1_IoU=0.5": 5.42,
+   "R@1_IoU=0.7": 3.14,
+   "Loc@.5": 23.22
+  },
+  "append-rel": {
+   "VR@1": 16.49,
+   "R@1_IoU=0.5": 5.82,
+   "R@1_IoU=0.7": 3.33,
+   "Loc@.5": 26.13
+  },
+  "answer-pointer": {
+   "VR@1": 16.49,
+   "R@1_IoU=0.5": 5.13,
+   "R@1_IoU=0.7": 2.93,
+   "Loc@.5": 23.55
+  },
+  "timeline-loc": {
+   "VR@1": 16.49,
+   "R@1_IoU=0.5": 5.96,
+   "R@1_IoU=0.7": 3.49,
+   "Loc@.5": 26.49
+  },
+  "timeline": {
+   "VR@1": 17.17,
+   "R@1_IoU=0.5": 6.34,
+   "R@1_IoU=0.7": 3.73,
+   "Loc@.5": 26.49
+  }
+ },
+ "strict_standalone_share": 48.8,
+ "strict_standalone": {
+  "query": {
+   "VR@1": 10.71,
+   "R@1_IoU=0.5": 3.86,
+   "R@1_IoU=0.7": 2.21,
+   "Loc@.5": 25.18
+  },
+  "append": {
+   "VR@1": 16.75,
+   "R@1_IoU=0.5": 5.79,
+   "R@1_IoU=0.7": 3.5,
+   "Loc@.5": 25.18
+  },
+  "append-rel": {
+   "VR@1": 16.75,
+   "R@1_IoU=0.5": 6.09,
+   "R@1_IoU=0.7": 3.64,
+   "Loc@.5": 27.49
+  },
+  "answer-pointer": {
+   "VR@1": 16.75,
+   "R@1_IoU=0.5": 5.27,
+   "R@1_IoU=0.7": 3.2,
+   "Loc@.5": 24.47
+  },
+  "timeline-loc": {
+   "VR@1": 16.75,
+   "R@1_IoU=0.5": 6.24,
+   "R@1_IoU=0.7": 3.84,
+   "Loc@.5": 27.9
+  },
+  "timeline": {
+   "VR@1": 17.4,
+   "R@1_IoU=0.5": 6.79,
+   "R@1_IoU=0.7": 4.27,
+   "Loc@.5": 27.9
+  }
+ },
+ "strict_standalone_ci_pp": {
+  "timeline-append": {
+   "VR@1": [
+    0.2,
+    1.13
+   ],
+   "R@1_IoU=0.5": [
+    0.67,
+    1.33
+   ],
+   "Loc@.5": [
+    2.16,
+    3.28
+   ]
+  },
+  "timeline-query": {
+   "VR@1": [
+    5.87,
+    7.48
+   ],
+   "R@1_IoU=0.5": [
+    2.42,
+    3.43
+   ],
+   "Loc@.5": [
+    2.16,
+    3.28
+   ]
+  }
+ },
+ "ci_pp": {
+  "timeline-append": {
+   "VR@1": [
+    0.23,
+    0.92
+   ],
+   "R@1_IoU=0.5": [
+    0.66,
+    1.13
+   ],
+   "Loc@.5": [
+    3.2,
+    4.09
+   ]
+  },
+  "timeline-query": {
+   "VR@1": [
+    6.51,
+    7.7
+   ],
+   "R@1_IoU=0.5": [
+    2.47,
+    3.21
+   ],
+   "Loc@.5": [
+    3.2,
+    4.09
+   ]
+  },
+  "append-query": {
+   "VR@1": [
+    5.96,
+    7.11
+   ],
+   "R@1_IoU=0.5": [
+    1.64,
+    2.25
+   ],
+   "Loc@.5": [
+    0.0,
+    0.0
+   ]
+  },
+  "timeline-append-rel": {
+   "VR@1": [
+    0.23,
+    0.92
+   ],
+   "R@1_IoU=0.5": [
+    0.31,
+    0.75
+   ],
+   "Loc@.5": [
+    0.07,
+    0.85
+   ]
+  },
+  "append-rel-append": {
+   "VR@1": [
+    0.0,
+    0.0
+   ],
+   "R@1_IoU=0.5": [
+    0.24,
+    0.51
+   ],
+   "Loc@.5": [
+    2.75,
+    3.56
+   ]
+  },
+  "timeline-answer-pointer": {
+   "VR@1": [
+    0.23,
+    0.92
+   ],
+   "R@1_IoU=0.5": [
+    0.86,
+    1.44
+   ],
+   "Loc@.5": [
+    2.19,
+    3.26
+   ]
+  }
+ },
+ "mcnemar_p": {
+  "timeline-append": {
+   "VR@1": 5.1e-05,
+   "R@1_IoU=0.5": 0.0,
+   "Loc@.5": 0.0
+  },
+  "timeline-append-rel": {
+   "VR@1": 5.1e-05,
+   "R@1_IoU=0.5": 0.0,
+   "Loc@.5": 0.017451
+  },
+  "append-rel-append": {
+   "VR@1": 1.0,
+   "R@1_IoU=0.5": 0.0,
+   "Loc@.5": 0.0
+  }
+ },
+ "strict_standalone_rel": {
+  "append": {
+   "VR@1": 16.75,
+   "R@1_IoU=0.5": 5.79,
+   "R@1_IoU=0.7": 3.5,
+   "Loc@.5": 25.18
+  },
+  "append-rel": {
+   "VR@1": 16.75,
+   "R@1_IoU=0.5": 6.09,
+   "R@1_IoU=0.7": 3.64,
+   "Loc@.5": 27.49
+  },
+  "timeline": {
+   "VR@1": 17.4,
+   "R@1_IoU=0.5": 6.79,
+   "R@1_IoU=0.7": 4.27,
+   "Loc@.5": 27.9
+  }
+ },
+ "strict_standalone_ci_rel": {
+  "VR@1": [
+   0.2,
+   1.13
+  ],
+  "R@1_IoU=0.5": [
+   0.4,
+   1.01
+  ],
+  "Loc@.5": [
+   -0.08,
+   0.9
+  ]
+ },
+ "ask_curve": [
+  {
+   "ask_rate": 0.0,
+   "R@1_IoU=0.5_least_confident": 3.45,
+   "R@1_IoU=0.5_random": 3.45,
+   "least_confident_minus_random_ci_pp": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "ask_rate": 0.1,
+   "R@1_IoU=0.5_least_confident": 3.81,
+   "R@1_IoU=0.5_random": 3.74,
+   "least_confident_minus_random_ci_pp": [
+    -0.03,
+    0.17
+   ]
+  },
+  {
+   "ask_rate": 0.2,
+   "R@1_IoU=0.5_least_confident": 4.15,
+   "R@1_IoU=0.5_random": 4.02,
+   "least_confident_minus_random_ci_pp": [
+    -0.01,
+    0.27
+   ]
+  },
+  {
+   "ask_rate": 0.3,
+   "R@1_IoU=0.5_least_confident": 4.51,
+   "R@1_IoU=0.5_random": 4.31,
+   "least_confident_minus_random_ci_pp": [
+    0.05,
+    0.36
+   ]
+  },
+  {
+   "ask_rate": 0.5,
+   "R@1_IoU=0.5_least_confident": 5.09,
+   "R@1_IoU=0.5_random": 4.88,
+   "least_confident_minus_random_ci_pp": [
+    0.06,
+    0.39
+   ]
+  },
+  {
+   "ask_rate": 0.7,
+   "R@1_IoU=0.5_least_confident": 5.65,
+   "R@1_IoU=0.5_random": 5.45,
+   "least_confident_minus_random_ci_pp": [
+    0.06,
+    0.36
+   ]
+  },
+  {
+   "ask_rate": 1.0,
+   "R@1_IoU=0.5_least_confident": 6.3,
+   "R@1_IoU=0.5_random": 6.3,
+   "least_confident_minus_random_ci_pp": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "by_margin": [
+  {
+   "margin": [
+    0,
+    0.1
+   ],
+   "n": 9886,
+   "query": 1.74,
+   "timeline": 4.92
+  },
+  {
+   "margin": [
+    0.1,
+    0.3
+   ],
+   "n": 5696,
+   "query": 5.02,
+   "timeline": 7.57
+  },
+  {
+   "margin": [
+    0.3,
+    0.6
+   ],
+   "n": 805,
+   "query": 12.67,
+   "timeline": 13.66
+  },
+  {
+   "margin": [
+    0.6,
+    1.01
+   ],
+   "n": 11,
+   "query": 54.55,
+   "timeline": 54.55
+  }
+ ],
+ "decay": {
+  "dev_curve": [
+   {
+    "tau": "off",
+    "lambda": 1.0,
+    "mu": 0.25,
+    "dev_R@1_IoU=0.5": 6.6,
+    "dev_VR@1": 16.9,
+    "dev_Loc@.5": 27.4
+   },
+   {
+    "tau": 15.0,
+    "lambda": 1.0,
+    "mu": 0.25,
+    "dev_R@1_IoU=0.5": 6.4,
+    "dev_VR@1": 17.0,
+    "dev_Loc@.5": 27.0
+   },
+   {
+    "tau": 30.0,
+    "lambda": 1.0,
+    "mu": 0.25,
+    "dev_R@1_IoU=0.5": 6.5,
+    "dev_VR@1": 17.0,
+    "dev_Loc@.5": 27.3
+   },
+   {
+    "tau": 45.0,
+    "lambda": 1.0,
+    "mu": 0.25,
+    "dev_R@1_IoU=0.5": 6.8,
+    "dev_VR@1": 17.3,
+    "dev_Loc@.5": 27.6
+   },
+   {
+    "tau": 60.0,
+    "lambda": 2.0,
+    "mu": 0.25,
+    "dev_R@1_IoU=0.5": 6.7,
+    "dev_VR@1": 17.7,
+    "dev_Loc@.5": 27.1
+   },
+   {
+    "tau": 90.0,
+    "lambda": 2.0,
+    "mu": 0.25,
+    "dev_R@1_IoU=0.5": 6.8,
+    "dev_VR@1": 17.7,
+    "dev_Loc@.5": 27.0
+   }
+  ],
+  "best_on_dev": 90.0,
+  "best_minus_off_dev_pp": 0.2,
+  "tie_margin_pp": 0.1,
+  "selected": {
+   "tau": 90.0,
+   "lambda": 2.0,
+   "mu": 0.25
+  },
+  "gap_definition": "neighbour end to candidate start (before) / candidate end to neighbour start (after), floored at 0; weight exp(-gap/tau)"
+ },
+ "answer_conditions": {
+  "adjacent": {
+   "n": 16398,
+   "test": {
+    "query": {
+     "VR@1": 9.96,
+     "R@1_IoU=0.5": 3.45,
+     "R@1_IoU=0.7": 1.89,
+     "Loc@.5": 22.9
+    },
+    "append": {
+     "VR@1": 16.5,
+     "R@1_IoU=0.5": 5.4,
+     "R@1_IoU=0.7": 3.07,
+     "Loc@.5": 22.9
+    },
+    "timeline": {
+     "VR@1": 17.08,
+     "R@1_IoU=0.5": 6.3,
+     "R@1_IoU=0.7": 3.65,
+     "Loc@.5": 26.53
+    },
+    "append-rel": {
+     "VR@1": 16.5,
+     "R@1_IoU=0.5": 5.78,
+     "R@1_IoU=0.7": 3.23,
+     "Loc@.5": 26.06
+    },
+    "timeline+decay@fixed": {
+     "VR@1": 17.09,
+     "R@1_IoU=0.5": 6.35,
+     "R@1_IoU=0.7": 3.69,
+     "Loc@.5": 26.25
+    },
+    "timeline+decay": {
+     "VR@1": 16.72,
+     "R@1_IoU=0.5": 6.2,
+     "R@1_IoU=0.7": 3.6,
+     "Loc@.5": 26.47
+    }
+   },
+   "ci_pp": {
+    "timeline-append": {
+     "VR@1": [
+      0.23,
+      0.92
+     ],
+     "R@1_IoU=0.5": [
+      0.66,
+      1.13
+     ],
+     "Loc@.5": [
+      3.2,
+      4.09
+     ]
+    },
+    "timeline-append-rel": {
+     "VR@1": [
+      0.23,
+      0.92
+     ],
+     "R@1_IoU=0.5": [
+      0.31,
+      0.75
+     ],
+     "Loc@.5": [
+      0.07,
+      0.85
+     ]
+    },
+    "append-rel-append": {
+     "VR@1": [
+      0.0,
+      0.0
+     ],
+     "R@1_IoU=0.5": [
+      0.24,
+      0.51
+     ],
+     "Loc@.5": [
+      2.75,
+      3.56
+     ]
+    },
+    "timeline+decay-append": {
+     "VR@1": [
+      -0.18,
+      0.61
+     ],
+     "R@1_IoU=0.5": [
+      0.52,
+      1.07
+     ],
+     "Loc@.5": [
+      3.05,
+      4.11
+     ]
+    },
+    "timeline+decay-timeline": {
+     "VR@1": [
+      -0.64,
+      -0.07
+     ],
+     "R@1_IoU=0.5": [
+      -0.32,
+      0.1
+     ],
+     "Loc@.5": [
+      -0.41,
+      0.3
+     ]
+    },
+    "timeline+decay@fixed-timeline": {
+     "VR@1": [
+      -0.13,
+      0.16
+     ],
+     "R@1_IoU=0.5": [
+      -0.07,
+      0.2
+     ],
+     "Loc@.5": [
+      -0.51,
+      -0.04
+     ]
+    }
+   }
+  },
+  "keywords": {
+   "n": 16398,
+   "test": {
+    "query": {
+     "VR@1": 9.96,
+     "R@1_IoU=0.5": 3.45,
+     "R@1_IoU=0.7": 1.89,
+     "Loc@.5": 22.9
+    },
+    "append": {
+     "VR@1": 14.39,
+     "R@1_IoU=0.5": 4.71,
+     "R@1_IoU=0.7": 2.67,
+     "Loc@.5": 22.9
+    },
+    "timeline": {
+     "VR@1": 14.92,
+     "R@1_IoU=0.5": 5.42,
+     "R@1_IoU=0.7": 3.09,
+     "Loc@.5": 25.09
+    },
+    "append-rel": {
+     "VR@1": 14.39,
+     "R@1_IoU=0.5": 5.06,
+     "R@1_IoU=0.7": 2.84,
+     "Loc@.5": 26.06
+    },
+    "timeline+decay@fixed": {
+     "VR@1": 14.89,
+     "R@1_IoU=0.5": 5.45,
+     "R@1_IoU=0.7": 3.13,
+     "Loc@.5": 24.84
+    },
+    "timeline+decay": {
+     "VR@1": 14.5,
+     "R@1_IoU=0.5": 5.18,
+     "R@1_IoU=0.7": 3.04,
+     "Loc@.5": 24.92
+    }
+   },
+   "ci_pp": {
+    "timeline-append": {
+     "VR@1": [
+      0.24,
+      0.83
+     ],
+     "R@1_IoU=0.5": [
+      0.49,
+      0.9
+     ],
+     "Loc@.5": [
+      1.85,
+      2.55
+     ]
+    },
+    "timeline-append-rel": {
+     "VR@1": [
+      0.24,
+      0.83
+     ],
+     "R@1_IoU=0.5": [
+      0.16,
+      0.57
+     ],
+     "Loc@.5": [
+      -1.36,
+      -0.57
+     ]
+    },
+    "append-rel-append": {
+     "VR@1": [
+      0.0,
+      0.0
+     ],
+     "R@1_IoU=0.5": [
+      0.22,
+      0.46
+     ],
+     "Loc@.5": [
+      2.75,
+      3.56
+     ]
+    },
+    "timeline+decay-append": {
+     "VR@1": [
+      -0.25,
+      0.47
+     ],
+     "R@1_IoU=0.5": [
+      0.18,
+      0.73
+     ],
+     "Loc@.5": [
+      1.6,
+      2.46
+     ]
+    },
+    "timeline+decay-timeline": {
+     "VR@1": [
+      -0.7,
+      -0.15
+     ],
+     "R@1_IoU=0.5": [
+      -0.45,
+      -0.03
+     ],
+     "Loc@.5": [
+      -0.45,
+      0.12
+     ]
+    },
+    "timeline+decay@fixed-timeline": {
+     "VR@1": [
+      -0.15,
+      0.09
+     ],
+     "R@1_IoU=0.5": [
+      -0.09,
+      0.14
+     ],
+     "Loc@.5": [
+      -0.44,
+      -0.05
+     ]
+    }
+   },
+   "examples": [
+    {
+     "answer": " Next he runs through the park until he stops to see a black dog sitting by a tree.",
+     "keywords": "park until tree"
+    },
+    {
+     "answer": "A man is seen smiling to the camera and taking off his glasses.",
+     "keywords": "smiling taking glasses"
+    },
+    {
+     "answer": " A man is shoveling his walk way to his home.",
+     "keywords": "shoveling way home"
+    },
+    {
+     "answer": " A guy dives to the wooden floor to hit the ball.",
+     "keywords": "guy dives wooden"
+    },
+    {
+     "answer": " Finally he takes them out of the oven and places them on plates with sprinkled sugar.",
+     "keywords": "oven sprinkled sugar"
+    }
+   ]
+  },
+  "two_away": {
+   "n": 10876,
+   "test": {
+    "query": {
+     "VR@1": 9.19,
+     "R@1_IoU=0.5": 3.04,
+     "R@1_IoU=0.7": 1.85,
+     "Loc@.5": 20.51
+    },
+    "append": {
+     "VR@1": 15.49,
+     "R@1_IoU=0.5": 4.63,
+     "R@1_IoU=0.7": 2.95,
+     "Loc@.5": 20.51
+    },
+    "timeline": {
+     "VR@1": 16.04,
+     "R@1_IoU=0.5": 5.6,
+     "R@1_IoU=0.7": 3.5,
+     "Loc@.5": 24.6
+    },
+    "append-rel": {
+     "VR@1": 15.49,
+     "R@1_IoU=0.5": 5.0,
+     "R@1_IoU=0.7": 3.19,
+     "Loc@.5": 23.75
+    },
+    "timeline+decay@fixed": {
+     "VR@1": 15.8,
+     "R@1_IoU=0.5": 5.05,
+     "R@1_IoU=0.7": 3.19,
+     "Loc@.5": 23.01
+    },
+    "timeline+decay": {
+     "VR@1": 15.63,
+     "R@1_IoU=0.5": 4.37,
+     "R@1_IoU=0.7": 2.65,
+     "Loc@.5": 21.95
+    }
+   },
+   "ci_pp": {
+    "timeline-append": {
+     "VR@1": [
+      0.11,
+      0.96
+     ],
+     "R@1_IoU=0.5": [
+      0.72,
+      1.21
+     ],
+     "Loc@.5": [
+      3.65,
+      4.55
+     ]
+    },
+    "timeline-append-rel": {
+     "VR@1": [
+      0.11,
+      0.96
+     ],
+     "R@1_IoU=0.5": [
+      0.37,
+      0.82
+     ],
+     "Loc@.5": [
+      0.47,
+      1.25
+     ]
+    },
+    "append-rel-append": {
+     "VR@1": [
+      0.0,
+      0.0
+     ],
+     "R@1_IoU=0.5": [
+      0.25,
+      0.5
+     ],
+     "Loc@.5": [
+      2.86,
+      3.64
+     ]
+    },
+    "timeline+decay-append": {
+     "VR@1": [
+      -0.34,
+      0.61
+     ],
+     "R@1_IoU=0.5": [
+      -0.6,
+      0.05
+     ],
+     "Loc@.5": [
+      0.84,
+      2.06
+     ]
+    },
+    "timeline+decay-timeline": {
+     "VR@1": [
+      -0.77,
+      -0.06
+     ],
+     "R@1_IoU=0.5": [
+      -1.56,
+      -0.9
+     ],
+     "Loc@.5": [
+      -3.14,
+      -2.2
+     ]
+    },
+    "timeline+decay@fixed-timeline": {
+     "VR@1": [
+      -0.47,
+      -0.03
+     ],
+     "R@1_IoU=0.5": [
+      -0.75,
+      -0.36
+     ],
+     "Loc@.5": [
+      -1.91,
+      -1.27
+     ]
+    }
+   },
+   "adjacent_same_subset": {
+    "query": {
+     "VR@1": 9.19,
+     "R@1_IoU=0.5": 3.04,
+     "R@1_IoU=0.7": 1.85,
+     "Loc@.5": 20.51
+    },
+    "append": {
+     "VR@1": 15.3,
+     "R@1_IoU=0.5": 4.8,
+     "R@1_IoU=0.7": 2.94,
+     "Loc@.5": 20.51
+    },
+    "append-rel": {
+     "VR@1": 15.3,
+     "R@1_IoU=0.5": 5.19,
+     "R@1_IoU=0.7": 3.16,
+     "Loc@.5": 23.75
+    },
+    "timeline": {
+     "VR@1": 15.75,
+     "R@1_IoU=0.5": 5.94,
+     "R@1_IoU=0.7": 3.74,
+     "Loc@.5": 25.21
+    },
+    "timeline+decay": {
+     "VR@1": 15.4,
+     "R@1_IoU=0.5": 5.6,
+     "R@1_IoU=0.7": 3.56,
+     "Loc@.5": 24.47
+    }
+   },
+   "excluded": "queries with no answer, or no sentence two events away on the asked side"
+  }
+ }
+}

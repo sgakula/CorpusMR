@@ -1,0 +1,125 @@
+{
+ "rows": [
+  {
+   "videos": 100,
+   "events": 329,
+   "queries": 100,
+   "index_build_s": 5.3,
+   "qdrant_mb": 3.3,
+   "peak_rss_mb": 3035,
+   "latency_ms": {
+    "query": {
+     "p50": 183.7,
+     "p95": 230.1
+    },
+    "answer": {
+     "p50": 449.3,
+     "p95": 606.3
+    }
+   },
+   "stage_ms_p50": {
+    "query": {
+     "intent": 0.0,
+     "retrieve": 115.6,
+     "rerank_text": 41.3,
+     "ground": 18.7,
+     "total": 176.2
+    },
+    "answer": {
+     "intent": 0.0,
+     "retrieve": 231.5,
+     "rerank_text": 58.9,
+     "context": 136.2,
+     "ground": 18.4,
+     "total": 449.1
+    }
+   },
+   "device": "Tesla T4",
+   "settings": {
+    "top_k_text": 40,
+    "rerank_keep": 20
+   }
+  },
+  {
+   "videos": 1000,
+   "events": 3498,
+   "queries": 100,
+   "index_build_s": 41.1,
+   "qdrant_mb": 34.5,
+   "peak_rss_mb": 3105,
+   "latency_ms": {
+    "query": {
+     "p50": 1509.9,
+     "p95": 1654.9
+    },
+    "answer": {
+     "p50": 3603.4,
+     "p95": 3889.9
+    }
+   },
+   "stage_ms_p50": {
+    "query": {
+     "intent": 0.0,
+     "retrieve": 1193.7,
+     "rerank_text": 42.1,
+     "ground": 194.3,
+     "total": 1435.6
+    },
+    "answer": {
+     "intent": 0.0,
+     "retrieve": 2404.7,
+     "rerank_text": 57.7,
+     "context": 928.7,
+     "ground": 194.5,
+     "total": 3603.2
+    }
+   },
+   "device": "Tesla T4",
+   "settings": {
+    "top_k_text": 40,
+    "rerank_keep": 20
+   }
+  },
+  {
+   "videos": 4885,
+   "events": 17031,
+   "queries": 100,
+   "index_build_s": 193.5,
+   "qdrant_mb": 167.8,
+   "peak_rss_mb": 3400,
+   "latency_ms": {
+    "query": {
+     "p50": 6223.6,
+     "p95": 6422.6
+    },
+    "answer": {
+     "p50": 14502.2,
+     "p95": 15618.2
+    }
+   },
+   "stage_ms_p50": {
+    "query": {
+     "intent": 0.0,
+     "retrieve": 4813.0,
+     "rerank_text": 36.5,
+     "ground": 977.9,
+     "total": 5846.4
+    },
+    "answer": {
+     "intent": 0.0,
+     "retrieve": 9697.4,
+     "rerank_text": 53.4,
+     "context": 3836.2,
+     "ground": 980.4,
+     "total": 14502.0
+    }
+   },
+   "device": "Tesla T4",
+   "settings": {
+    "top_k_text": 40,
+    "rerank_keep": 20
+   }
+  }
+ ],
+ "note": "The 96-video deployed index is too small to show scaling, so this builds indexes of 100 / 1,000 / 4,885 videos\nfrom the human-written val_2 event descriptions (one event per description, with its timestamps) and times the\nreal CorpusMR search code on them: hybrid retrieval, rank fusion, cross-encoder rerank, and the follow-up\nanswer matched on the timeline. Gemini stages (query type, HyDE, boundaries) are switched off because their cost\ndoes not depend on collection size; their latency is reported separately in the paper's latency table."
+}

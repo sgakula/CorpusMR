@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CorpusMR study</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#6b6b73; --line:#dcdce2; --accent:#c2410c; --bg:#fafafa; --ok:#15803d; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width: 860px; margin: 0 auto; padding: 28px 20px 60px; }
+  h1 { font-size: 22px; margin: 0 0 6px; } h2 { font-size: 18px; margin: 0 0 10px; }
+  .muted { color: var(--muted); } .small { font-size: 13px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin:14px 0; }
+  button { font:inherit; padding:8px 14px; border-radius:8px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  button.primary { background:var(--ink); color:#fff; border-color:var(--ink); }
+  button.accent { border-color:var(--accent); color:var(--accent); }
+  button:disabled { opacity:.5; cursor:default; }
+  input[type=text], select, textarea { font:inherit; padding:8px 10px; border:1px solid var(--line); border-radius:8px; width:100%; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .row > input[type=text] { flex:1; min-width: 220px; width:auto; }
+  video { width:100%; max-height: 380px; background:#000; border-radius:8px; }
+  .bar { position:relative; height:10px; background:#e6e6ea; border-radius:5px; margin:8px 0 2px; }
+  .bar .target { position:absolute; top:0; bottom:0; background:var(--accent); border-radius:5px; }
+  .bar .head { position:absolute; top:-3px; width:2px; height:16px; background:var(--ink); }
+  .res { display:flex; gap:10px; align-items:flex-start; padding:10px 0; border-top:1px solid var(--line); }
+  .res:first-child { border-top:0; }
+  .res .meta { flex:1; } .res .time { font-family: ui-monospace, monospace; font-size: 13px; color: var(--muted); }
+  .timer { font-family: ui-monospace, monospace; }
+  .likert { display:flex; gap:6px; } .likert button { width:42px; }
+  .tlx label { display:block; margin-top:10px; } .tlx input { width:100%; }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+"use strict";
+const BASE = location.pathname.replace(/\/study\/?$/, "");
+const TASK_SEC = 180, PAUSE_SEC = 20;
+const $ = (h) => { const d = document.createElement("div"); d.innerHTML = h.trim(); return d.firstChild; };
+const app = document.getElementById("app");
+const fmt = (s) => { s = Math.max(0, Math.round(s)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+const esc = (t) => String(t == null ? "" : t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let S = { pid: "", plan: [], step: 0, data: null };
+
+function log(type, extra = {}) {
+  const ev = { pid: S.pid, type, client_ts: Date.now() / 1000, ...extra };
+  fetch(`${BASE}/study/log`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(ev) })
+    .catch(() => console.warn("log failed", ev));
+}
+
+// Counterbalancing: pid number parity sets which condition comes first; (pid div 2) parity sets which half of the
+// tasks is done with which condition. Each block starts with the practice task in that block's condition.
+function makePlan(n, tasks, practice) {
+  const firstFollow = n % 2 === 1, swapSets = Math.floor(n / 2) % 2 === 1;
+  const half = tasks.length / 2, A = tasks.slice(0, half), B = tasks.slice(half);
+  const conds = firstFollow ? ["followup", "baseline"] : ["baseline", "followup"];
+  const sets = swapSets ? [B, A] : [A, B];
+  const plan = [];
+  conds.forEach((c, bi) => {
+    plan.push({ kind: "block", cond: c, block: bi + 1 });
+    plan.push({ kind: "task", cond: c, block: bi + 1, task: practice, practice: true });
+    sets[bi].forEach((t) => plan.push({ kind: "task", cond: c, block: bi + 1, task: t, practice: false }));
+    plan.push({ kind: "tlx", cond: c, block: bi + 1 });
+  });
+  plan.push({ kind: "final" });
+  return plan;
+}
+
+function next() { S.step += 1; render(); }
+function render() {
+  const p = S.plan[S.step];
+  app.innerHTML = "";
+  if (!p) return;
+  if (p.kind === "block") return blockIntro(p);
+  if (p.kind === "task") return watch(p);
+  if (p.kind === "tlx") return tlx(p);
+  if (p.kind === "final") return final();
+}
+
+function start() {
+  app.appendChild($(`<div>
+    <h1>Finding moments in a video collection</h1>
+    <p class="muted">Researcher: enter the participant number, then hand over the computer.</p>
+    <div class="card"><div class="row"><input id="pid" type="text" placeholder="Participant number, e.g. 3"><button class="primary" id="go">Start</button></div></div>
+  </div>`));
+  document.getElementById("go").onclick = async () => {
+    const raw = document.getElementById("pid").value.trim(), n = parseInt(raw, 10);
+    if (!Number.isFinite(n) || n < 1) return alert("Enter a participant number (1, 2, 3, ...)");
+    S.pid = `P${String(n).padStart(2, "0")}`;
+    S.data = await (await fetch(`${BASE}/study/tasks`)).json();
+    S.plan = makePlan(n, S.data.tasks, S.data.practice);
+    log("session_start", { plan: S.plan.filter((x) => x.kind === "task").map((x) => [x.block, x.cond, x.task.task_id]),
+                           ua: navigator.userAgent });
+    S.step = 0; render();
+  };
+}
+
+function blockIntro(p) {
+  const follow = p.cond === "followup";
+  app.appendChild($(`<div>
+    <h1>Part ${p.block} of 2</h1>
+    <div class="card">
+      <p>In each task you will watch a short clip with one part highlighted. Then you search a collection of 1,000 videos for
+      the highlighted moment, describing it in your own words. Pick the result you think is the moment and press
+      <b>This is it</b>. You have ${TASK_SEC / 60} minutes per task; press <b>Give up</b> if you cannot find it.</p>
+      ${follow
+        ? `<p><b>In this part, the system can also ask you what happened just before or just after the moment.</b> You can answer it
+           when it asks, or press <b>Narrow it down</b> at any time. You can also search again with a new description.</p>`
+        : `<p><b>In this part, you search with descriptions only.</b> You can search again with a new description as often as you like.</p>`}
+      <p class="muted small">The first task is a practice task and does not count.</p>
+      <button class="primary" id="go">Begin</button>
+    </div></div>`));
+  document.getElementById("go").onclick = () => { log("block_start", { block: p.block, cond: p.cond }); next(); };
+}
+
+function watch(p) {
+  const t = p.task, len = t.clip_end - t.clip_start;
+  const tl = (x) => `${(100 * (x - t.clip_start)) / len}%`;
+  let plays = 0;
+  const el = $(`<div>
+    <h2>${p.practice ? "Practice task" : "Task"}: watch the clip</h2>
+    <p class="muted">Remember the <b style="color:var(--accent)">highlighted part</b>. You will search for it afterwards, from memory.</p>
+    <video id="v" src="${BASE}/videos/${encodeURIComponent(t.video_id)}#t=${t.clip_start},${t.clip_end}" preload="auto" playsinline></video>
+    <div class="bar"><div class="target" style="left:${tl(t.gt_start)};width:${(100 * (t.gt_end - t.gt_start)) / len}%"></div><div class="head" id="head" style="left:0"></div></div>
+    <p class="small muted" id="hint">Highlighted: ${fmt(t.gt_start - t.clip_start)}–${fmt(t.gt_end - t.clip_start)} of this ${fmt(len)} clip</p>
+    <div class="row"><button class="primary" id="play">Play</button><button id="ready" disabled>I'm ready to search</button></div>
+  </div>`);
+  app.appendChild(el);
+  const v = el.querySelector("#v"), head = el.querySelector("#head"), ready = el.querySelector("#ready");
+  v.ontimeupdate = () => {
+    head.style.left = tl(Math.min(Math.max(v.currentTime, t.clip_start), t.clip_end));
+    if (v.currentTime >= t.clip_end) { v.pause(); ready.disabled = false; }
+  };
+  el.querySelector("#play").onclick = () => {
+    if (v.currentTime >= t.clip_end - 0.2 || v.currentTime < t.clip_start) v.currentTime = t.clip_start;
+    plays += 1; v.play();
+  };
+  log("watch_start", { task: t.task_id, cond: p.cond, practice: p.practice });
+  ready.onclick = () => { v.pause(); log("watch_end", { task: t.task_id, plays }); pause(p); };
+}
+
+function pause(p) {
+  app.innerHTML = "";
+  let left = PAUSE_SEC;
+  const el = $(`<div class="card"><h2>Short break</h2><p class="muted">In real life you would search later, from memory. The search opens in <span class="timer" id="c">${left}</span> s.</p></div>`);
+  app.appendChild(el);
+  const id = setInterval(() => { left -= 1; el.querySelector("#c").textContent = left; if (left <= 0) { clearInterval(id); search(p); } }, 1000);
+}
+
+function search(p) {
+  app.innerHTML = "";
+  const t = p.task, follow = p.cond === "followup", t0 = performance.now();
+  let lastQuery = "", busy = false, done = false, nQueries = 0, nFollow = 0;
+  const el = $(`<div>
+    <div class="row" style="justify-content:space-between"><h2>${p.practice ? "Practice: " : ""}Find the highlighted moment</h2>
+      <span class="timer muted" id="tm">${fmt(TASK_SEC)}</span></div>
+    <div class="row"><input id="q" type="text" placeholder="Describe the moment"><button class="primary" id="s">Search</button></div>
+    <div id="ask" class="card hidden"></div>
+    <div id="out"></div>
+    <div class="row" style="margin-top:12px"><button id="narrow" class="accent hidden">Narrow it down</button><span style="flex:1"></span><button id="give">Give up</button></div>
+    <video id="pv" class="hidden" controls playsinline style="margin-top:12px"></video>
+  </div>`);
+  app.appendChild(el);
+  const q = el.querySelector("#q"), out = el.querySelector("#out"), ask = el.querySelector("#ask"), pv = el.querySelector("#pv");
+  const narrow = el.querySelector("#narrow");
+  q.focus();
+  const elapsed = () => (performance.now() - t0) / 1000;
+  const timer = setInterval(() => {
+    const left = TASK_SEC - elapsed();
+    el.querySelector("#tm").textContent = fmt(left);
+    if (left <= 0) finish("timeout", null);
+  }, 500);
+  log("search_start", { task: t.task_id, cond: p.cond, practice: p.practice });
+
+  async function run(text, context, relation, source) {
+    if (busy || done || !text.trim()) return;
+    busy = true; out.innerHTML = `<p class="muted">Searching…</p>`; ask.classList.add("hidden");
+    const body = { query: text.trim(), top_k: 5 };
+    if (context) { body.context = context.trim(); body.context_relation = relation; nFollow += 1; } else { nQueries += 1; lastQuery = text.trim(); }
+    const s0 = performance.now();
+    let data = null;
+    try {
+      const r = await fetch(`${BASE}/query`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      data = await r.json();
+    } catch (e) { out.innerHTML = `<p class="muted">Search failed, please try again.</p>`; busy = false; return; }
+    busy = false;
+    if (done) return;
+    const results = (data.results || []).filter((m) => !m.is_null);
+    log("query", { task: t.task_id, cond: p.cond, practice: p.practice, t: elapsed(), query: body.query,
+                   context: body.context || null, relation: body.context_relation || null, source,
+                   latency_s: (performance.now() - s0) / 1000, suggested_ask: !!(data.clarify && data.clarify.suggested),
+                   results: results.map((m) => [m.video_id, m.start_sec, m.end_sec]) });
+    show(results, data.clarify);
+  }
+
+  function show(results, clarify) {
+    out.innerHTML = results.length ? "" : `<p class="muted">No results. Try another description.</p>`;
+    const box = document.createElement("div"); box.className = "card"; if (results.length) out.appendChild(box);
+    results.forEach((m, i) => {
+      const r = $(`<div class="res"><div class="meta"><div>${esc(m.caption) || "<span class='muted'>(no caption)</span>"}</div>
+        <div class="time">Result ${i + 1} · ${fmt(m.start_sec)}–${fmt(m.end_sec)}</div></div>
+        <button data-a="play">Play</button><button class="primary" data-a="pick">This is it</button></div>`);
+      r.querySelector('[data-a="play"]').onclick = () => {
+        pv.classList.remove("hidden"); pv.src = `${BASE}/videos/${encodeURIComponent(m.video_id)}#t=${m.start_sec},${m.end_sec}`; pv.play();
+        log("play", { task: t.task_id, rank: i + 1, video_id: m.video_id, start: m.start_sec, end: m.end_sec, t: elapsed() });
+      };
+      r.querySelector('[data-a="pick"]').onclick = () => finish("select", { rank: i + 1, video_id: m.video_id, start: m.start_sec, end: m.end_sec });
+      box.appendChild(r);
+    });
+    if (!follow || !results.length) return;
+    narrow.classList.remove("hidden");
+    if (clarify && clarify.suggested) openAsk(clarify, "suggested");
+  }
+
+  function openAsk(clarify, source) {
+    log("ask_open", { task: t.task_id, source, t: elapsed() });
+    const hints = (clarify && clarify.hints) || [];
+    ask.classList.remove("hidden");
+    ask.innerHTML = "";
+    ask.appendChild($(`<div>
+      <b>${source === "suggested" ? "Help me narrow it down" : "Narrow it down"}</b>
+      <p class="small muted" style="margin:4px 0 10px">${source === "suggested" && clarify ? esc(clarify.reason) + " " : ""}What happened just before or just after the moment?</p>
+      <div class="row"><select id="rel" style="width:auto"><option value="before">Just before</option><option value="after">Just after</option></select>
+        <input id="ans" type="text" placeholder="e.g. a man walks onto the stage"><button class="primary" id="send">Search with this</button></div>
+      <div id="hints" class="small" style="margin-top:8px"></div></div>`));
+    const hb = ask.querySelector("#hints");
+    const opts = [];
+    hints.forEach((h) => { if (h.before) opts.push(["before", h.before]); if (h.after) opts.push(["after", h.after]); });
+    if (opts.length) {
+      hb.appendChild($(`<span class="muted">Or pick one: </span>`));
+      opts.slice(0, 4).forEach(([rel, txt]) => {
+        const b = document.createElement("button"); b.className = "small"; b.style.margin = "4px 6px 0 0";
+        b.textContent = `just ${rel}: ${txt.length > 70 ? txt.slice(0, 70) + "…" : txt}`;
+        b.onclick = () => run(lastQuery, txt, rel, "hint");
+        hb.appendChild(b);
+      });
+    }
+    ask.querySelector("#send").onclick = () => run(lastQuery, ask.querySelector("#ans").value, ask.querySelector("#rel").value, "typed");
+    ask.querySelector("#ans").onkeydown = (e) => { if (e.key === "Enter") ask.querySelector("#send").click(); };
+  }
+
+  narrow.onclick = () => openAsk(null, "button");
+  el.querySelector("#s").onclick = () => run(q.value, null, null, "query");
+  q.onkeydown = (e) => { if (e.key === "Enter") run(q.value, null, null, "query"); };
+  el.querySelector("#give").onclick = () => { if (confirm("Give up on this task?")) finish("give_up", null); };
+
+  function finish(how, pick) {
+    if (done) return;
+    done = true; clearInterval(timer); pv.pause();
+    log("task_end", { task: t.task_id, cond: p.cond, practice: p.practice, outcome: how, pick, t: elapsed(),
+                      n_queries: nQueries, n_followups: nFollow,
+                      gt: { video_id: t.video_id, start: t.gt_start, end: t.gt_end } });
+    seq(p);
+  }
+}
+
+function seq(p) {
+  app.innerHTML = "";
+  const el = $(`<div class="card"><h2>How easy or difficult was this task?</h2>
+    <p class="muted small">1 = very difficult, 7 = very easy</p><div class="likert" id="l"></div></div>`);
+  app.appendChild(el);
+  for (let i = 1; i <= 7; i++) {
+    const b = document.createElement("button"); b.textContent = i;
+    b.onclick = () => { log("seq", { task: p.task.task_id, cond: p.cond, practice: p.practice, value: i }); next(); };
+    el.querySelector("#l").appendChild(b);
+  }
+}
+
+function tlx(p) {
+  const items = [["mental", "How mentally demanding was searching in this part?"], ["temporal", "How hurried or rushed did you feel?"],
+                 ["performance", "How successful were you in finding the moments? (0 = perfect, 100 = failure)"],
+                 ["effort", "How hard did you have to work?"], ["frustration", "How frustrated or annoyed were you?"]];
+  const el = $(`<div class="card tlx"><h2>About part ${p.block}</h2><p class="muted small">0 = very low, 100 = very high</p>
+    ${items.map(([k, txt]) => `<label>${txt}<input type="range" min="0" max="100" step="5" value="50" data-k="${k}"></label>`).join("")}
+    <p><button class="primary" id="go">Continue</button></p></div>`);
+  app.appendChild(el);
+  el.querySelector("#go").onclick = () => {
+    const v = {}; el.querySelectorAll("input").forEach((i) => { v[i.dataset.k] = +i.value; });
+    log("tlx", { block: p.block, cond: p.cond, values: v }); next();
+  };
+}
+
+function final() {
+  const el = $(`<div class="card"><h2>Last questions</h2>
+    <label>Which way of searching did you prefer?
+      <select id="pref"><option value="">Choose…</option><option value="baseline">Descriptions only</option>
+      <option value="followup">With the before/after question</option><option value="none">No preference</option></select></label>
+    <p></p><label>Was it easy to remember what happened just before or after the moment?
+      <select id="recall"><option value="">Choose…</option><option>Usually</option><option>Sometimes</option><option>Rarely</option></select></label>
+    <p></p><label>Anything else? (optional)<textarea id="c" rows="3"></textarea></label>
+    <p><button class="primary" id="go">Finish</button></p></div>`);
+  app.appendChild(el);
+  el.querySelector("#go").onclick = () => {
+    log("final", { preference: el.querySelector("#pref").value, recall_context: el.querySelector("#recall").value,
+                   comment: el.querySelector("#c").value });
+    app.innerHTML = `<div class="card"><h2>Thank you!</h2><p class="muted">You can hand the computer back to the researcher.</p></div>`;
+  };
+}
+
+start();
+</script>
+</body>
+</html>

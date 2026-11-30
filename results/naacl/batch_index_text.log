@@ -1,0 +1,293 @@
+2026-11-16 21:20:34.311 | INFO     | vcmr.indexing.qdrant_store:__init__:45 - Qdrant embedded store at data/qdrant_naacl
+2026-11-16 21:20:34.349 | INFO     | vcmr.indexing.qdrant_store:ensure_collections:65 - Created collection: vcmr_events (dim=1024)
+2026-11-16 21:20:34.372 | INFO     | vcmr.indexing.qdrant_store:ensure_collections:65 - Created collection: vcmr_subclips (dim=768)
+2026-11-16 21:20:36.499 | INFO     | vcmr.ingestion.text_embedder:_load_model:21 - Loaded text embedder: BAAI/bge-large-en-v1.5
+2026-11-16 21:20:45.560 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:20:45.726 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:20:45.731 | INFO     | __main__:stage_index:268 - [1/96] text_indexed v_--1DO2V4K74: 8 items in 11.3s
+2026-11-16 21:20:48.588 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 4 events
+2026-11-16 21:20:48.664 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 4 events to vcmr_events
+2026-11-16 21:20:48.665 | INFO     | __main__:stage_index:268 - [2/96] text_indexed v_--6bJUbfpnQ: 4 items in 2.9s
+2026-11-16 21:20:56.749 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:20:56.870 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:20:56.872 | INFO     | __main__:stage_index:268 - [3/96] text_indexed v_-01K1HxqPB8: 8 items in 8.2s
+2026-11-16 21:21:01.193 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:21:01.319 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:21:01.321 | INFO     | __main__:stage_index:268 - [4/96] text_indexed v_-02DygXbn6w: 8 items in 4.4s
+2026-11-16 21:21:06.518 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:21:06.592 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:21:06.593 | INFO     | __main__:stage_index:268 - [5/96] text_indexed v_-0r0HEwAYiQ: 8 items in 5.3s
+2026-11-16 21:21:13.034 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:21:13.135 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:21:13.137 | INFO     | __main__:stage_index:268 - [6/96] text_indexed v_-5c9WHk408g: 8 items in 6.5s
+2026-11-16 21:21:16.090 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 4 events
+2026-11-16 21:21:16.131 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 4 events to vcmr_events
+2026-11-16 21:21:16.132 | INFO     | __main__:stage_index:268 - [7/96] text_indexed v_-5Q7iNtaWCU: 4 items in 3.0s
+2026-11-16 21:21:28.632 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 20 events
+2026-11-16 21:21:28.948 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 20 events to vcmr_events
+2026-11-16 21:21:28.953 | INFO     | __main__:stage_index:268 - [8/96] text_indexed v_-76d-7Ju7L0: 20 items in 12.8s
+2026-11-16 21:21:34.482 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 7 events
+2026-11-16 21:21:34.588 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 7 events to vcmr_events
+2026-11-16 21:21:34.590 | INFO     | __main__:stage_index:268 - [9/96] text_indexed v_-7eQ2bHNPUw: 7 items in 5.6s
+2026-11-16 21:21:35.073 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 1 events
+2026-11-16 21:21:35.091 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 1 events to vcmr_events
+2026-11-16 21:21:35.093 | INFO     | __main__:stage_index:268 - [10/96] text_indexed v_-7wfTI8Qv1Q: 1 items in 0.5s
+2026-11-16 21:21:40.182 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 9 events
+2026-11-16 21:21:40.317 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 9 events to vcmr_events
+2026-11-16 21:21:40.319 | INFO     | __main__:stage_index:268 - [11/96] text_indexed v_-8awLlFLcQc: 9 items in 5.2s
+2026-11-16 21:21:51.434 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 15 events
+2026-11-16 21:21:51.672 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 15 events to vcmr_events
+2026-11-16 21:21:51.676 | INFO     | __main__:stage_index:268 - [12/96] text_indexed v_-9l1Rh10bO8: 15 items in 11.3s
+2026-11-16 21:21:55.281 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 6 events
+2026-11-16 21:21:55.389 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 6 events to vcmr_events
+2026-11-16 21:21:55.391 | INFO     | __main__:stage_index:268 - [13/96] text_indexed v_-_gDSRlC1kg: 6 items in 3.7s
+2026-11-16 21:22:03.649 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 15 events
+2026-11-16 21:22:03.868 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 15 events to vcmr_events
+2026-11-16 21:22:03.869 | INFO     | __main__:stage_index:268 - [14/96] text_indexed v_-A6e83tl4Y8: 15 items in 8.5s
+2026-11-16 21:22:05.109 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 3 events
+2026-11-16 21:22:05.157 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 3 events to vcmr_events
+2026-11-16 21:22:05.159 | INFO     | __main__:stage_index:268 - [15/96] text_indexed v_-bqaXU4s8Qs: 3 items in 1.3s
+2026-11-16 21:22:05.707 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 1 events
+2026-11-16 21:22:05.725 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 1 events to vcmr_events
+2026-11-16 21:22:05.727 | INFO     | __main__:stage_index:268 - [16/96] text_indexed v_-CEi03j4-Bw: 1 items in 0.6s
+2026-11-16 21:22:06.159 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 1 events
+2026-11-16 21:22:06.174 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 1 events to vcmr_events
+2026-11-16 21:22:06.176 | INFO     | __main__:stage_index:268 - [17/96] text_indexed v_-cJova7MiO8: 1 items in 0.4s
+2026-11-16 21:22:15.194 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:22:15.324 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:22:15.325 | INFO     | __main__:stage_index:268 - [18/96] text_indexed v_-doxoUNGLJE: 8 items in 9.1s
+2026-11-16 21:22:28.617 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 21 events
+2026-11-16 21:22:28.924 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 21 events to vcmr_events
+2026-11-16 21:22:28.928 | INFO     | __main__:stage_index:268 - [19/96] text_indexed v_-DpnaHTk8PA: 21 items in 13.6s
+2026-11-16 21:22:43.754 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 22 events
+2026-11-16 21:22:44.104 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 22 events to vcmr_events
+2026-11-16 21:22:44.106 | INFO     | __main__:stage_index:268 - [20/96] text_indexed v_-DzTAnE1t3w: 22 items in 15.2s
+2026-11-16 21:22:46.099 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 3 events
+2026-11-16 21:22:46.146 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 3 events to vcmr_events
+2026-11-16 21:22:46.147 | INFO     | __main__:stage_index:268 - [21/96] text_indexed v_-E2dqOULQgY: 3 items in 2.0s
+2026-11-16 21:22:46.558 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 1 events
+2026-11-16 21:22:46.576 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 1 events to vcmr_events
+2026-11-16 21:22:46.577 | INFO     | __main__:stage_index:268 - [22/96] text_indexed v_-e9e4ke_wJk: 1 items in 0.4s
+2026-11-16 21:22:47.953 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 3 events
+2026-11-16 21:22:47.999 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 3 events to vcmr_events
+2026-11-16 21:22:48.001 | INFO     | __main__:stage_index:268 - [23/96] text_indexed v_-E9YQ_Uhu50: 3 items in 1.4s
+2026-11-16 21:22:50.615 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 5 events
+2026-11-16 21:22:50.693 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 5 events to vcmr_events
+2026-11-16 21:22:50.695 | INFO     | __main__:stage_index:268 - [24/96] text_indexed v_-erT3ckPkAg: 5 items in 2.7s
+2026-11-16 21:22:51.932 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 3 events
+2026-11-16 21:22:51.980 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 3 events to vcmr_events
+2026-11-16 21:22:51.981 | INFO     | __main__:stage_index:268 - [25/96] text_indexed v_-faeAVsbBG0: 3 items in 1.3s
+2026-11-16 21:23:02.845 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 17 events
+2026-11-16 21:23:03.096 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 17 events to vcmr_events
+2026-11-16 21:23:03.098 | INFO     | __main__:stage_index:268 - [26/96] text_indexed v_-FWGLSfI13Q: 17 items in 11.1s
+2026-11-16 21:23:04.359 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 3 events
+2026-11-16 21:23:04.415 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 3 events to vcmr_events
+2026-11-16 21:23:04.417 | INFO     | __main__:stage_index:268 - [27/96] text_indexed v_-g-qMUjVA-s: 3 items in 1.3s
+2026-11-16 21:23:04.996 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 1 events
+2026-11-16 21:23:05.013 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 1 events to vcmr_events
+2026-11-16 21:23:05.015 | INFO     | __main__:stage_index:268 - [28/96] text_indexed v_-GRvxWH4axc: 1 items in 0.6s
+2026-11-16 21:23:24.126 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 31 events
+2026-11-16 21:23:24.623 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 31 events to vcmr_events
+2026-11-16 21:23:24.627 | INFO     | __main__:stage_index:268 - [29/96] text_indexed v_-hEr3ydGyoM: 31 items in 19.6s
+2026-11-16 21:23:33.239 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 7 events
+2026-11-16 21:23:33.359 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 7 events to vcmr_events
+2026-11-16 21:23:33.361 | INFO     | __main__:stage_index:268 - [30/96] text_indexed v_-HZtgP41I_o: 7 items in 8.7s
+2026-11-16 21:23:37.204 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 6 events
+2026-11-16 21:23:37.294 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 6 events to vcmr_events
+2026-11-16 21:23:37.296 | INFO     | __main__:stage_index:268 - [31/96] text_indexed v_-jNouTszLJ0: 6 items in 3.9s
+2026-11-16 21:23:37.885 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 1 events
+2026-11-16 21:23:37.900 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 1 events to vcmr_events
+2026-11-16 21:23:37.901 | INFO     | __main__:stage_index:268 - [32/96] text_indexed v_-Jp86pFKlsw: 1 items in 0.6s
+2026-11-16 21:23:44.810 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 9 events
+2026-11-16 21:23:44.974 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 9 events to vcmr_events
+2026-11-16 21:23:44.975 | INFO     | __main__:stage_index:268 - [33/96] text_indexed v_-l16smV_uYg: 9 items in 7.1s
+2026-11-16 21:23:56.035 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 17 events
+2026-11-16 21:23:56.293 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 17 events to vcmr_events
+2026-11-16 21:23:56.294 | INFO     | __main__:stage_index:268 - [34/96] text_indexed v_-l18hJp8ShE: 17 items in 11.3s
+2026-11-16 21:24:07.443 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 17 events
+2026-11-16 21:24:07.725 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 17 events to vcmr_events
+2026-11-16 21:24:07.730 | INFO     | __main__:stage_index:268 - [35/96] text_indexed v_-lEsnrNNZFU: 17 items in 11.4s
+2026-11-16 21:24:10.138 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 4 events
+2026-11-16 21:24:10.203 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 4 events to vcmr_events
+2026-11-16 21:24:10.204 | INFO     | __main__:stage_index:268 - [36/96] text_indexed v_-Lxv663IEaI: 4 items in 2.4s
+2026-11-16 21:24:12.016 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 2 events
+2026-11-16 21:24:12.046 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 2 events to vcmr_events
+2026-11-16 21:24:12.047 | INFO     | __main__:stage_index:268 - [37/96] text_indexed v_-M-Dr6HqDhU: 2 items in 1.8s
+2026-11-16 21:24:17.979 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 9 events
+2026-11-16 21:24:18.112 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 9 events to vcmr_events
+2026-11-16 21:24:18.114 | INFO     | __main__:stage_index:268 - [38/96] text_indexed v_-MB6Wxglgzw: 9 items in 6.1s
+2026-11-16 21:24:21.044 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 6 events
+2026-11-16 21:24:21.133 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 6 events to vcmr_events
+2026-11-16 21:24:21.135 | INFO     | __main__:stage_index:268 - [39/96] text_indexed v_-MFzpFMdWZs: 6 items in 3.0s
+2026-11-16 21:24:27.165 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 9 events
+2026-11-16 21:24:27.300 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 9 events to vcmr_events
+2026-11-16 21:24:27.302 | INFO     | __main__:stage_index:268 - [40/96] text_indexed v_-MldnTjJ-zE: 9 items in 6.2s
+2026-11-16 21:24:32.933 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 9 events
+2026-11-16 21:24:33.065 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 9 events to vcmr_events
+2026-11-16 21:24:33.066 | INFO     | __main__:stage_index:268 - [41/96] text_indexed v_-mX18jJkPDk: 9 items in 5.8s
+2026-11-16 21:24:33.569 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 1 events
+2026-11-16 21:24:33.586 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 1 events to vcmr_events
+2026-11-16 21:24:33.587 | INFO     | __main__:stage_index:268 - [42/96] text_indexed v_-n0F3QTuxug: 1 items in 0.5s
+2026-11-16 21:24:52.566 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 31 events
+2026-11-16 21:24:53.028 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 31 events to vcmr_events
+2026-11-16 21:24:53.029 | INFO     | __main__:stage_index:268 - [43/96] text_indexed v_-nlAKyoyIuU: 31 items in 19.4s
+2026-11-16 21:25:12.220 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 35 events
+2026-11-16 21:25:12.809 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 35 events to vcmr_events
+2026-11-16 21:25:12.811 | INFO     | __main__:stage_index:268 - [44/96] text_indexed v_-NM-0NZXRNw: 35 items in 19.8s
+2026-11-16 21:25:19.038 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 9 events
+2026-11-16 21:25:19.172 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 9 events to vcmr_events
+2026-11-16 21:25:19.174 | INFO     | __main__:stage_index:268 - [45/96] text_indexed v_-OH1BDqao9w: 9 items in 6.3s
+2026-11-16 21:25:25.907 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 10 events
+2026-11-16 21:25:26.052 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 10 events to vcmr_events
+2026-11-16 21:25:26.054 | INFO     | __main__:stage_index:268 - [46/96] text_indexed v_-oJb3Acw-_s: 10 items in 6.9s
+2026-11-16 21:25:30.920 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 6 events
+2026-11-16 21:25:31.023 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 6 events to vcmr_events
+2026-11-16 21:25:31.023 | INFO     | __main__:stage_index:268 - [47/96] text_indexed v_-OLPVREPy6Y: 6 items in 5.0s
+2026-11-16 21:25:32.865 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 3 events
+2026-11-16 21:25:32.910 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 3 events to vcmr_events
+2026-11-16 21:25:32.912 | INFO     | __main__:stage_index:268 - [48/96] text_indexed v_-r_bvqjYjYg: 3 items in 1.9s
+2026-11-16 21:25:35.709 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 6 events
+2026-11-16 21:25:35.805 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 6 events to vcmr_events
+2026-11-16 21:25:35.806 | INFO     | __main__:stage_index:268 - [49/96] text_indexed v_-rCYwovSK4s: 6 items in 2.9s
+2026-11-16 21:25:38.498 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 6 events
+2026-11-16 21:25:38.587 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 6 events to vcmr_events
+2026-11-16 21:25:38.589 | INFO     | __main__:stage_index:268 - [50/96] text_indexed v_-SCRtjT7dto: 6 items in 2.8s
+2026-11-16 21:25:49.882 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 16 events
+2026-11-16 21:25:50.122 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 16 events to vcmr_events
+2026-11-16 21:25:50.123 | INFO     | __main__:stage_index:268 - [51/96] text_indexed v_-TddN8oBvhQ: 16 items in 11.5s
+2026-11-16 21:25:57.224 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:25:57.345 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:25:57.348 | INFO     | __main__:stage_index:268 - [52/96] text_indexed v_-TubttTNt90: 8 items in 7.2s
+2026-11-16 21:25:59.055 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 3 events
+2026-11-16 21:25:59.103 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 3 events to vcmr_events
+2026-11-16 21:25:59.105 | INFO     | __main__:stage_index:268 - [53/96] text_indexed v_-TuxT19bogQ: 3 items in 1.7s
+2026-11-16 21:26:05.961 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 12 events
+2026-11-16 21:26:06.136 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 12 events to vcmr_events
+2026-11-16 21:26:06.137 | INFO     | __main__:stage_index:268 - [54/96] text_indexed v_-TWiYyvt2Ec: 12 items in 7.0s
+2026-11-16 21:26:07.200 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 2 events
+2026-11-16 21:26:07.233 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 2 events to vcmr_events
+2026-11-16 21:26:07.235 | INFO     | __main__:stage_index:268 - [55/96] text_indexed v_-uR5-jYe0Ag: 2 items in 1.1s
+2026-11-16 21:26:17.171 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 17 events
+2026-11-16 21:26:17.424 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 17 events to vcmr_events
+2026-11-16 21:26:17.426 | INFO     | __main__:stage_index:268 - [56/96] text_indexed v_-UWE4jXuLoo: 17 items in 10.2s
+2026-11-16 21:26:21.146 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 5 events
+2026-11-16 21:26:21.224 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 5 events to vcmr_events
+2026-11-16 21:26:21.225 | INFO     | __main__:stage_index:268 - [57/96] text_indexed v_-UwqKYkkKlU: 5 items in 3.8s
+2026-11-16 21:26:30.454 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 18 events
+2026-11-16 21:26:30.823 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 18 events to vcmr_events
+2026-11-16 21:26:30.827 | INFO     | __main__:stage_index:268 - [58/96] text_indexed v_-VKGwqL83w8: 18 items in 9.6s
+2026-11-16 21:26:35.149 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:26:35.302 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:26:35.303 | INFO     | __main__:stage_index:268 - [59/96] text_indexed v_-voGnJbk3CI: 8 items in 4.5s
+2026-11-16 21:26:36.490 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 2 events
+2026-11-16 21:26:36.525 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 2 events to vcmr_events
+2026-11-16 21:26:36.526 | INFO     | __main__:stage_index:268 - [60/96] text_indexed v_-WrOnvkUTXg: 2 items in 1.2s
+2026-11-16 21:26:39.473 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 5 events
+2026-11-16 21:26:39.552 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 5 events to vcmr_events
+2026-11-16 21:26:39.554 | INFO     | __main__:stage_index:268 - [61/96] text_indexed v_-wXbBZDSIa8: 5 items in 3.0s
+2026-11-16 21:26:42.029 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 5 events
+2026-11-16 21:26:42.111 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 5 events to vcmr_events
+2026-11-16 21:26:42.113 | INFO     | __main__:stage_index:268 - [62/96] text_indexed v_-ZBsdK10Trs: 5 items in 2.5s
+2026-11-16 21:26:47.092 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 6 events
+2026-11-16 21:26:47.184 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 6 events to vcmr_events
+2026-11-16 21:26:47.185 | INFO     | __main__:stage_index:268 - [63/96] text_indexed v_-zZJmRT9udU: 6 items in 5.1s
+2026-11-16 21:26:48.503 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 2 events
+2026-11-16 21:26:48.538 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 2 events to vcmr_events
+2026-11-16 21:26:48.540 | INFO     | __main__:stage_index:268 - [64/96] text_indexed v_00KMCm2oGhk: 2 items in 1.3s
+2026-11-16 21:27:02.151 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 19 events
+2026-11-16 21:27:02.466 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 19 events to vcmr_events
+2026-11-16 21:27:02.468 | INFO     | __main__:stage_index:268 - [65/96] text_indexed v_00SfeRtiM2o: 19 items in 13.9s
+2026-11-16 21:27:06.243 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 7 events
+2026-11-16 21:27:06.346 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 7 events to vcmr_events
+2026-11-16 21:27:06.347 | INFO     | __main__:stage_index:268 - [66/96] text_indexed v_00ZRoqhhb8g: 7 items in 3.9s
+2026-11-16 21:27:18.806 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 21 events
+2026-11-16 21:27:19.016 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 21 events to vcmr_events
+2026-11-16 21:27:19.018 | INFO     | __main__:stage_index:268 - [67/96] text_indexed v_01_BrVxYsE0: 21 items in 12.7s
+2026-11-16 21:27:19.447 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 1 events
+2026-11-16 21:27:19.462 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 1 events to vcmr_events
+2026-11-16 21:27:19.463 | INFO     | __main__:stage_index:268 - [68/96] text_indexed v_01vNlQLepsE: 1 items in 0.4s
+2026-11-16 21:27:34.010 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 19 events
+2026-11-16 21:27:34.189 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 19 events to vcmr_events
+2026-11-16 21:27:34.191 | INFO     | __main__:stage_index:268 - [69/96] text_indexed v_03JdaRepHkA: 19 items in 14.7s
+2026-11-16 21:27:47.095 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 19 events
+2026-11-16 21:27:47.284 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 19 events to vcmr_events
+2026-11-16 21:27:47.286 | INFO     | __main__:stage_index:268 - [70/96] text_indexed v_045Tkq12H_c: 19 items in 13.1s
+2026-11-16 21:27:50.812 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 6 events
+2026-11-16 21:27:50.875 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 6 events to vcmr_events
+2026-11-16 21:27:50.876 | INFO     | __main__:stage_index:268 - [71/96] text_indexed v_06Eq9tgprBw: 6 items in 3.6s
+2026-11-16 21:27:57.768 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:27:57.856 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:27:57.858 | INFO     | __main__:stage_index:268 - [72/96] text_indexed v_06r6DtoTtSQ: 8 items in 7.0s
+2026-11-16 21:28:03.387 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:28:03.545 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:28:03.554 | INFO     | __main__:stage_index:268 - [73/96] text_indexed v_079MEwdDNjg: 8 items in 5.7s
+2026-11-16 21:28:05.038 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 2 events
+2026-11-16 21:28:08.532 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 2 events to vcmr_events
+2026-11-16 21:28:08.538 | INFO     | __main__:stage_index:268 - [74/96] text_indexed v_0_-Q1zOC3Kw: 2 items in 5.0s
+2026-11-16 21:28:31.986 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 32 events
+2026-11-16 21:28:32.483 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 32 events to vcmr_events
+2026-11-16 21:28:32.484 | INFO     | __main__:stage_index:268 - [75/96] text_indexed v_0AbJgWxIYVI: 32 items in 23.9s
+2026-11-16 21:28:38.026 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 7 events
+2026-11-16 21:28:38.137 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 7 events to vcmr_events
+2026-11-16 21:28:38.139 | INFO     | __main__:stage_index:268 - [76/96] text_indexed v_0BHufmWSI6Y: 7 items in 5.6s
+2026-11-16 21:29:04.593 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 38 events
+2026-11-16 21:29:05.253 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 38 events to vcmr_events
+2026-11-16 21:29:05.255 | INFO     | __main__:stage_index:268 - [77/96] text_indexed v_0bzSBV3jHIY: 38 items in 27.1s
+2026-11-16 21:29:18.824 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 30 events
+2026-11-16 21:29:19.303 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 30 events to vcmr_events
+2026-11-16 21:29:19.305 | INFO     | __main__:stage_index:268 - [78/96] text_indexed v_0EdDWY0Zuqw: 30 items in 14.0s
+2026-11-16 21:29:23.523 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:29:23.645 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:29:23.647 | INFO     | __main__:stage_index:268 - [79/96] text_indexed v_0EepbsAtiDk: 8 items in 4.3s
+2026-11-16 21:29:27.393 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 6 events
+2026-11-16 21:29:27.506 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 6 events to vcmr_events
+2026-11-16 21:29:27.507 | INFO     | __main__:stage_index:268 - [80/96] text_indexed v_0EewuppFjEw: 6 items in 3.8s
+2026-11-16 21:29:29.643 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 4 events
+2026-11-16 21:29:29.705 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 4 events to vcmr_events
+2026-11-16 21:29:29.706 | INFO     | __main__:stage_index:268 - [81/96] text_indexed v_0F8F-ON083s: 4 items in 2.2s
+2026-11-16 21:29:33.378 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 7 events
+2026-11-16 21:29:33.501 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 7 events to vcmr_events
+2026-11-16 21:29:33.502 | INFO     | __main__:stage_index:268 - [82/96] text_indexed v_0GWJ-VHFlTk: 7 items in 3.8s
+2026-11-16 21:29:40.696 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 12 events
+2026-11-16 21:29:40.877 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 12 events to vcmr_events
+2026-11-16 21:29:40.878 | INFO     | __main__:stage_index:268 - [83/96] text_indexed v_0HhNhRExwSQ: 12 items in 7.4s
+2026-11-16 21:29:41.487 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 1 events
+2026-11-16 21:29:41.503 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 1 events to vcmr_events
+2026-11-16 21:29:41.505 | INFO     | __main__:stage_index:268 - [84/96] text_indexed v_0JgcRWHCi4c: 1 items in 0.6s
+2026-11-16 21:29:48.960 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 9 events
+2026-11-16 21:29:49.054 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 9 events to vcmr_events
+2026-11-16 21:29:49.055 | INFO     | __main__:stage_index:268 - [85/96] text_indexed v_0KqeKi2CBqg: 9 items in 7.5s
+2026-11-16 21:29:51.084 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 4 events
+2026-11-16 21:29:51.133 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 4 events to vcmr_events
+2026-11-16 21:29:51.135 | INFO     | __main__:stage_index:268 - [86/96] text_indexed v_0KTued0g034: 4 items in 2.1s
+2026-11-16 21:29:52.165 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 2 events
+2026-11-16 21:29:52.188 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 2 events to vcmr_events
+2026-11-16 21:29:52.190 | INFO     | __main__:stage_index:268 - [87/96] text_indexed v_0NgQr2-AieQ: 2 items in 1.0s
+2026-11-16 21:29:54.835 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 5 events
+2026-11-16 21:29:54.884 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 5 events to vcmr_events
+2026-11-16 21:29:54.886 | INFO     | __main__:stage_index:268 - [88/96] text_indexed v_0PS48XWOsKA: 5 items in 2.7s
+2026-11-16 21:29:56.100 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 2 events
+2026-11-16 21:29:56.124 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 2 events to vcmr_events
+2026-11-16 21:29:56.126 | INFO     | __main__:stage_index:268 - [89/96] text_indexed v_0QNcOwi5bu8: 2 items in 1.2s
+2026-11-16 21:30:04.956 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 15 events
+2026-11-16 21:30:05.102 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 15 events to vcmr_events
+2026-11-16 21:30:05.105 | INFO     | __main__:stage_index:268 - [90/96] text_indexed v_0RIc6mwDRaQ: 15 items in 9.0s
+2026-11-16 21:30:07.395 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 4 events
+2026-11-16 21:30:07.436 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 4 events to vcmr_events
+2026-11-16 21:30:07.437 | INFO     | __main__:stage_index:268 - [91/96] text_indexed v_0V8mzi_89Fw: 4 items in 2.3s
+2026-11-16 21:30:27.283 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 27 events
+2026-11-16 21:30:27.541 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 27 events to vcmr_events
+2026-11-16 21:30:27.543 | INFO     | __main__:stage_index:268 - [92/96] text_indexed v_0VVNybUx7DE: 27 items in 20.1s
+2026-11-16 21:30:34.134 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 13 events
+2026-11-16 21:30:34.261 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 13 events to vcmr_events
+2026-11-16 21:30:34.263 | INFO     | __main__:stage_index:268 - [93/96] text_indexed v_0YHCiC7IIg8: 13 items in 6.7s
+2026-11-16 21:30:39.196 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 8 events
+2026-11-16 21:30:39.283 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 8 events to vcmr_events
+2026-11-16 21:30:39.285 | INFO     | __main__:stage_index:268 - [94/96] text_indexed v_0Zg-7EgFiC8: 8 items in 5.0s
+2026-11-16 21:30:39.667 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 1 events
+2026-11-16 21:30:39.680 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 1 events to vcmr_events
+2026-11-16 21:30:39.682 | INFO     | __main__:stage_index:268 - [95/96] text_indexed v_0ZHZ1ZqmT7s: 1 items in 0.4s
+2026-11-16 21:30:44.849 | INFO     | vcmr.ingestion.text_embedder:embed_events:39 - Embedded 10 events
+2026-11-16 21:30:44.982 | INFO     | vcmr.indexing.qdrant_store:upsert_events:134 - Upserted 10 events to vcmr_events
+2026-11-16 21:30:44.984 | INFO     | __main__:stage_index:268 - [96/96] text_indexed v_0ZXc2fEDgg8: 10 items in 5.3s
+2026-11-16 21:30:44.986 | INFO     | __main__:main:296 - DONE index-text: 96 videos in 610.8s; health {}
