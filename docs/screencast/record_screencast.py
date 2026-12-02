@@ -13,7 +13,7 @@ from playwright.sync_api import sync_playwright
 HERE = Path(__file__).parent
 OUT = HERE / "cast"
 shutil.rmtree(OUT, ignore_errors=True); OUT.mkdir()
-URL = "http://127.0.0.1:3000/"
+URL = "https://54-88-172-31.sslip.io/"
 W, H = 1440, 900
 CLIP = HERE / "charades_00607.mp4"
 
@@ -106,17 +106,18 @@ with sync_playwright() as p:
                           "and narrow it down by saying what happened just before or after."], 5.5)
 
     # ---- landing ----
-    caption(pg, "The hosted demo indexes 1,000 ActivityNet Captions videos (32 hours). No training, no annotations.", 5)
+    caption(pg, "The public demo indexes 1,000 ActivityNet Captions videos (32 hours). No training, no annotations.", 5)
 
     # ---- upload ----
-    caption(pg, "Upload: each video is cut into events, captioned by Gemini, embedded and indexed.")
+    caption(pg, "Upload a short video: it is cut into events, captioned by Gemini, embedded and indexed.")
     point(pg, pg.get_by_text("Upload", exact=True).first)
     time.sleep(1.2)
     pg.locator("input[type=file]").first.set_input_files(str(CLIP)); time.sleep(1.0)
-    zoom(pg, pg.get_by_text("Ingestion queue").first, 1.45)
+    pg.get_by_text("Ingestion queue").first.evaluate("e => e.scrollIntoView({block: 'center'})"); time.sleep(0.5)
+    zoom(pg, pg.get_by_text("Ingestion queue").first, 1.35)
     point(pg, pg.get_by_text("Upload & Ingest All").first)
     pg.wait_for_function("() => /ready to search/.test(document.body.innerText)", timeout=240_000)
-    caption(pg, "Queued, ingested, indexed: the new video is searchable as soon as it finishes.", 3.5)
+    caption(pg, "Queued, ingested, indexed: now searchable, and only by the browser that uploaded it.", 3.5)
     zoom(pg)
 
     # ---- collection ----
@@ -206,7 +207,7 @@ with sync_playwright() as p:
     caption(pg, "")
     card(pg, "CorpusMR", ["Open source and self-hostable (Docker); training-free; grows as you upload.",
                           "On 1,000 ActivityNet videos, one answer raises Recall@1 (IoU 0.5) from 7.9% to 14.2%.",
-                          "Code, live demo and paper: see the links in the paper."], 6.5)
+                          "Code and Docker package: github.com/sgakula/CorpusMR", "Live demo: 54-88-172-31.sslip.io"], 6.5)
     guest = pg.evaluate("() => localStorage.getItem('vcmr_guest_id')")
     print("duration", round(time.time() - t0, 1), "s; guest", guest)
     ctx.close(); b.close()
