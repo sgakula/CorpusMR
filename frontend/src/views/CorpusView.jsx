@@ -56,7 +56,7 @@ function VideoModal({ v, onClose }) {
   )
 }
 
-function VideoCard({ v, onRoute, onDelete, authToken, onPlay }) {
+function VideoCard({ v, onRoute, onDelete, authToken, onPlay, canEdit }) {
   const [hover, setHover] = useState(false)
   const [deleting, setDeleting] = useState(false)
   const indexed = v.status === 'indexed' || v.indexed_moments > 0
@@ -92,7 +92,7 @@ function VideoCard({ v, onRoute, onDelete, authToken, onPlay }) {
         <span style={{ position: 'absolute', right: 8, top: 8 }}>
           <Badge tone={indexed ? 'high' : 'mid'} dot>{indexed ? 'Indexed' : 'Processing'}</Badge>
         </span>
-        {hover && v.owned !== false && (
+        {canEdit && hover && v.owned !== false && (
           <button
             onClick={handleDelete}
             disabled={deleting}
@@ -137,7 +137,7 @@ function Stat({ value, label, tone }) {
 }
 
 // Data (videos, stats, loading, error) is owned by App.jsx so it survives tab switches
-export default function CorpusView({ onRoute, videos, setVideos, stats, loading, error, onRefresh, authToken }) {
+export default function CorpusView({ onRoute, videos, setVideos, stats, loading, error, onRefresh, authToken, canEdit }) {
   const [filter, setFilter] = useState('all')
   const [previewVideo, setPreviewVideo] = useState(null)
 
@@ -165,7 +165,7 @@ export default function CorpusView({ onRoute, videos, setVideos, stats, loading,
           <IconButton label="Refresh" variant="ghost" size="sm" onClick={onRefresh} disabled={loading}>
             <I.RefreshCw size={15} style={{ animation: loading ? 'spin 0.8s linear infinite' : 'none' }} />
           </IconButton>
-          <Button variant="primary" iconLeft={<I.Plus size={16} />} onClick={() => onRoute('upload')}>Add videos</Button>
+          {canEdit && <Button variant="primary" iconLeft={<I.Plus size={16} />} onClick={() => onRoute('upload')}>Add videos</Button>}
         </div>
       </div>
 
@@ -205,12 +205,12 @@ export default function CorpusView({ onRoute, videos, setVideos, stats, loading,
         <div style={{ padding: '60px 0', textAlign: 'center', color: 'var(--text-muted)' }}>
           <I.Film size={40} style={{ opacity: 0.3, marginBottom: 16 }} />
           <p style={{ fontFamily: 'var(--font-display)', fontSize: 16, margin: '0 0 8px' }}>No videos yet</p>
-          <p style={{ fontSize: 13, margin: 0 }}>Upload some footage to get started.</p>
+          {canEdit && <p style={{ fontSize: 13, margin: 0 }}>Upload some footage to get started.</p>}
         </div>
       )}
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: 16 }}>
-        {shown.map((v) => <VideoCard key={v.video_id} v={v} onRoute={onRoute} onDelete={(id) => setVideos(videos.filter(x => x.video_id !== id))} authToken={authToken} onPlay={setPreviewVideo} />)}
+        {shown.map((v) => <VideoCard key={v.video_id} v={v} onRoute={onRoute} onDelete={(id) => setVideos(videos.filter(x => x.video_id !== id))} authToken={authToken} onPlay={setPreviewVideo} canEdit={canEdit} />)}
       </div>
 
       {previewVideo && <VideoModal v={previewVideo} onClose={() => setPreviewVideo(null)} />}

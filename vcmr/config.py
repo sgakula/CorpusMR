@@ -88,6 +88,24 @@ class Settings(BaseSettings):
     # Hosted demo: the operator's corpus (indexed with no user, e.g. the paper's 1,000 videos) is searchable by every
     # visitor; a visitor's own uploads stay visible only to that visitor (browser ID), and deletes only touch own uploads.
     public_corpus: bool = False
+    # Read-only public demo: no upload routes, no deletes or maintenance endpoints, queries limited in length.
+    demo_readonly: bool = False
+    demo_max_query_chars: int = 300
+    # On-demand GPU server (vcmr/api/gpu.py): set on the always-on CPU server. Off when the instance ID is empty.
+    gpu_instance_id: str = ""
+    gpu_region: str = "us-east-1"
+    gpu_health_url: str = ""
+    gpu_max_starts_per_day: int = 12
+    demo_backend: str = ""  # "cpu" or "gpu", reported with each answer
+    demo_activity_file: str = ""  # touched at every search (the GPU server's idle shutdown reads it)
+    # Uploads in the read-only demo: a few short videos per browser, private to it; everything else stays read-only.
+    demo_uploads: bool = False
+    demo_upload_max_videos: int = 3      # per browser (its own videos now in the index)
+    demo_upload_max_mb: int = 100
+    demo_upload_max_sec: int = 300
+    demo_upload_max_total: int = 100     # uploaded videos stored at once, all visitors
+    demo_upload_budget_usd: float = 3.0  # no new uploads past this spend, so searches keep the rest of the cap
+    demo_search_seconds: int = 0  # typical search time shown on the demo page (0 = no note)
     # Playback fallback for videos not stored locally, e.g. a public mirror:
     # "https://huggingface.co/datasets/Alexyhzou/anet/resolve/main/{video_id}.mp4" ({video_id} is filled in).
     video_fallback_url: str = ""

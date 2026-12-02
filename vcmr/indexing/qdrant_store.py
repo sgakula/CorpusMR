@@ -263,13 +263,15 @@ class QdrantStore:
 
     # ── Video management ─────────────────────────────────────
 
-    def list_indexed_videos(self, user_id: str | None = None) -> list[dict]:
-        """Return unique video IDs with their event/subclip counts."""
+    def list_indexed_videos(self, user_id: str | None = None, own_only: bool = False) -> list[dict]:
+        """Return unique video IDs with their event/subclip counts (``own_only``: not the shared corpus)."""
         videos: dict[str, dict] = {}
 
         user_filter = None
         if user_id:
-            user_filter = Filter(must=[self._user_condition(user_id)])
+            condition = (FieldCondition(key="user_id", match=MatchValue(value=user_id)) if own_only
+                         else self._user_condition(user_id))
+            user_filter = Filter(must=[condition])
 
         offset = None
         while True:

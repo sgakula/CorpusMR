@@ -369,7 +369,7 @@ def main():
          r"Stage & Query only & With answer \\", r"\midrule"]
     L += [f"{lab} & {cell('query', k)} & {cell('timeline', k)} \\\\" for k, lab in stages]
     L += [r"\bottomrule", r"\end{tabular}}",
-          rf"\caption{{Latency per stage in seconds (median / 95th percentile) for the {rlat.get('n_queries', 0)} test queries on the {M_k}-video index as hosted: index on Qdrant Cloud, one NVIDIA T4 GPU, Gemini calls over the "
+          rf"\caption{{Latency per stage in seconds (median / 95th percentile) for the {rlat.get('n_queries', 0)} test queries on the {M_k}-video index: index on Qdrant Cloud, one NVIDIA T4 GPU, Gemini calls over the "
           r"network; stages that did not run for a query are not counted. The answer is a second turn of the same query, "
           r"so its query type is reused.}", r"\label{tab:latency}", r"\end{table}"]
     (PAPER / "tab_latency.tex").write_text("\n".join(L) + "\n", encoding="utf-8")

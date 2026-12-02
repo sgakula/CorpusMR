@@ -1,6 +1,6 @@
 from typing import Literal
 
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 
 class QueryRequest(BaseModel):
@@ -9,6 +9,8 @@ class QueryRequest(BaseModel):
     # Answer to the follow-up question: what happened just before (or after) the moment.
     context: str | None = None
     context_relation: Literal["before", "after"] | None = None
+    # Client-chosen ID under which GET /query/progress/{id} reports this search's stages.
+    progress_id: str | None = Field(default=None, pattern=r"^[A-Za-z0-9_-]{8,64}$")
 
 
 class ClarifyHint(BaseModel):
@@ -44,3 +46,4 @@ class QueryResponse(BaseModel):
     clarify: ClarifyPrompt | None = None
     used_context: bool = False
     stage_ms: dict[str, float] = {}
+    backend: str = ""

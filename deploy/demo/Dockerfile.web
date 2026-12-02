@@ -1,0 +1,16 @@
+# Caddy (with the per-IP rate-limit module) serving the built web UI.
+FROM node:20-alpine AS ui
+WORKDIR /app
+COPY frontend/package*.json ./
+RUN npm ci
+COPY frontend/ .
+ENV VITE_DEMO_EXAMPLES=activitynet
+RUN npm run build
+
+FROM caddy:2.10-builder AS caddy
+RUN xcaddy build v2.10.2 --with github.com/mholt/caddy-ratelimit@5625512f24f6f59d6f64fb3aafe5eecff0b286db
+
+FROM caddy:2.10-alpine
+COPY --from=caddy /usr/bin/caddy /usr/bin/caddy
+COPY --from=ui /app/dist /srv
+COPY deploy/demo/Caddyfile /etc/caddy/Caddyfile

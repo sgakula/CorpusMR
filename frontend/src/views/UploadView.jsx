@@ -46,7 +46,12 @@ function uploadLocal(file, authHeader, ctrl, onProgress) {
     xhr.onload = () => {
       if (xhr.status >= 200 && xhr.status < 300) {
         try { resolve(JSON.parse(xhr.responseText).video_id) } catch (e) { reject(e) }
-      } else reject(new Error(`Upload failed: ${xhr.status}`))
+      } else {
+        let detail = `Upload failed: ${xhr.status}`
+        try { detail = JSON.parse(xhr.responseText).detail || detail } catch { /* not JSON */ }
+        if (xhr.status === 429 && detail.startsWith('Upload failed')) detail = 'Too many uploads from your network; please try again later'
+        reject(new Error(detail))
+      }
     }
     xhr.onerror = () => reject(new Error('Upload failed: network error'))
     xhr.onabort = () => reject(new Error('Upload cancelled'))
@@ -57,7 +62,7 @@ function uploadLocal(file, authHeader, ctrl, onProgress) {
   })
 }
 
-export default function UploadView({ files, setFiles, uploads, setUploads, abortControllers, onUploadComplete, authToken }) {
+export default function UploadView({ files, setFiles, uploads, setUploads, abortControllers, onUploadComplete, authToken, limits }) {
   const [isDragging, setIsDragging] = useState(false)
   const fileInputRef = useRef(null)
   const folderInputRef = useRef(null)
@@ -153,6 +158,7 @@ export default function UploadView({ files, setFiles, uploads, setUploads, abort
       <div style={{ marginBottom: 22 }}>
         <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-2xl)', fontWeight: 700, letterSpacing: 'var(--tracking-tight)', color: 'var(--text-strong)', margin: '0 0 6px' }}>Upload</h2>
         <p style={{ fontSize: 'var(--text-base)', color: 'var(--text-secondary)', lineHeight: 1.55, maxWidth: 560, margin: 0 }}>Add footage to the corpus. VCMR ingests each file automatically and makes its moments searchable when it finishes.</p>
+        {limits && <p style={{ fontSize: 13, color: 'var(--text-muted)', lineHeight: 1.5, maxWidth: 560, margin: '8px 0 0' }}>Public demo: up to {limits.max_videos} videos. Your videos are sent to the Gemini API for captioning and stored on the demo server. Only this browser can find them, and you can delete them in the Corpus tab. Please do not upload sensitive footage.</p>}
       </div>
 
       <div
@@ -176,7 +182,7 @@ export default function UploadView({ files, setFiles, uploads, setUploads, abort
         <p style={{ fontSize: 'var(--text-md)', fontWeight: 500, color: 'var(--text-strong)', margin: '0 0 5px' }}>
           Drop videos here, or <span style={{ color: 'var(--coral-on-light)', fontWeight: 600 }}>browse files</span>
         </p>
-        <p style={{ fontFamily: 'var(--font-mono)', fontSize: 12, color: 'var(--text-muted)', margin: '0 0 12px', letterSpacing: '0.02em' }}>MP4 · MOV · AVI · WebM · MKV — any size</p>
+        <p style={{ fontFamily: 'var(--font-mono)', fontSize: 12, color: 'var(--text-muted)', margin: '0 0 12px', letterSpacing: '0.02em' }}>MP4 · MOV · AVI · WebM · MKV — {limits ? `up to ${limits.max_mb} MB and ${limits.max_minutes} minutes` : 'any size'}</p>
         <button
           onClick={(e) => { e.stopPropagation(); folderInputRef.current?.click() }}
           style={{

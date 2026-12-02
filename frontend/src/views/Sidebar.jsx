@@ -26,7 +26,7 @@ function NavItem({ icon, label, active, badge, onClick }) {
   )
 }
 
-export default function Sidebar({ route, onRoute, recents, activeThreadId, onNew, onPick, corpusCount }) {
+export default function Sidebar({ route, onRoute, recents, activeThreadId, onNew, onPick, corpusCount, canEdit }) {
   return (
     <aside style={{
       width: 'var(--sidebar-width)', flex: 'none', height: '100vh', position: 'sticky', top: 0,
@@ -47,7 +47,7 @@ export default function Sidebar({ route, onRoute, recents, activeThreadId, onNew
 
       <nav style={{ display: 'flex', flexDirection: 'column', gap: 2, padding: '4px 12px 0' }}>
         <NavItem icon={<I.Search size={18} />} label="Search" active={route === 'search'} onClick={() => onRoute('search')} />
-        <NavItem icon={<I.Upload size={18} />} label="Upload" active={route === 'upload'} onClick={() => onRoute('upload')} />
+        {canEdit && <NavItem icon={<I.Upload size={18} />} label="Upload" active={route === 'upload'} onClick={() => onRoute('upload')} />}
         <NavItem icon={<I.Database size={18} />} label="Corpus" active={route === 'corpus'} badge={corpusCount || ''} onClick={() => onRoute('corpus')} />
       </nav>
 

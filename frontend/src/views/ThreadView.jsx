@@ -17,10 +17,9 @@ const EXAMPLE_QUERIES = [
 // top two videos are close, each with an answer a user might give. Clicking one runs the query and pre-fills the
 // follow-up card with the answer, so a first-time visitor sees the whole interaction in two clicks.
 const DEMO_EXAMPLES = import.meta.env.VITE_DEMO_EXAMPLES === 'activitynet' ? [
-  // Checked on the 1,000-video index: the first three need the answer, the last is found without one.
+  // Checked on the 1,000-video index: the first two need the answer, the last is found without one.
   { query: 'A marching band goes down the road in parade style.', answer: 'a group of people cross a crosswalk', relation: 'after' },
   { query: 'The dogs are playing with a frisbee.', answer: 'there are three dogs in the yard', relation: 'before' },
-  { query: 'People are sitting outside of the building.', answer: 'the car gets driven out', relation: 'before' },
   { query: 'A group is riding on horse back by a fenced in area.', answer: 'we see goats on the other side of the fence', relation: 'after' },
 ] : []
 
@@ -70,7 +69,7 @@ function Related({ q, onSubmit, heading = 'Related' }) {
 
 // Follow-up question shown when the best matches are too close to call. The answer describes what
 // happened just before (or after) the moment; the backend matches it against neighbouring events.
-function ClarifyCard({ turn, onRefine }) {
+function ClarifyCard({ turn, onRefine, maxChars }) {
   const [answer, setAnswer] = useState(turn.demo?.answer || '')
   const [relation, setRelation] = useState(turn.demo?.relation || 'before')
   const [open, setOpen] = useState(!!turn.demo)
@@ -128,7 +127,7 @@ function ClarifyCard({ turn, onRefine }) {
         </div>
       )}
       <div style={{ display: 'flex', gap: 8 }}>
-        <input value={answer} onChange={(e) => setAnswer(e.target.value)}
+        <input value={answer} maxLength={maxChars} onChange={(e) => setAnswer(e.target.value)}
           onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); send() } }}
           placeholder={relation === 'before' ? 'e.g. "he puts on his helmet"' : 'e.g. "she waves at the camera"'}
           aria-label={`What happened just ${relation} the moment`}
@@ -142,7 +141,50 @@ function ClarifyCard({ turn, onRefine }) {
   )
 }
 
-function Turn({ turn, onFeature, onSubmit, onRefine }) {
+const STAGES = {
+  intent: 'Understanding the query',
+  retrieve: 'Retrieving candidate events',
+  rerank: 'Reranking candidates',
+  rewrite: 'Rewriting a weak query',
+  context: 'Matching your answer against neighbouring events',
+  ground: 'Setting moment boundaries',
+}
+
+// The stages the server reports for this search, as they start (GET /query/progress/{id}).
+function SearchProgress({ turn }) {
+  const [stages, setStages] = useState([])
+  const [sec, setSec] = useState(0)
+  const [gpu, setGpu] = useState(null)
+  useEffect(() => {
+    const t0 = Date.now()
+    const id = setInterval(() => {
+      setSec(Math.round((Date.now() - t0) / 1000))
+      fetch(`/api/query/progress/${turn.progressId}`)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => { if (d) setStages(d.stages) })
+        .catch(() => {})
+    }, 1000)
+    const loadConfig = () => fetch('/api/config').then((r) => (r.ok ? r.json() : null)).then((d) => setGpu(d?.gpu || null)).catch(() => {})
+    const first = setTimeout(loadConfig, 4000)
+    const cfg = setInterval(loadConfig, 10000)
+    return () => { clearInterval(id); clearTimeout(first); clearInterval(cfg) }
+  }, [turn.progressId])
+  // Retrieval can run more than once (with the answer, or after a rewrite); show each stage once, in order.
+  const current = stages[stages.length - 1]
+  const shown = [...new Set(stages)]
+  return (
+    <div role="status" style={{ fontFamily: 'var(--font-mono)', fontSize: 12.5, color: 'var(--text-secondary)', display: 'flex', flexDirection: 'column', gap: 5 }}>
+      {shown.length === 0 && <span>Searching…</span>}
+      {shown.map((s) => (
+        <span key={s} style={{ color: s === current ? 'var(--text-strong)' : 'var(--text-muted)' }}>{s === current ? '● ' : '✓ '}{STAGES[s] || s}{s === current ? '…' : ''}</span>
+      ))}
+      <span style={{ color: 'var(--text-muted)' }}>{sec} s</span>
+      {gpu === 'starting' && <span style={{ color: 'var(--text-muted)' }}>The GPU server is waking up; this search runs on the CPU meanwhile.</span>}
+    </div>
+  )
+}
+
+function Turn({ turn, onFeature, onSubmit, onRefine, canEdit, maxChars }) {
   const featured = turn.results && turn.results.find((r) => r.id === turn.featuredId)
   const top = turn.results && turn.results[0]
   const n = turn.results ? turn.results.length : 0
@@ -161,17 +203,23 @@ function Turn({ turn, onFeature, onSubmit, onRefine }) {
       {turn.phase === 'searching' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 14, padding: '20px 0 8px' }}>
           <ScanBar style={{ width: 260 }} />
-          <span style={{ fontFamily: 'var(--font-mono)', fontSize: 12.5, color: 'var(--text-secondary)' }}>Fusing text + visual search paths…</span>
+          <SearchProgress turn={turn} />
         </div>
       )}
 
-      {turn.phase === 'null' && (
+      {turn.phase === 'null' && turn.error && (
+        <AssistantBubble badge={<Badge tone="mid" dot>not searched</Badge>}>
+          <p style={{ fontSize: 'var(--text-base)', color: 'var(--text-body)', lineHeight: 1.62, margin: 0 }}>{turn.error}</p>
+        </AssistantBubble>
+      )}
+
+      {turn.phase === 'null' && !turn.error && (
         <div>
           <AssistantBubble badge={<Badge tone="mid" dot>no match</Badge>}>
             <p style={{ fontSize: 'var(--text-base)', color: 'var(--text-body)', lineHeight: 1.62, margin: 0 }}>
-              I couldn't find <em>"{turn.query}"</em> in this corpus — nothing cleared the confidence threshold. Try rephrasing or upload footage that contains it.
+              I couldn't find <em>"{turn.query}"</em> in this corpus — nothing cleared the confidence threshold. Try rephrasing{canEdit ? ' or upload footage that contains it' : ''}.
             </p>
-            <ClarifyCard turn={turn} onRefine={onRefine} />
+            <ClarifyCard turn={turn} onRefine={onRefine} maxChars={maxChars} />
           </AssistantBubble>
           <Related q={turn.query} onSubmit={onSubmit} heading="Try instead" />
         </div>
@@ -197,7 +245,7 @@ function Turn({ turn, onFeature, onSubmit, onRefine }) {
                   <strong style={{ color: 'var(--text-strong)', fontWeight: 600, fontFamily: 'var(--font-mono)' }}>{fmt(top.start)}</strong> — {top.caption}
                 </p>
                 <p style={{ fontSize: 13, color: 'var(--text-muted)', lineHeight: 1.5, margin: '8px 0 0' }}>Pick any result below to play it.</p>
-                <ClarifyCard turn={turn} onRefine={onRefine} />
+                <ClarifyCard turn={turn} onRefine={onRefine} maxChars={maxChars} />
               </AssistantBubble>
             </div>
 
@@ -234,7 +282,7 @@ function Turn({ turn, onFeature, onSubmit, onRefine }) {
   )
 }
 
-function Composer({ onSubmit, placeholder = 'Describe a moment to find…', big = false, autoFocus = false }) {
+function Composer({ onSubmit, placeholder = 'Describe a moment to find…', big = false, autoFocus = false, maxChars }) {
   const [val, setVal] = useState('')
   const [focus, setFocus] = useState(false)
   const ref = useRef(null)
@@ -259,6 +307,7 @@ function Composer({ onSubmit, placeholder = 'Describe a moment to find…', big 
       <I.Search size={big ? 20 : 18} style={{ color: focus ? 'var(--coral-on-light)' : 'var(--text-muted)', flex: 'none' }} />
       <input
         ref={ref}
+        maxLength={maxChars}
         style={{ flex: 1, minWidth: 0, background: 'transparent', border: 'none', outline: 'none', fontFamily: 'var(--font-ui)', color: 'var(--text-strong)', lineHeight: 1.4, fontSize: big ? 17 : 15 }}
         value={val}
         placeholder={placeholder}
@@ -285,7 +334,7 @@ function Composer({ onSubmit, placeholder = 'Describe a moment to find…', big 
   )
 }
 
-export default function ThreadView({ thread, onSubmit, onFeature, onRefine, corpusCount }) {
+export default function ThreadView({ thread, onSubmit, onFeature, onRefine, corpusCount, canEdit, maxChars, searchSeconds, gpu }) {
   const scrollRef = useRef(null)
   useEffect(() => {
     if (thread.length && scrollRef.current) scrollRef.current.scrollTop = scrollRef.current.scrollHeight
@@ -299,7 +348,14 @@ export default function ThreadView({ thread, onSubmit, onFeature, onRefine, corp
         <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-4xl)', fontWeight: 700, letterSpacing: 'var(--tracking-tight)', lineHeight: 1.04, color: 'var(--text-strong)', margin: '0 0 14px' }}>Find the exact moment.</h1>
         <p style={{ fontSize: 'var(--text-md)', color: 'var(--text-secondary)', lineHeight: 1.55, maxWidth: 480, margin: '0 0 30px' }}>Describe what happens. CorpusMR searches every video in the collection{corpusCount ? ` (${corpusCount} videos indexed)` : ''} and returns the clip and timestamp where it occurs. If the best matches are close, it asks what happened just before or after.</p>
         <div style={{ width: '100%', maxWidth: 580 }}>
-          <Composer big autoFocus onSubmit={onSubmit} placeholder='e.g. "pick up the dustbin"' />
+          <Composer big autoFocus maxChars={maxChars} onSubmit={onSubmit} placeholder='e.g. "pick up the dustbin"' />
+          {searchSeconds > 0 && (
+            <p style={{ fontSize: 13, color: 'var(--text-muted)', lineHeight: 1.5, margin: '12px 0 0' }}>
+              {gpu
+                ? `This public demo searches on an NVIDIA T4 GPU that sleeps when nobody uses it. The first searches after a quiet period run on a 2-vCPU CPU server, about ${searchSeconds} s each, while the GPU wakes up. The latencies reported in the paper were measured on a T4.`
+                : `This public demo runs on a 2-vCPU CPU server, so a search takes about ${searchSeconds} s. The latencies reported in the paper were measured on an NVIDIA T4 GPU.`}
+            </p>
+          )}
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center', alignItems: 'center', marginTop: 20 }}>
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: 11, color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.1em' }}>Try</span>
@@ -325,12 +381,12 @@ export default function ThreadView({ thread, onSubmit, onFeature, onRefine, corp
     <div style={{ display: 'flex', flexDirection: 'column', height: '100vh' }}>
       <div style={{ flex: 1, overflowY: 'auto' }} ref={scrollRef}>
         <div style={{ maxWidth: 1100, margin: '0 auto', padding: '32px 28px 24px', display: 'flex', flexDirection: 'column', gap: 8 }}>
-          {thread.map((t) => <Turn key={t.id} turn={t} onFeature={onFeature} onSubmit={onSubmit} onRefine={onRefine} />)}
+          {thread.map((t) => <Turn key={t.id} turn={t} onFeature={onFeature} onSubmit={onSubmit} onRefine={onRefine} canEdit={canEdit} maxChars={maxChars} />)}
         </div>
       </div>
       <div style={{ flex: 'none', borderTop: '1px solid var(--border-subtle)', background: 'var(--bg-app)', padding: '14px 24px 18px' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
-          <Composer onSubmit={onSubmit} placeholder="Ask a follow-up… e.g. 'now the red mug'" />
+          <Composer maxChars={maxChars} onSubmit={onSubmit} placeholder="Ask a follow-up… e.g. 'now the red mug'" />
           <p style={{ fontFamily: 'var(--font-mono)', fontSize: 11, color: 'var(--text-muted)', textAlign: 'center', margin: '8px 0 0' }}>Results grounded to a timestamp · ranked by confidence</p>
         </div>
       </div>

@@ -41,6 +41,16 @@ export default function App() {
   const [route, setRoute] = useState('search')
   const [thread, setThread] = useState([])
   const [corpusCount, setCorpusCount] = useState(null)
+  // Server mode (GET /config). null until known; upload and delete controls appear only once it is known to be writable.
+  const [config, setConfig] = useState(null)
+  const canEdit = config !== null && (!config.readonly || !!config.uploads)
+
+  useEffect(() => {
+    fetch('/api/config')
+      .then((r) => (r.ok ? r.json() : { readonly: false }))  // older servers have no /config
+      .then(setConfig)
+      .catch(() => setConfig({ readonly: true }))
+  }, [])
 
   // Upload state lifted here so it survives tab switches
   const [uploadFiles, setUploadFiles] = useState([])
@@ -100,16 +110,21 @@ export default function App() {
     const id = 't' + (seq++)
     const context = (opts.context || '').trim() || null
     const relation = context ? (opts.relation || 'before') : null
-    setThread((prev) => [...prev, { id, query: q, context, relation, demo: opts.demo || null, phase: 'searching', results: [], featuredId: null }])
+    const progressId = randomUUID()
+    setThread((prev) => [...prev, { id, query: q, context, relation, demo: opts.demo || null, phase: 'searching', progressId, results: [], featuredId: null }])
     try {
-      const body = { query: q, top_k: 10 }
+      const body = { query: q, top_k: 10, progress_id: progressId }
       if (context) { body.context = context; body.context_relation = relation }
       const res = await fetch('/api/query', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', ...authHeaders() },
         body: JSON.stringify(body),
       })
-      if (!res.ok) throw new Error(`Server error: ${res.status}`)
+      if (!res.ok) {
+        throw new Error(res.status === 429 ? 'Too many searches from your network in the last minute. Please wait a moment and try again.'
+          : res.status === 422 && config?.max_query_chars ? `Searches and answers are limited to ${config.max_query_chars} characters.`
+          : `The search failed (server error ${res.status}). Please try again.`)
+      }
       const data = await res.json()
       const moments = (data.results || [])
         .filter((r) => !r.is_null)
@@ -119,12 +134,12 @@ export default function App() {
         ? { ...t, phase: isNull ? 'null' : 'done', results: moments, featuredId: isNull ? null : moments[0]?.id,
             clarify: data.clarify || null, stageMs: data.stage_ms || null }
         : t))
-    } catch {
+    } catch (err) {
       setThread((prev) => prev.map((t) => t.id === id
-        ? { ...t, phase: 'null', results: [] }
+        ? { ...t, phase: 'null', results: [], error: err instanceof TypeError ? 'The server could not be reached. Please try again.' : err.message }
         : t))
     }
-  }, [authHeaders])
+  }, [authHeaders, config])
 
   const feature = useCallback((turnId, momentId) => {
     setThread((prev) => prev.map((t) => t.id === turnId ? { ...t, featuredId: momentId } : t))
@@ -149,13 +164,14 @@ export default function App() {
         onNew={newSearch}
         onPick={() => setRoute('search')}
         corpusCount={corpusCount}
+        canEdit={canEdit}
       />
       <main style={{ flex: 1, minWidth: 0 }}>
         {route === 'search' && (
-          <ThreadView thread={thread} onSubmit={submit} onFeature={feature} corpusCount={corpusCount}
+          <ThreadView thread={thread} onSubmit={submit} onFeature={feature} corpusCount={corpusCount} canEdit={canEdit} maxChars={config?.max_query_chars || undefined} searchSeconds={config?.search_seconds} gpu={config?.gpu}
             onRefine={(turn, context, relation) => submit(turn.query, { context, relation })} />
         )}
-        <div style={{ display: route === 'upload' ? 'block' : 'none', height: '100vh', overflowY: 'auto' }}>
+        {canEdit && <div style={{ display: route === 'upload' ? 'block' : 'none', height: '100vh', overflowY: 'auto' }}>
           <UploadView
             files={uploadFiles}
             setFiles={setUploadFiles}
@@ -163,9 +179,10 @@ export default function App() {
             setUploads={setUploadStates}
             abortControllers={uploadAbortControllers}
             onUploadComplete={() => fetchCorpus()}
+            limits={config?.uploads}
             authToken={guestId.current}
           />
-        </div>
+        </div>}
         <div style={{ display: route === 'corpus' ? 'block' : 'none', height: '100vh', overflowY: 'auto' }}>
           <CorpusView
             onRoute={setRoute}
@@ -175,6 +192,7 @@ export default function App() {
             loading={corpusLoading}
             error={corpusError}
             onRefresh={fetchCorpus}
+            canEdit={canEdit}
             authToken={guestId.current}
           />
         </div>

@@ -1,6 +1,6 @@
 # CorpusMR: Training-Free Moment Search over Growing Video Collections with Temporal Clarification Questions
 
-> NAACL 2027 System Demonstrations (submission). Live demo: **TBD** · Screencast: **TBD**
+> NAACL 2027 System Demonstrations (submission). Live demo: <https://54-88-172-31.sslip.io>
 >
 > Sai Ganesh Akula¹\*, Gyanendra Shrestha¹\*, Karthik Vemireddy¹\*, Liting Zhang²†
 > ¹Florida State University · ²University of West Florida · \* equal contribution · † corresponding author
@@ -14,7 +14,7 @@ videos score too close to call (or whenever you click *Narrow it down*), CorpusM
 just before this moment (or just after)?"** The answer is matched against the events *next to* each candidate on its
 video's timeline. On 1,000 ActivityNet Captions videos, one answer raises Recall@1 (IoU≥0.5) from 7.9% to 14.2%.
 
-![The hosted demo](docs/screenshots/6_card_answer.png)
+![The hosted demo](docs/screenshots/3_card_answer.png)
 
 ## 1. Run it on your own videos (Docker, no AWS)
 
@@ -30,6 +30,11 @@ hour of video; searching about $0.001 per search. No GPU is needed.
 
 See [`docs/HOSTING_DEMO.md`](docs/HOSTING_DEMO.md): one command, `bash scripts/setup_demo.sh`, on any Linux machine
 with Docker. The index lives on Qdrant Cloud; the API and web UI run on the host.
+
+Our own live demo is in [`deploy/demo/`](deploy/demo): a small always-on CPU server (page, HTTPS, videos) that starts a
+T4 GPU server when a search arrives, answers on its CPU meanwhile, and lets the GPU power itself off when idle
+([`deploy/demo/gpu`](deploy/demo/gpu/README.md)). Visitors' uploads are limited in number, size and length, and private
+to their browser (`VCMR_DEMO_UPLOADS`).
 
 ## 3. Reproduce the paper
 

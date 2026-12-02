@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import asyncio
 import re
 import threading
 import uuid
@@ -14,6 +15,7 @@ from vcmr.api.auth import get_current_user
 from vcmr.config import settings
 
 router = APIRouter(prefix="/upload", tags=["upload"])
+local_router = APIRouter(prefix="/upload", tags=["upload"])  # server-side uploads only (all the public demo mounts)
 
 
 # ── Job tracker (DynamoDB on AWS, in-memory locally) ─────────
@@ -280,16 +282,54 @@ def _start_ingestion(video_id: str, s3_key: str, user_id: str | None = None):
 
 # ── Local mode (no S3): direct upload to the server's video folder ──
 
+_pending: dict[str, str] = {}  # uploads being ingested: video_id -> user_id
+_GUEST_ID_RE = re.compile(r"^[0-9a-fA-F-]{36}$")
+_UPLOAD_NAME_RE = re.compile(r"^[0-9a-f]{12}_")  # how upload_local names files; the shared videos are named v_...
+
+
+def _check_demo_upload(user_id: str) -> None:
+    """Raise the reason this visitor cannot upload another video to the public demo now."""
+    from vcmr import llm
+    from vcmr.api.app import pipeline
+    if not _GUEST_ID_RE.match(user_id):  # requests without a browser ID share one name, so they would not be private
+        raise HTTPException(status_code=403, detail="Uploads need a browser ID")
+    if llm.ledger.total() >= settings.demo_upload_budget_usd:
+        raise HTTPException(status_code=503, detail="This demo's upload budget is used up; searching still works")
+    if len(_pending) >= 3:
+        raise HTTPException(status_code=429, detail="Other uploads are being processed; please try again in a few minutes")
+    stored = sum(bool(_UPLOAD_NAME_RE.match(p.name)) for p in Path(settings.video_dir).iterdir())
+    if stored >= settings.demo_upload_max_total:
+        raise HTTPException(status_code=503, detail="This demo's upload space is full; searching still works")
+    own = {v["video_id"] for v in pipeline.store.list_indexed_videos(user_id=user_id, own_only=True)}
+    own |= {v for v, u in list(_pending.items()) if u == user_id}
+    if len(own) >= settings.demo_upload_max_videos:
+        raise HTTPException(status_code=403, detail=f"Each visitor can keep {settings.demo_upload_max_videos} videos; "
+                                                    "delete one in the Corpus tab first")
+
+
+def _duration_problem(path: Path) -> str | None:
+    import cv2
+    cap = cv2.VideoCapture(str(path))
+    fps, frames = cap.get(cv2.CAP_PROP_FPS) or 0, cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0
+    readable = cap.read()[0]
+    cap.release()
+    if not readable or fps <= 0 or frames <= 0:
+        return "This file could not be read as a video"
+    if frames / fps > settings.demo_upload_max_sec:
+        return f"Videos are limited to {settings.demo_upload_max_sec // 60} minutes in this demo"
+    return None
+
+
 VIDEO_EXTS = {".mp4", ".mov", ".mkv", ".avi", ".webm"}
 
 
-@router.get("/mode")
+@local_router.get("/mode")
 async def upload_mode():
     """"s3" when uploads go to S3 via presigned URLs, "local" when the server stores them itself."""
     return {"mode": "s3" if settings.s3_bucket else "local"}
 
 
-@router.post("/local")
+@local_router.post("/local")
 async def upload_local(file: UploadFile = File(...), user_id: str = Depends(get_current_user)):
     if settings.s3_bucket:
         raise HTTPException(status_code=400, detail="This server uses S3 uploads (/upload/initiate)")
@@ -297,25 +337,44 @@ async def upload_local(file: UploadFile = File(...), user_id: str = Depends(get_
     suffix = name.suffix.lower()
     if suffix not in VIDEO_EXTS:
         raise HTTPException(status_code=400, detail=f"Unsupported file type {suffix or '(none)'}")
+    if settings.demo_uploads:
+        await asyncio.to_thread(_check_demo_upload, user_id)
     stem = re.sub(r"[^A-Za-z0-9_-]", "_", name.stem)[:40] or "video"
     video_id = f"{uuid.uuid4().hex[:12]}_{stem}"
 
     local_dir = Path(settings.video_dir)
     local_dir.mkdir(parents=True, exist_ok=True)
     dest = local_dir / f"{video_id}{suffix}"
+    size, limit = 0, settings.demo_upload_max_mb * 1024 * 1024 if settings.demo_uploads else 0
     with dest.open("wb") as out:
         while chunk := await file.read(8 * 1024 * 1024):
+            size += len(chunk)
+            if limit and size > limit:
+                break
             out.write(chunk)
+    problem = None
+    if limit and size > limit:
+        problem = f"Videos are limited to {settings.demo_upload_max_mb} MB in this demo"
+    elif settings.demo_uploads:
+        problem = await asyncio.to_thread(_duration_problem, dest)
+    if problem:
+        dest.unlink(missing_ok=True)
+        raise HTTPException(status_code=400, detail=problem)
     logger.info(f"Local upload saved: {dest} ({dest.stat().st_size} bytes)")
 
     job_store.set(video_id, "processing", "Upload received, starting ingestion")
+    _pending[video_id] = user_id
 
     def _run():
         try:
             _ingest_local_file(video_id, dest, user_id)
         except Exception as e:
             logger.exception(f"Ingestion failed: {video_id}")
-            job_store.set(video_id, "failed", str(e))
+            job_store.set(video_id, "failed", "Ingestion failed" if settings.demo_uploads else str(e))
+            if settings.demo_uploads:
+                dest.unlink(missing_ok=True)
+        finally:
+            _pending.pop(video_id, None)
 
     threading.Thread(target=_run, daemon=True).start()
     return {"video_id": video_id, "status": "processing"}
@@ -329,7 +388,7 @@ async def trigger_ingest(req: TriggerIngestRequest, user_id: str = Depends(get_c
     return {"video_id": req.video_id, "status": "processing"}
 
 
-@router.get("/status/{video_id}", response_model=IngestStatusResponse)
+@local_router.get("/status/{video_id}", response_model=IngestStatusResponse)
 async def ingestion_status(video_id: str, _: str = Depends(get_current_user)):
     job = job_store.get(video_id)
     if not job:

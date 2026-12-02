@@ -1,0 +1,2 @@
+CPU search, 1,000 videos on Qdrant Cloud, one physical core (2 threads), 20 searches, 10 results, 2026-12-02:
+query only median 18.4 p90 32.4 max 33.9 s; with answer median 25.4 p90 37.6 max 44.1 s; all median 24.7 p90 33.9 max 44.1 s

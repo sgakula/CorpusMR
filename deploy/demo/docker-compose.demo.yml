@@ -1,0 +1,85 @@
+# Read-only reviewer demo on one small CPU server (AWS Lightsail 8 GB): the API, searching the
+# paper's 1,000-video index on Qdrant Cloud, and Caddy
+# serving the web UI with automatic HTTPS. Normally started by setup.sh, which writes .env (VCMR_GEMINI_API_KEY, VCMR_QDRANT_URL, VCMR_QDRANT_API_KEY,
+# DEMO_HOST, optionally SITE_ADDRESS) next to this file.
+name: corpusmr-demo
+
+services:
+  api:
+    build:
+      context: ../..
+      target: serve
+    env_file: ${VCMR_ENV_FILE:-.env}
+    environment:
+      # scripts/naacl_env.sh (except the experiment ledger and cap)
+      VCMR_QDRANT_PATH: ""                         # use VCMR_QDRANT_URL / VCMR_QDRANT_API_KEY from .env
+      VCMR_SEGMENTS_DIR: /app/data/segments_naacl
+      VCMR_VIDEO_DIR: /app/data/demo_videos
+      VCMR_CAPTIONER_MODEL: gemini-3.5-flash-lite
+      VCMR_RERANKER_LLM_MODEL: gemini-3.5-flash-lite
+      VCMR_INTENT_MODEL: gemini-3.5-flash-lite
+      VCMR_REWRITER_MODEL: gemini-3.5-flash-lite
+      VCMR_GEMINI_ASR: "true"
+      VCMR_MAX_EVENT_SEC: "30"
+      VCMR_MIN_EVENT_SEC: "4"
+      VCMR_NULL_THRESHOLD: "0"
+      VCMR_TOP_K_TEXT: "40"
+      VCMR_TOP_K_VISUAL: "40"
+      VCMR_RERANKER_MODEL: BAAI/bge-reranker-base
+      VCMR_RERANK_STAGE1_INPUT_CAP: "20"
+      VCMR_RERANK_STAGE1_KEEP: "20"
+      VCMR_GROUND_EXPAND: "true"
+      VCMR_MERGE_GAP_SEC: "0"
+      VCMR_CLIP_ENABLED: "false"
+      VCMR_CLOUDWATCH_ENABLED: "false"
+      VCMR_USE_DYNAMODB: "false"
+      # the demo
+      VCMR_DEMO_READONLY: "true"
+      VCMR_DEMO_UPLOADS: "true"                    # a few short videos per browser, private to it
+      VCMR_ASK_MARGIN_THRESHOLD: "0.2"             # tau of the 1,000-video index (set on its dev slice)
+      VCMR_DEMO_SEARCH_SECONDS: "${VCMR_DEMO_SEARCH_SECONDS:-25}"
+      VCMR_PUBLIC_CORPUS: "true"                   # visitors search the shared index (its events have no owner)
+      VCMR_LLM_LEDGER_PATH: /app/results/demo/llm_spend.jsonl
+      VCMR_LLM_BUDGET_USD: ${VCMR_LLM_BUDGET_USD:-5}  # the GPU server has its own $5: $10 for the demo in all
+      VCMR_DEMO_BACKEND: cpu
+      # on-demand GPU server (deploy/demo/gpu); off while GPU_INSTANCE_ID is empty
+      VCMR_GPU_INSTANCE_ID: ${GPU_INSTANCE_ID:-}
+      VCMR_GPU_REGION: ${GPU_REGION:-us-east-1}
+      VCMR_GPU_HEALTH_URL: ${GPU_HEALTH_URL:-}
+      VCMR_S3_BUCKET: ""
+      VCMR_SQS_QUEUE_URL: ""
+    command: ["uvicorn", "vcmr.api.app:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1"]
+    volumes:
+      - ../../data/segments_naacl:/app/data/segments_naacl
+      - ../../data/demo_videos:/app/data/demo_videos
+      - ../../results/demo:/app/results/demo
+      - ${VCMR_HF_CACHE:-hf-cache}:/root/.cache/huggingface
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/health', timeout=5)"]
+      interval: 15s
+      timeout: 8s
+      retries: 5
+      start_period: 15m                            # the first start downloads the models
+    restart: always
+
+  web:
+    build:
+      context: ../..
+      dockerfile: deploy/demo/Dockerfile.web
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-${DEMO_HOST:-localhost}}
+      GPU_UPSTREAM: ${GPU_UPSTREAM:-}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - api
+    restart: always
+
+volumes:
+  hf-cache:
+  caddy-data:
+  caddy-config:

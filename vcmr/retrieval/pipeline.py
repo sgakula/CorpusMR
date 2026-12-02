@@ -9,6 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from loguru import logger
 
+from vcmr import progress
 from vcmr.config import settings
 from vcmr.indexing.qdrant_store import QdrantStore
 from vcmr.ingestion.text_embedder import TextEmbedder
@@ -119,6 +120,7 @@ class RetrievalPipeline:
         logger.info(f"Query: {query_text}" + (f" | context ({relation}): {context}" if context else ""))
 
         # 1. Intent classification + query decomposition (parallel)
+        progress.stage("intent")
         t0 = time.perf_counter()
         intent_future = (
             self._executor.submit(self.intent_classifier.classify, query_text)
@@ -162,6 +164,7 @@ class RetrievalPipeline:
                 )
                 metrics.put_count("gate_miss")
 
+                progress.stage("rewrite")
                 t0 = time.perf_counter()
                 rewritten = self.rewriter.rewrite_hyde(query_text, intent)
                 _tick(timings, "hyde_rewrite", t0)
@@ -199,6 +202,7 @@ class RetrievalPipeline:
 
         # 5. Temporal grounding on top candidates
         # Merge adjacent events from the same video to cover wider GT windows
+        progress.stage("ground")
         t0 = time.perf_counter()
         results = []
         seen_videos: dict[str, QueryResult] = {}
@@ -333,6 +337,7 @@ class RetrievalPipeline:
         Videos' representative events are ranked by max_e a(e)/a_scale + mu * max_e joint(e), while secondary
         events in the same video are scored only by their own evidence so one video cannot monopolize top-k.
         """
+        progress.stage("context")
         t0 = time.perf_counter()
         a_scores = [c.score for c in candidates]
         q_scores = self.text_reranker.score(query_text, candidates)
@@ -599,6 +604,7 @@ class RetrievalPipeline:
         text_vector = None
         visual_vector = None
 
+        progress.stage("retrieve")
         text_future = self._executor.submit(self.text_embedder.embed_query, query_text)
         if settings.clip_enabled and intent != "transcript":
             if cached_visual_vector is not None:
@@ -707,6 +713,7 @@ class RetrievalPipeline:
         """Run Stage-1 text cross-encoder (and optional Stage-2 VLM) on fused candidates."""
         if not fused:
             return []
+        progress.stage("rerank")
         capped = fused[: settings.rerank_stage1_input_cap]
         t0 = time.perf_counter()
         reranked = self.text_reranker.rerank(rerank_query, capped, top_k=keep)
@@ -788,6 +795,7 @@ class RetrievalPipeline:
                     f"Context gate miss: top_score={top.score:.4f} < threshold={threshold}, attempting HyDE rewrite"
                 )
                 metrics.put_count("gate_miss")
+                progress.stage("rewrite")
                 t0 = time.perf_counter()
                 rewritten = self.rewriter.rewrite_hyde(qa_text, intent)
                 _tick(timings, "hyde_rewrite", t0)
