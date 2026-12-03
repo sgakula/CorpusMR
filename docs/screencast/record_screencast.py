@@ -48,12 +48,13 @@ def caption(pg, text, hold=0.0):
     time.sleep(hold)
 
 
-def card(pg, title, lines, hold):
+def card(pg, title, lines, hold, fade_out=True):
     pg.evaluate("""([t, ls]) => { const c = document.getElementById('cm-card');
         c.innerHTML = '<h1>' + t + '</h1>' + ls.map(l => '<p>' + l + '</p>').join(''); c.style.opacity = 1; }""", [title, lines])
     time.sleep(hold)
-    pg.evaluate("() => { document.getElementById('cm-card').style.opacity = 0; }")
-    time.sleep(0.7)
+    if fade_out:
+        pg.evaluate("() => { document.getElementById('cm-card').style.opacity = 0; }")
+        time.sleep(0.7)
 
 
 def zoom(pg, loc=None, scale=1.0, pad=1.0):
@@ -198,7 +199,7 @@ with sync_playwright() as p:
         caption(pg, "One answer, and the right event is found.")
         zoom(pg, pg.locator("video:visible").last, 1.4)
         pg.evaluate("() => { const v=[...document.querySelectorAll('video')].filter(v=>v.offsetParent).pop(); if (v) v.play(); }")
-        time.sleep(5.5)
+        time.sleep(9.5)  # the video opens with a title card; the dogs appear about 3 s in
         zoom(pg)
     else:
         print("note: the dogs query asked on its own this time; skipped the button segment")
@@ -207,7 +208,7 @@ with sync_playwright() as p:
     caption(pg, "")
     card(pg, "CorpusMR", ["Open source and self-hostable (Docker); training-free; grows as you upload.",
                           "On 1,000 ActivityNet videos, one answer raises Recall@1 (IoU 0.5) from 7.9% to 14.2%.",
-                          "Code and Docker package: github.com/sgakula/CorpusMR", "Live demo: 54-88-172-31.sslip.io"], 6.5)
+                          "Code and Docker package: github.com/sgakula/CorpusMR", "Live demo: 54-88-172-31.sslip.io"], 6.5, fade_out=False)
     guest = pg.evaluate("() => localStorage.getItem('vcmr_guest_id')")
     print("duration", round(time.time() - t0, 1), "s; guest", guest)
     ctx.close(); b.close()
