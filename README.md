@@ -1,6 +1,6 @@
 # CorpusMR: Training-Free Moment Search over Growing Video Collections with Temporal Clarification Questions
 
-> NAACL 2027 System Demonstrations (submission). Live demo: <https://54-88-172-31.sslip.io> · [Screencast (2:17)](docs/screencast/corpusmr_demo.mp4)
+> NAACL 2027 System Demonstrations (submission). Live demo: <https://54-88-172-31.sslip.io> · [Screencast (2:29, narrated)](docs/screencast/corpusmr_demo.mp4)
 >
 > Sai Ganesh Akula¹\*, Gyanendra Shrestha¹\*, Karthik Vemireddy¹\*, Liting Zhang²†
 > ¹Florida State University · ²University of West Florida · \* equal contribution · † corresponding author
